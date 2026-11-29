@@ -1,0 +1,3715 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-29",
+  "publicationAllowed": false,
+  "policy": "Solo se indexan destinos, hechos institucionalmente documentados y recursos visuales verificados. Se excluyen afirmaciones, agenda, recorridos vigentes y testimonios pendientes.",
+  "items": [
+    {
+      "id": "page-home",
+      "title": "Inicio",
+      "section": "Sitio",
+      "type": "Página",
+      "url": "index.html#top",
+      "summary": "Puerta de entrada a las ocho vistas del proyecto Más allá de la entrada.",
+      "keywords": [
+        "inicio",
+        "gran poder",
+        "festividad"
+      ]
+    },
+    {
+      "id": "page-gran-poder",
+      "title": "Conoce el Gran Poder",
+      "section": "El Gran Poder",
+      "type": "Página",
+      "url": "pages/gran-poder.html#top",
+      "summary": "Historia documentada, reconocimientos patrimoniales, fe, Promesa y Santuario.",
+      "keywords": [
+        "historia",
+        "patrimonio",
+        "fe",
+        "devoción",
+        "promesa",
+        "santuario",
+        "Chijini"
+      ]
+    },
+    {
+      "id": "page-danzas",
+      "title": "Danzas",
+      "section": "La Festividad",
+      "type": "Página",
+      "url": "pages/danzas.html#explorar",
+      "summary": "Exploración visual de registros dancísticos documentados en la guía y sus fotografías verificadas.",
+      "keywords": [
+        "danza",
+        "baile",
+        "morenada",
+        "caporales",
+        "tinku",
+        "kullawada",
+        "llamerada",
+        "diablada"
+      ]
+    },
+    {
+      "id": "page-fraternidades",
+      "title": "Fraternidades",
+      "section": "La Festividad",
+      "type": "Página",
+      "url": "pages/fraternidades.html#directorio",
+      "summary": "Programas históricos de 2026, selección fotográfica e inventario de 69 colectividades de 2017.",
+      "keywords": [
+        "fraternidades",
+        "directorio",
+        "inventario",
+        "69"
+      ]
+    },
+    {
+      "id": "page-vestimenta",
+      "title": "Vestimenta y Bordado",
+      "section": "La Festividad",
+      "type": "Página",
+      "url": "pages/vestimenta.html#galeria",
+      "summary": "Galería fotográfica verificada de trajes, máscaras y detalles artesanales.",
+      "keywords": [
+        "vestimenta",
+        "bordado",
+        "trajes",
+        "máscaras",
+        "artesanía"
+      ]
+    },
+    {
+      "id": "page-recorrido",
+      "title": "Recorrido y Agenda",
+      "section": "La Festividad",
+      "type": "Página",
+      "url": "pages/recorrido.html#recorrido",
+      "summary": "Mapa histórico de 2026, itinerarios por edición y archivo de actividades.",
+      "keywords": [
+        "recorrido",
+        "mapa",
+        "agenda",
+        "programación"
+      ]
+    },
+    {
+      "id": "page-memoria",
+      "title": "Memoria",
+      "section": "Archivo",
+      "type": "Página",
+      "url": "pages/memoria.html#archivo",
+      "summary": "Archivo digital con fotografías cuya autoría y licencia fueron verificadas.",
+      "keywords": [
+        "memoria",
+        "archivo",
+        "fotografías",
+        "histórico"
+      ]
+    },
+    {
+      "id": "page-multimedia",
+      "title": "Multimedia",
+      "section": "Archivo",
+      "type": "Página",
+      "url": "pages/multimedia.html#videos",
+      "summary": "Experiencia audiovisual con galería y reproductor documental institucional.",
+      "keywords": [
+        "multimedia",
+        "video",
+        "fotografías",
+        "documental"
+      ]
+    },
+    {
+      "id": "history-1964",
+      "title": "Primera entrada masiva en Ch’ijini",
+      "section": "Historia",
+      "type": "Hito documentado",
+      "url": "pages/gran-poder.html#historia",
+      "summary": "La fuente municipal sitúa en 1964 una entrada con doce fraternidades por las calles de Ch’ijini.",
+      "keywords": [
+        "1964",
+        "Chijini",
+        "entrada",
+        "doce fraternidades"
+      ]
+    },
+    {
+      "id": "history-1974",
+      "title": "Fundación de la ACFGP",
+      "section": "Historia",
+      "type": "Hito documentado",
+      "url": "pages/gran-poder.html#historia",
+      "summary": "La Asociación de Conjuntos Folklóricos del Gran Poder fue fundada el 12 de mayo de 1974.",
+      "keywords": [
+        "1974",
+        "ACFGP",
+        "asociación"
+      ]
+    },
+    {
+      "id": "history-1975",
+      "title": "La entrada llega al Prado",
+      "section": "Historia",
+      "type": "Hito documentado",
+      "url": "pages/gran-poder.html#historia",
+      "summary": "En 1975 la festividad amplió su recorrido desde Ch’ijini hacia el centro paceño.",
+      "keywords": [
+        "1975",
+        "Prado",
+        "Choqueyapu"
+      ]
+    },
+    {
+      "id": "heritage-2019",
+      "title": "Inscripción UNESCO 2019",
+      "section": "Patrimonio cultural",
+      "type": "Reconocimiento",
+      "url": "pages/gran-poder.html#patrimonio",
+      "summary": "La UNESCO inscribió la festividad en la Lista Representativa del Patrimonio Cultural Inmaterial de la Humanidad.",
+      "keywords": [
+        "2019",
+        "UNESCO",
+        "patrimonio",
+        "humanidad"
+      ]
+    },
+    {
+      "id": "fraternities-inventory-2017",
+      "title": "Inventario histórico de 69 colectividades",
+      "section": "Fraternidades",
+      "type": "Inventario institucional",
+      "url": "pages/fraternidades.html#inventario-2017",
+      "summary": "Registro certificado en 2017 por el Ministerio de Culturas y Turismo, incorporado al expediente UNESCO.",
+      "keywords": [
+        "inventario",
+        "fraternidades",
+        "69",
+        "2017",
+        "Ministerio de Culturas"
+      ]
+    },
+    {
+      "id": "dance-morenada",
+      "title": "Morenada",
+      "section": "Danzas",
+      "type": "Registro fotográfico",
+      "url": "pages/danzas.html#danza-morenada",
+      "summary": "Fotografía del Gran Poder de 2014 por Carlillasa, CC BY-SA 4.0.",
+      "keywords": [
+        "morenada",
+        "2014",
+        "Carlillasa"
+      ]
+    },
+    {
+      "id": "dance-caporales",
+      "title": "Caporales",
+      "section": "Danzas",
+      "type": "Registro fotográfico",
+      "url": "pages/danzas.html#danza-caporales",
+      "summary": "Fotografía del Gran Poder de 2017 por Cahuana Ordoño Ruddy, CC BY-SA 4.0.",
+      "keywords": [
+        "caporales",
+        "2017"
+      ]
+    },
+    {
+      "id": "dance-tinku",
+      "title": "Tinku",
+      "section": "Danzas",
+      "type": "Registro fotográfico",
+      "url": "pages/danzas.html#danza-tinku",
+      "summary": "Fotografía del Gran Poder de 2024 por Manny Pardo, CC BY-SA 4.0.",
+      "keywords": [
+        "tinku",
+        "2024"
+      ]
+    },
+    {
+      "id": "dance-kullawada",
+      "title": "Kullawada",
+      "section": "Danzas",
+      "type": "Registro fotográfico",
+      "url": "pages/danzas.html#danza-kullawada",
+      "summary": "Fotografía del Gran Poder de 2017 por Cahuana Ordoño Ruddy, CC BY-SA 4.0.",
+      "keywords": [
+        "kullawada",
+        "2017"
+      ]
+    },
+    {
+      "id": "dance-llamerada",
+      "title": "Llamerada",
+      "section": "Danzas",
+      "type": "Registro fotográfico",
+      "url": "pages/danzas.html#danza-llamerada",
+      "summary": "Fotografía del Gran Poder de 2017 por Cahuana Ordoño Ruddy, CC BY-SA 4.0.",
+      "keywords": [
+        "llamerada",
+        "2017"
+      ]
+    },
+    {
+      "id": "dance-diablada",
+      "title": "Diablada",
+      "section": "Danzas",
+      "type": "Registro fotográfico",
+      "url": "pages/danzas.html#danza-diablada",
+      "summary": "Fotografía de la Diablada Eucaliptus de 2015 por Eucas, CC BY-SA 4.0.",
+      "keywords": [
+        "diablada",
+        "eucaliptus",
+        "2015"
+      ]
+    },
+    {
+      "id": "fraternity-eucaliptus",
+      "title": "Fraternidad Diablada Eucaliptus",
+      "section": "Fraternidades",
+      "type": "Identificación documental",
+      "url": "pages/fraternidades.html#directorio",
+      "summary": "Nombre y referencia de danza identificados en la fuente fotográfica de Wikimedia Commons.",
+      "keywords": [
+        "fraternidad",
+        "diablada",
+        "eucaliptus"
+      ]
+    },
+    {
+      "id": "wear-caporal",
+      "title": "Trajes de caporal brillantes",
+      "section": "Vestimenta y Bordado",
+      "type": "Fotografía",
+      "url": "pages/vestimenta.html#galeria",
+      "summary": "Registro de 2023 por Carlillasa, CC BY-SA 4.0.",
+      "keywords": [
+        "traje",
+        "caporal",
+        "brillante"
+      ]
+    },
+    {
+      "id": "wear-embroidery",
+      "title": "Detalle de bordado en traje de moreno",
+      "section": "Vestimenta y Bordado",
+      "type": "Fotografía",
+      "url": "pages/vestimenta.html#galeria",
+      "summary": "Registro de 2023 por Carlillasa, CC BY-SA 4.0.",
+      "keywords": [
+        "bordado",
+        "moreno",
+        "detalle"
+      ]
+    },
+    {
+      "id": "wear-pearls",
+      "title": "Detalles con perlas de traje de moreno",
+      "section": "Vestimenta y Bordado",
+      "type": "Fotografía",
+      "url": "pages/vestimenta.html#galeria",
+      "summary": "Registro de 2023 por Carlillasa, CC BY-SA 4.0.",
+      "keywords": [
+        "perlas",
+        "traje",
+        "moreno"
+      ]
+    },
+    {
+      "id": "wear-mask",
+      "title": "Máscara verde en el Gran Poder",
+      "section": "Vestimenta y Bordado",
+      "type": "Fotografía",
+      "url": "pages/vestimenta.html#galeria",
+      "summary": "Registro de 2014 por François Bianco, CC BY-SA 2.0.",
+      "keywords": [
+        "máscara",
+        "verde",
+        "2014"
+      ]
+    },
+    {
+      "id": "wear-inca",
+      "title": "Detalle de la capa de un inca",
+      "section": "Vestimenta y Bordado",
+      "type": "Fotografía",
+      "url": "pages/vestimenta.html#galeria",
+      "summary": "Registro de 2023 por Carlillasa, CC BY-SA 4.0.",
+      "keywords": [
+        "capa",
+        "inca",
+        "detalle"
+      ]
+    },
+    {
+      "id": "wear-moreno",
+      "title": "Bailarín de morenada con máscara",
+      "section": "Vestimenta y Bordado",
+      "type": "Fotografía",
+      "url": "pages/vestimenta.html#galeria",
+      "summary": "Registro de 2014 por Carlillasa, CC BY-SA 4.0.",
+      "keywords": [
+        "bailarín",
+        "morenada",
+        "máscara"
+      ]
+    },
+    {
+      "id": "wear-tinku",
+      "title": "Vestimenta de bailarina de Tinku",
+      "section": "Vestimenta y Bordado",
+      "type": "Fotografía",
+      "url": "pages/vestimenta.html#galeria",
+      "summary": "Registro de 2024 por Manny Pardo, CC BY-SA 4.0.",
+      "keywords": [
+        "vestimenta",
+        "bailarina",
+        "tinku"
+      ]
+    },
+    {
+      "id": "generated-santuario",
+      "title": "Santuario del Señor Jesús del Gran Poder",
+      "section": "Historia",
+      "type": "Lugar de culto",
+      "url": "pages/gran-poder.html#iglesia",
+      "summary": "En la calle Antonio Gallardo, zona Gran Poder.",
+      "keywords": [
+        "iglesia",
+        "templo",
+        "725"
+      ]
+    },
+    {
+      "id": "generated-bordadores",
+      "title": "Bordado y proceso artesanal",
+      "section": "Vestimenta",
+      "type": "Documentación",
+      "url": "pages/vestimenta.html#bordado",
+      "summary": "Materiales, técnicas, talleres y máscaras de la festividad.",
+      "keywords": [
+        "Creaciones Colonial",
+        "Creaciones Nico",
+        "atuendo"
+      ]
+    },
+    {
+      "id": "generated-stege",
+      "title": "Colección Stege sobre el Gran Poder",
+      "section": "Memoria",
+      "type": "Referencia de archivo",
+      "url": "pages/memoria.html#antes-ahora",
+      "summary": "Fotografías y diapositivas conservadas por la Fundación Flavio Machicado Viscarra.",
+      "keywords": [
+        "caporales",
+        "platería",
+        "archivo histórico"
+      ]
+    },
+    {
+      "id": "generated-danza-salay",
+      "title": "Salay",
+      "section": "Danzas",
+      "type": "Ficha documental",
+      "url": "pages/danzas.html#registro-salay",
+      "summary": "El municipio documentó su zapateo en la minientrada de lanzamiento de la edición 2023.",
+      "keywords": []
+    },
+    {
+      "id": "generated-danza-waka-waka",
+      "title": "Waka waka",
+      "section": "Danzas",
+      "type": "Ficha documental",
+      "url": "pages/danzas.html#registro-waka-waka",
+      "summary": "Bolivia TV la incluye entre las danzas registradas durante la Promesa de 2026.",
+      "keywords": [
+        "Waca waca",
+        "Wacas"
+      ]
+    },
+    {
+      "id": "generated-danza-doctorcitos",
+      "title": "Doctorcitos",
+      "section": "Danzas",
+      "type": "Ficha documental",
+      "url": "pages/danzas.html#registro-doctorcitos",
+      "summary": "Figura entre las expresiones que Bolivia TV documentó en la Promesa de 2026.",
+      "keywords": []
+    },
+    {
+      "id": "generated-danza-saya",
+      "title": "Saya afroboliviana",
+      "section": "Danzas",
+      "type": "Ficha documental",
+      "url": "pages/danzas.html#registro-saya",
+      "summary": "El portal turístico municipal la registra entre las danzas del Gran Poder. Bolivia TV también la identifica en la Promesa de 2026.",
+      "keywords": [
+        "Saya"
+      ]
+    },
+    {
+      "id": "generated-danza-pujllay",
+      "title": "Pujllay",
+      "section": "Danzas",
+      "type": "Ficha documental",
+      "url": "pages/danzas.html#registro-pujllay",
+      "summary": "Registrado en la Promesa de 2026. La ficha de UNESCO sobre el Pujllay y el Ayarichi permite consultar su contexto ritual en la cultura yampara.",
+      "keywords": [
+        "Pujllay de Tarabuco"
+      ]
+    },
+    {
+      "id": "generated-danza-mosenada",
+      "title": "Moseñada",
+      "section": "Danzas",
+      "type": "Ficha documental",
+      "url": "pages/danzas.html#registro-mosenada",
+      "summary": "ABI registra esta danza en su cobertura de la Promesa del Gran Poder de 2026.",
+      "keywords": [
+        "Mohoseñada"
+      ]
+    },
+    {
+      "id": "generated-danza-suri-sicuris",
+      "title": "Suri sicuris",
+      "section": "Danzas",
+      "type": "Ficha documental",
+      "url": "pages/danzas.html#registro-suri-sicuris",
+      "summary": "Bolivia TV lo registra en la Promesa de 2026. El expediente patrimonial del Gran Poder lo menciona entre las danzas indígenas.",
+      "keywords": [
+        "Suri sikuri"
+      ]
+    },
+    {
+      "id": "generated-danza-sicureada",
+      "title": "Sicureada",
+      "section": "Danzas",
+      "type": "Ficha documental",
+      "url": "pages/danzas.html#registro-sicureada",
+      "summary": "Bolivia TV incluye la sicureada en la cobertura de la Promesa de 2026.",
+      "keywords": []
+    },
+    {
+      "id": "generated-danza-incas",
+      "title": "Incas",
+      "section": "Danzas",
+      "type": "Ficha documental",
+      "url": "pages/danzas.html#registro-incas",
+      "summary": "La cobertura de Bolivia TV la identifica entre las expresiones de la Promesa de 2026.",
+      "keywords": []
+    },
+    {
+      "id": "generated-danza-potos",
+      "title": "Potolos",
+      "section": "Danzas",
+      "type": "Ficha documental",
+      "url": "pages/danzas.html#registro-potos",
+      "summary": "Bolivia TV la documenta entre las danzas de la Promesa de 2026.",
+      "keywords": []
+    },
+    {
+      "id": "generated-danza-khantus",
+      "title": "Khantus",
+      "section": "Danzas",
+      "type": "Ficha documental",
+      "url": "pages/danzas.html#registro-khantus",
+      "summary": "La descripción patrimonial de UNESCO identifica el kantus entre las danzas indígenas del Gran Poder.",
+      "keywords": [
+        "Kantus"
+      ]
+    },
+    {
+      "id": "generated-danza-tobas",
+      "title": "Tobas",
+      "section": "Danzas",
+      "type": "Ficha documental",
+      "url": "pages/danzas.html#registro-tobas",
+      "summary": "Su denominación figura en el rol de la Promesa de 2026 difundido por ABI.",
+      "keywords": []
+    },
+    {
+      "id": "generated-danza-jalkas",
+      "title": "Jalkas",
+      "section": "Danzas",
+      "type": "Ficha documental",
+      "url": "pages/danzas.html#registro-jalkas",
+      "summary": "Su denominación figura en el rol de la Promesa de 2026 difundido por ABI.",
+      "keywords": []
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-01",
+      "title": "Diablada Tradicional Unión de Bordadores",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-01",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Diablada · posición 1 · 08:00 h.",
+      "keywords": [
+        "Diablada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-02",
+      "title": "Morenada Comercial Eloy Salmón de los Señores Maquineros",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-02",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Morenada · posición 2 · 08:05 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-03",
+      "title": "Wacas Juventud Estrellas del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-03",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Wacas · posición 3 · 08:15 h.",
+      "keywords": [
+        "Wacas",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-04",
+      "title": "Morenada La Paz Unión Bordadores del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-04",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Morenada · posición 4 · 08:25 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-05",
+      "title": "Salay Mallkus Perdidos en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-05",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Salay · posición 5 · 08:30 h.",
+      "keywords": [
+        "Salay",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-06",
+      "title": "Morenada Juventud San Pedro Residentes de Achacachi los Catedráticos",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-06",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Morenada · posición 6 · 08:40 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-07",
+      "title": "Doctorcitos Luminosos en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-07",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Doctorcitos · posición 7 · 08:50 h.",
+      "keywords": [
+        "Doctorcitos",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-08",
+      "title": "Morenada Juventud Diamantes de la Paz",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-08",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Morenada · posición 8 · 09:00 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-09",
+      "title": "Morenada Verdaderos Rebeldes en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-09",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Morenada · posición 9 · 09:10 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-10",
+      "title": "Waca Thokoris Aymaras de Bolivia",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-10",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Waca Thokoris · posición 10 · 09:20 h.",
+      "keywords": [
+        "Waca Thokoris",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-11",
+      "title": "Caporales Shoppistas en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-11",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Caporales · posición 11 · 09:30 h.",
+      "keywords": [
+        "Caporales",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-12",
+      "title": "Morenada Artística Trinidad en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-12",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Morenada · posición 12 · 09:40 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-13",
+      "title": "Caporales Urus del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-13",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Caporales · posición 13 · 09:45 h.",
+      "keywords": [
+        "Caporales",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-14",
+      "title": "Saya Negritos del Colegio Nacional San Simón de Ayacucho",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-14",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Saya · posición 14 · 09:55 h.",
+      "keywords": [
+        "Saya",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-15",
+      "title": "Morenada Líderes Siempre Vacunos de la Paz",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-15",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Morenada · posición 15 · 10:05 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-16",
+      "title": "Kullawada Los X del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-16",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Kullawada · posición 16 · 10:15 h.",
+      "keywords": [
+        "Kullawada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-17",
+      "title": "Kullawada Laykas en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-17",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Kullawada · posición 17 · 10:25 h.",
+      "keywords": [
+        "Kullawada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-18",
+      "title": "Moseñada Zanganos de Sopocachi",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-18",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Moseñada · posición 18 · 10:35 h.",
+      "keywords": [
+        "Moseñada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-19",
+      "title": "Morenada Juventud Unión Comercial del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-19",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Morenada · posición 19 · 10:45 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-20",
+      "title": "Pujllay Reyes Relampagos Santiago de Oue",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-20",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Pujllay · posición 20 · 10:55 h.",
+      "keywords": [
+        "Pujllay",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-21",
+      "title": "Morenada Juventud Rosas Residentes de Viagha &#8220;los Legítimos&#8221; (Ganadores Danza Pesada 2025)",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-21",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Morenada · posición 21 · 11:05 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-22",
+      "title": "Caporales Hermanos Escalier",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-22",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Caporales · posición 22 · 11:15 h.",
+      "keywords": [
+        "Caporales",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-23",
+      "title": "Kullawada Verdaderos Mosaicos en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-23",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Kullawada · posición 23 · 11:25 h.",
+      "keywords": [
+        "Kullawada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-24",
+      "title": "Caporales Bolmia Joven 77",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-24",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Caporales · posición 24 · 11:35 h.",
+      "keywords": [
+        "Caporales",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-25",
+      "title": "Llamerada Juvenil Verdaderos Indios en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-25",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Llamerada · posición 25 · 11:45 h.",
+      "keywords": [
+        "Llamerada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-26",
+      "title": "Caporales Estrellas Nuevas del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-26",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Caporales · posición 26 · 11:55 h.",
+      "keywords": [
+        "Caporales",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-27",
+      "title": "Morenada Juventud Verdaderos Rosas de Viacha Revelación 82",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-27",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Morenada · posición 27 · 12:10 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-28",
+      "title": "Caporales Chuquiago Producciones",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-28",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Caporales · posición 28 · 12:15 h.",
+      "keywords": [
+        "Caporales",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-29",
+      "title": "Jalkas Juventud Aransayas en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-29",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Jalkas · posición 29 · 12:25 h.",
+      "keywords": [
+        "Jalkas",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-30",
+      "title": "Morenada Folklorica y Cultural Señor de Mayo Transporte Pesado",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-30",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Morenada · posición 30 · 12:30 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-31",
+      "title": "Kullawada Sensacional Mosaicos Amigos Dignos",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-31",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Kullawada · posición 31 · 12:40 h.",
+      "keywords": [
+        "Kullawada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-32",
+      "title": "Suri Sicuris Porvenir Aymara",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-32",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Suri Sicuris · posición 32 · 12:50 h.",
+      "keywords": [
+        "Suri Sicuris",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-33",
+      "title": "Incas Cultural Incas Raymis en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-33",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Incas · posición 33 · 13:00 h.",
+      "keywords": [
+        "Incas",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-34",
+      "title": "Morenada Poderosa Plana Mayor la Familia Multitudinaria",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-34",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Morenada · posición 34 · 13:10 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-35",
+      "title": "Diablada Internacional Juventud Relampago del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-35",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Diablada · posición 35 · 13:20 h.",
+      "keywords": [
+        "Diablada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-36",
+      "title": "Kullawada Luminantes Inti Wara",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-36",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Kullawada · posición 36 · 13:30 h.",
+      "keywords": [
+        "Kullawada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-37",
+      "title": "Salay Internacional Arte Illimani",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-37",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Salay · posición 37 · 13:40 h.",
+      "keywords": [
+        "Salay",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-38",
+      "title": "Suri Sicuris Comunidad 3 de Mayo",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-38",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Suri Sicuris · posición 38 · 13:50 h.",
+      "keywords": [
+        "Suri Sicuris",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-39",
+      "title": "Kullaguada Antawara la Paz",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-39",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Kullaguada · posición 39 · 13:55 h.",
+      "keywords": [
+        "Kullaguada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-40",
+      "title": "Caporales Juvenil Brillantes de la Paz",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-40",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Caporales · posición 40 · 14:05 h.",
+      "keywords": [
+        "Caporales",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-41",
+      "title": "Llamerada San Andrés",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-41",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Llamerada · posición 41 · 14:15 h.",
+      "keywords": [
+        "Llamerada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-42",
+      "title": "Khantus Comunidad 24 de Junio",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-42",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Khantus · posición 42 · 14:25 h.",
+      "keywords": [
+        "Khantus",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-43",
+      "title": "Caporales Simón Bolívar",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-43",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Caporales · posición 43 · 14:30 h.",
+      "keywords": [
+        "Caporales",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-44",
+      "title": "Tinkus Centro Cultural Gente Nueva",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-44",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Tinkus · posición 44 · 14:40 h.",
+      "keywords": [
+        "Tinkus",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-45",
+      "title": "Morenada &#8220;x&#8221; del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-45",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Morenada · posición 45 · 14:50 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-46",
+      "title": "Tobas Siempre Amigos Carahuatas del Pilgomayo",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-46",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Tobas · posición 46 · 15:00 h.",
+      "keywords": [
+        "Tobas",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-47",
+      "title": "Morenada Verdaderos Intocables",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-47",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Morenada · posición 47 · 15:10 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-48",
+      "title": "Tinkus Puros (Ganador Danza Limana 2025)",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-48",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Tinkus · posición 48 · 15:20 h.",
+      "keywords": [
+        "Tinkus",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-49",
+      "title": "Sicureada Primera Escuela de Hoteleria y Turismo",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-49",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Sicureada · posición 49 · 15:30 h.",
+      "keywords": [
+        "Sicureada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-50",
+      "title": "Morenada Señorial de Morenos y Achachis Fanaticos en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-50",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Morenada · posición 50 · 15:40 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-51",
+      "title": "Kullawada Gorazones Jovenes del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-51",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Kullawada · posición 51 · 15:50 h.",
+      "keywords": [
+        "Kullawada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-52",
+      "title": "Diablada Eucaliptus la Paz del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-52",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Diablada · posición 52 · 16:00 h.",
+      "keywords": [
+        "Diablada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-53",
+      "title": "Tinkus Jina Villamlistas",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-53",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Tinkus · posición 53 · 16:10 h.",
+      "keywords": [
+        "Tinkus",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-54",
+      "title": "Kullawada Nuevo Amanecer",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-54",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Kullawada · posición 54 · 16:20 h.",
+      "keywords": [
+        "Kullawada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-55",
+      "title": "Kullawada Moderna los Pagenos en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-55",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Kullawada · posición 55 · 16:30 h.",
+      "keywords": [
+        "Kullawada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-56",
+      "title": "Caporales Amigos Por Siempre",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-56",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Caporales · posición 56 · 16:40 h.",
+      "keywords": [
+        "Caporales",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-57",
+      "title": "Morenada Señorial Illimani en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-57",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Morenada · posición 57 · 16:50 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-58",
+      "title": "Morenada Nueva Generación Viajeros la Paz Charaná en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-58",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Morenada · posición 58 · 17:00 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-59",
+      "title": "Pulllay Jacha Pulllay la Paz",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-59",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Pulllay · posición 59 · 17:10 h.",
+      "keywords": [
+        "Pulllay",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-60",
+      "title": "Tinkus Taller Cultural &#8220;tinkus Wistus&#8221;",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-60",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Tinkus · posición 60 · 17:20 h.",
+      "keywords": [
+        "Tinkus",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-61",
+      "title": "Morenada Morenos y Aghachis Majestad Bolívia",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-61",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Morenada · posición 61 · 17:30 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-62",
+      "title": "Diablada Folklorica y Cultural Aguyie",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-62",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Diablada · posición 62 · 17:40 h.",
+      "keywords": [
+        "Diablada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-63",
+      "title": "Saya Movimiento Cultural Saya Afro Boliviana (Ganador Danza Autogona 2025)",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-63",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Saya · posición 63 · 17:50 h.",
+      "keywords": [
+        "Saya",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-64",
+      "title": "Morenada Poderosa Illimani de la Paz Para El Mundo en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-64",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Morenada · posición 64 · 18:00 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-65",
+      "title": "Caporales La Paz los Andes 3d",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-65",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Caporales · posición 65 · 18:10 h.",
+      "keywords": [
+        "Caporales",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-66",
+      "title": "Morenada Sociedad de Morenos Bullangueros en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-66",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Morenada · posición 66 · 18:20 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-67",
+      "title": "Caporales G.e.b. Orgullo de la Paz en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-67",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Caporales · posición 67 · 18:30 h.",
+      "keywords": [
+        "Caporales",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-68",
+      "title": "Morenada Sociedad Folklorica de Morenos la Paz Maravilla del Mundo en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-68",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Morenada · posición 68 · 18:40 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-69",
+      "title": "Morenada Central Aroma",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-69",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Morenada · posición 69 · 18:50 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-70",
+      "title": "Tobas Siempre Taitas del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-70",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Tobas · posición 70 · 19:00 h.",
+      "keywords": [
+        "Tobas",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-71",
+      "title": "Salay Folklorica y Cultural Salay Bolivia la Paz",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-71",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Salay · posición 71 · 19:10 h.",
+      "keywords": [
+        "Salay",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-72",
+      "title": "Potolos Coquetos",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-72",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Potolos · posición 72 · 19:20 h.",
+      "keywords": [
+        "Potolos",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-73",
+      "title": "Tinkus Sociedad Tinkuy los Inocentes del Amor Chuyma Miskis en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-73",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Tinkus · posición 73 · 19:30 h.",
+      "keywords": [
+        "Tinkus",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-transcripcion-74",
+      "title": "Morenada Espegtacular Peso Pesado",
+      "section": "Fraternidades",
+      "type": "Transcripción secundaria",
+      "url": "pages/fraternidades.html?programa=entrada-2026-transcripcion#registro-entrada-2026-transcripcion-74",
+      "summary": "Entrada 2026 · transcripción secundaria (74) · Morenada · posición 74 · 19:40 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada 2026 · transcripción secundaria (74)"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-01",
+      "title": "Diablada Tradicional Unión de Bordadores",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=entrada-2026#registro-entrada-2026-01",
+      "summary": "Entrada · 1 de agosto de 2026 · Diablada · posición 1 · 08:00 h.",
+      "keywords": [
+        "Diablada",
+        "2026",
+        "Entrada · 1 de agosto de 2026"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026-74",
+      "title": "Morenada Espectacular Peso Pesado",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=entrada-2026#registro-entrada-2026-74",
+      "summary": "Entrada · 1 de agosto de 2026 · Morenada · posición 74.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Entrada · 1 de agosto de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-01",
+      "title": "Diablada Tradicional Unión de Bordadores La Paz",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-01",
+      "summary": "Promesa · 26 de julio de 2026 · Diablada · posición 1 · 08:00 h.",
+      "keywords": [
+        "Diablada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-02",
+      "title": "Morenada Comercial Eloy Salmón",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-02",
+      "summary": "Promesa · 26 de julio de 2026 · Morenada · posición 2 · 08:05 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-03",
+      "title": "Wacas Juventud Estrellas del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-03",
+      "summary": "Promesa · 26 de julio de 2026 · Waka waka · posición 3 · 08:10 h.",
+      "keywords": [
+        "Waka waka",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-04",
+      "title": "Morenada La Paz Unión Bordadores del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-04",
+      "summary": "Promesa · 26 de julio de 2026 · Morenada · posición 4 · 08:20 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-05",
+      "title": "Salay Mallkus Perdidos en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-05",
+      "summary": "Promesa · 26 de julio de 2026 · Salay · posición 5 · 08:30 h.",
+      "keywords": [
+        "Salay",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-06",
+      "title": "Morenada Juventud San Pedro Residentes de Achacachi",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-06",
+      "summary": "Promesa · 26 de julio de 2026 · Morenada · posición 6 · 08:40 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-07",
+      "title": "Doctorcitos Luminosos en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-07",
+      "summary": "Promesa · 26 de julio de 2026 · Doctorcitos · posición 7 · 08:50 h.",
+      "keywords": [
+        "Doctorcitos",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-08",
+      "title": "Morenada Juventud Diamantes en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-08",
+      "summary": "Promesa · 26 de julio de 2026 · Morenada · posición 8 · 08:55 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-09",
+      "title": "Salay Internacional Arte Illimani",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-09",
+      "summary": "Promesa · 26 de julio de 2026 · Salay · posición 9 · 09:05 h.",
+      "keywords": [
+        "Salay",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-10",
+      "title": "Morenada Verdaderos Rebeldes En Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-10",
+      "summary": "Promesa · 26 de julio de 2026 · Morenada · posición 10 · 09:15 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-11",
+      "title": "Waca Thokoris Aymaras de Bolivia",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-11",
+      "summary": "Promesa · 26 de julio de 2026 · Waka waka · posición 11 · 09:25 h.",
+      "keywords": [
+        "Waka waka",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-12",
+      "title": "Caporales Shoppistas en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-12",
+      "summary": "Promesa · 26 de julio de 2026 · Caporales · posición 12 · 09:35 h.",
+      "keywords": [
+        "Caporales",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-13",
+      "title": "Morenada Artistica Trinidad en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-13",
+      "summary": "Promesa · 26 de julio de 2026 · Morenada · posición 13 · 09:45 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-14",
+      "title": "Caporales Urus del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-14",
+      "summary": "Promesa · 26 de julio de 2026 · Caporales · posición 14 · 09:55 h.",
+      "keywords": [
+        "Caporales",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-15",
+      "title": "Saya Negritos del Colegio Nacional San Simón de Ayacucho",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-15",
+      "summary": "Promesa · 26 de julio de 2026 · Saya · posición 15 · 10:05 h.",
+      "keywords": [
+        "Saya",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-16",
+      "title": "Morenada Lideres Siempre Vacunos De La Paz",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-16",
+      "summary": "Promesa · 26 de julio de 2026 · Morenada · posición 16 · 10:15 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-17",
+      "title": "Kullawada Los X del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-17",
+      "summary": "Promesa · 26 de julio de 2026 · Kullawada · posición 17 · 10:25 h.",
+      "keywords": [
+        "Kullawada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-18",
+      "title": "Kullawada Laykas en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-18",
+      "summary": "Promesa · 26 de julio de 2026 · Kullawada · posición 18 · 10:35 h.",
+      "keywords": [
+        "Kullawada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-19",
+      "title": "Moseñada Zánganos de Sopocachi",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-19",
+      "summary": "Promesa · 26 de julio de 2026 · Moseñada · posición 19 · 10:45 h.",
+      "keywords": [
+        "Moseñada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-20",
+      "title": "Morenada Juventud Unión Comercial del Gran Poder en La Paz",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-20",
+      "summary": "Promesa · 26 de julio de 2026 · Morenada · posición 20 · 10:55 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-21",
+      "title": "Pujllay Reyes Relámpagos Santiago de Ojje",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-21",
+      "summary": "Promesa · 26 de julio de 2026 · Pujllay · posición 21 · 11:05 h.",
+      "keywords": [
+        "Pujllay",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-22",
+      "title": "Morenada Juventud Rosas Residentes de Viacha «Los Legítimos»",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-22",
+      "summary": "Promesa · 26 de julio de 2026 · Morenada · posición 22 · 11:15 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-23",
+      "title": "Caporales Hermanos Escalier",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-23",
+      "summary": "Promesa · 26 de julio de 2026 · Caporales · posición 23 · 11:25 h.",
+      "keywords": [
+        "Caporales",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-24",
+      "title": "Kullawada Verdaderos Mosaicos en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-24",
+      "summary": "Promesa · 26 de julio de 2026 · Kullawada · posición 24 · 11:35 h.",
+      "keywords": [
+        "Kullawada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-25",
+      "title": "Caporales Bolivia Joven 77",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-25",
+      "summary": "Promesa · 26 de julio de 2026 · Caporales · posición 25 · 11:40 h.",
+      "keywords": [
+        "Caporales",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-26",
+      "title": "Llamerada Juvenil Verdaderos Indios en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-26",
+      "summary": "Promesa · 26 de julio de 2026 · Llamerada · posición 26 · 11:50 h.",
+      "keywords": [
+        "Llamerada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-27",
+      "title": "Caporales Estrellas Nuevas del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-27",
+      "summary": "Promesa · 26 de julio de 2026 · Caporales · posición 27 · 12:00 h.",
+      "keywords": [
+        "Caporales",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-28",
+      "title": "Morenada Juventud Verdaderos Rosas de Viacha Revelación 82",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-28",
+      "summary": "Promesa · 26 de julio de 2026 · Morenada · posición 28 · 12:10 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-29",
+      "title": "Caporales Chuquiago Producciones",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-29",
+      "summary": "Promesa · 26 de julio de 2026 · Caporales · posición 29 · 12:20 h.",
+      "keywords": [
+        "Caporales",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-30",
+      "title": "Jalkas Juventud Aransayas en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-30",
+      "summary": "Promesa · 26 de julio de 2026 · Jalkas · posición 30 · 12:30 h.",
+      "keywords": [
+        "Jalkas",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-31",
+      "title": "Morenada Folclórica y Cultural Señor de Mayo Transporte Pesado",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-31",
+      "summary": "Promesa · 26 de julio de 2026 · Morenada · posición 31 · 12:35 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-32",
+      "title": "Kullawada Sensacional Mosaicos Amigos Dignos",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-32",
+      "summary": "Promesa · 26 de julio de 2026 · Kullawada · posición 32 · 12:45 h.",
+      "keywords": [
+        "Kullawada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-33",
+      "title": "Suri Sicuris Porvenir Aymara",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-33",
+      "summary": "Promesa · 26 de julio de 2026 · Suri sicuris · posición 33 · 12:55 h.",
+      "keywords": [
+        "Suri sicuris",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-34",
+      "title": "Incas Cultural Incas Raymis en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-34",
+      "summary": "Promesa · 26 de julio de 2026 · Incas · posición 34 · 13:00 h.",
+      "keywords": [
+        "Incas",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-35",
+      "title": "Morenada Poderosa Plana Mayor",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-35",
+      "summary": "Promesa · 26 de julio de 2026 · Morenada · posición 35 · 13:05 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-36",
+      "title": "Diablada Internacional Juventud Relámpago del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-36",
+      "summary": "Promesa · 26 de julio de 2026 · Diablada · posición 36 · 13:15 h.",
+      "keywords": [
+        "Diablada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-37",
+      "title": "Kullawada Luminantes Inti Wara",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-37",
+      "summary": "Promesa · 26 de julio de 2026 · Kullawada · posición 37 · 13:25 h.",
+      "keywords": [
+        "Kullawada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-38",
+      "title": "Sicuris Comunidad 3 de Mayo",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-38",
+      "summary": "Promesa · 26 de julio de 2026 · Suri sicuris · posición 38 · 13:30 h.",
+      "keywords": [
+        "Suri sicuris",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-39",
+      "title": "Kullawada Antawara La Paz",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-39",
+      "summary": "Promesa · 26 de julio de 2026 · Kullawada · posición 39 · 13:35 h.",
+      "keywords": [
+        "Kullawada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-40",
+      "title": "Caporales Juvenil Brillantes de La Paz",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-40",
+      "summary": "Promesa · 26 de julio de 2026 · Caporales · posición 40 · 13:45 h.",
+      "keywords": [
+        "Caporales",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-41",
+      "title": "Llamerada San Andrés",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-41",
+      "summary": "Promesa · 26 de julio de 2026 · Llamerada · posición 41 · 13:55 h.",
+      "keywords": [
+        "Llamerada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-42",
+      "title": "Khantus Comunidad 24 de Junio",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-42",
+      "summary": "Promesa · 26 de julio de 2026 · Khantus · posición 42 · 14:05 h.",
+      "keywords": [
+        "Khantus",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-43",
+      "title": "Caporales Simón Bolívar",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-43",
+      "summary": "Promesa · 26 de julio de 2026 · Caporales · posición 43 · 14:10 h.",
+      "keywords": [
+        "Caporales",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-44",
+      "title": "Tinkus Centro Cultural Gente Nueva",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-44",
+      "summary": "Promesa · 26 de julio de 2026 · Tinku · posición 44 · 14:20 h.",
+      "keywords": [
+        "Tinku",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-45",
+      "title": "Morenada «X» Del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-45",
+      "summary": "Promesa · 26 de julio de 2026 · Morenada · posición 45 · 14:30 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-46",
+      "title": "Tobas Siempre Amigos Carahuatas del Pilcomayo",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-46",
+      "summary": "Promesa · 26 de julio de 2026 · Tobas · posición 46 · 14:40 h.",
+      "keywords": [
+        "Tobas",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-47",
+      "title": "Morenada Verdaderos Intocables",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-47",
+      "summary": "Promesa · 26 de julio de 2026 · Morenada · posición 47 · 14:50 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-48",
+      "title": "Sicureada Primera Escuela de Hotelería y Turismo",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-48",
+      "summary": "Promesa · 26 de julio de 2026 · Sicureada · posición 48 · 15:00 h.",
+      "keywords": [
+        "Sicureada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-49",
+      "title": "Morenada Señorial De Morenos y Achachis Fanáticos Del Folclore en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-49",
+      "summary": "Promesa · 26 de julio de 2026 · Morenada · posición 49 · 15:05 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-50",
+      "title": "Kullawada Corazones Jóvenes del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-50",
+      "summary": "Promesa · 26 de julio de 2026 · Kullawada · posición 50 · 15:15 h.",
+      "keywords": [
+        "Kullawada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-51",
+      "title": "Diablada Eucaliptus La Paz del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-51",
+      "summary": "Promesa · 26 de julio de 2026 · Diablada · posición 51 · 15:25 h.",
+      "keywords": [
+        "Diablada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-52",
+      "title": "Tinkus Jina Villamilistas",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-52",
+      "summary": "Promesa · 26 de julio de 2026 · Tinku · posición 52 · 15:35 h.",
+      "keywords": [
+        "Tinku",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-53",
+      "title": "Kullawada Nuevo Amanecer",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-53",
+      "summary": "Promesa · 26 de julio de 2026 · Kullawada · posición 53 · 15:45 h.",
+      "keywords": [
+        "Kullawada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-54",
+      "title": "Kullawada Moderna Los Paceños en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-54",
+      "summary": "Promesa · 26 de julio de 2026 · Kullawada · posición 54 · 15:55 h.",
+      "keywords": [
+        "Kullawada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-55",
+      "title": "Caporales Amigos Por Siempre",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-55",
+      "summary": "Promesa · 26 de julio de 2026 · Caporales · posición 55 · 16:05 h.",
+      "keywords": [
+        "Caporales",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-56",
+      "title": "Morenada Señorial Illimani en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-56",
+      "summary": "Promesa · 26 de julio de 2026 · Morenada · posición 56 · 16:15 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-57",
+      "title": "Morenada Nueva Generación Viajeros La Paz Charaña en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-57",
+      "summary": "Promesa · 26 de julio de 2026 · Morenada · posición 57 · 16:25 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-58",
+      "title": "Pujllay Jacha Pujllay La Paz",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-58",
+      "summary": "Promesa · 26 de julio de 2026 · Pujllay · posición 58 · 16:35 h.",
+      "keywords": [
+        "Pujllay",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-59",
+      "title": "Tinkus Taller Cultural «Tinkus Wistus»",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-59",
+      "summary": "Promesa · 26 de julio de 2026 · Tinku · posición 59 · 16:40 h.",
+      "keywords": [
+        "Tinku",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-60",
+      "title": "Morenada Morenos y Achachis Majestad Bolivia",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-60",
+      "summary": "Promesa · 26 de julio de 2026 · Morenada · posición 60 · 16:50 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-61",
+      "title": "Diablada Aguyje",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-61",
+      "summary": "Promesa · 26 de julio de 2026 · Diablada · posición 61 · 17:00 h.",
+      "keywords": [
+        "Diablada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-62",
+      "title": "Saya Movimiento Cultural Saya Afro Boliviana",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-62",
+      "summary": "Promesa · 26 de julio de 2026 · Saya · posición 62 · 17:05 h.",
+      "keywords": [
+        "Saya",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-63",
+      "title": "Morenada Poderosa Illimani de La Paz para el mundo en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-63",
+      "summary": "Promesa · 26 de julio de 2026 · Morenada · posición 63 · 17:10 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-64",
+      "title": "Caporales La Paz Los Andes 3D",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-64",
+      "summary": "Promesa · 26 de julio de 2026 · Caporales · posición 64 · 17:20 h.",
+      "keywords": [
+        "Caporales",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-65",
+      "title": "Morenada Sociedad de Morenos bullangueros en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-65",
+      "summary": "Promesa · 26 de julio de 2026 · Morenada · posición 65 · 17:30 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-66",
+      "title": "Caporales G.E.B.",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-66",
+      "summary": "Promesa · 26 de julio de 2026 · Caporales · posición 66 · 17:40 h.",
+      "keywords": [
+        "Caporales",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-67",
+      "title": "Morenada Sociedad Folclórica de Morenos La Paz Maravilla del mundo en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-67",
+      "summary": "Promesa · 26 de julio de 2026 · Morenada · posición 67 · 17:50 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-68",
+      "title": "Tinkus Puros",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-68",
+      "summary": "Promesa · 26 de julio de 2026 · Tinku · posición 68 · 18:00 h.",
+      "keywords": [
+        "Tinku",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-69",
+      "title": "Morenada Central Aroma en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-69",
+      "summary": "Promesa · 26 de julio de 2026 · Morenada · posición 69 · 18:10 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-70",
+      "title": "Tobas Siempre Taitas del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-70",
+      "summary": "Promesa · 26 de julio de 2026 · Tobas · posición 70 · 18:20 h.",
+      "keywords": [
+        "Tobas",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-71",
+      "title": "Salay Folklorica y Cultural Salay Bolivia La Paz",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-71",
+      "summary": "Promesa · 26 de julio de 2026 · Salay · posición 71 · 18:30 h.",
+      "keywords": [
+        "Salay",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-72",
+      "title": "Potolos Coquetos",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-72",
+      "summary": "Promesa · 26 de julio de 2026 · Potolos · posición 72 · 18:40 h.",
+      "keywords": [
+        "Potolos",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-73",
+      "title": "Tinkus Sociedad Inocentes del Amor",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-73",
+      "summary": "Promesa · 26 de julio de 2026 · Tinku · posición 73 · 18:50 h.",
+      "keywords": [
+        "Tinku",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026-74",
+      "title": "Morenada Espectacular Peso Pesado",
+      "section": "Fraternidades",
+      "type": "Rol histórico",
+      "url": "pages/fraternidades.html?programa=promesa-2026#registro-promesa-2026-74",
+      "summary": "Promesa · 26 de julio de 2026 · Morenada · posición 74 · 18:55 h.",
+      "keywords": [
+        "Morenada",
+        "2026",
+        "Promesa · 26 de julio de 2026"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-1",
+      "title": "Diablada Juventud Tradicional Unión de Bordadores del Gran Poder de La Paz",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-1",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1410",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-2",
+      "title": "Gran Tradicional Fraternidad Morenada Comercial Eloy Salmón de los Señores Maquineros",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-2",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1409",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-3",
+      "title": "Juventud Wacas Estrellas del Gran Poder Rey de Wacas",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-3",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1411",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-4",
+      "title": "Morenada La Paz Unión de Bordadores del Gran Poder A.M.A.B.A.",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-4",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2017C-1622",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-5",
+      "title": "Mallkus Perdidos en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-5",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1412",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-6",
+      "title": "Morenada Juventud San Pedro Residentes de Achacachi Los Catedráticos",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-6",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1413",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-7",
+      "title": "Luminosos en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-7",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2017C-1620",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-8",
+      "title": "Morenada Juventud Diamantes de La Paz en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-8",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1414",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-9",
+      "title": "Fraternidad Internacional Arte Illimani",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-9",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1415",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-10",
+      "title": "Los Verdaderos Rebeldes Extraños del Pelo Largo",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-10",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1416",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-11",
+      "title": "Waca Tokh’oris de La Paz Aymaras de Bolivia",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-11",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1417",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-12",
+      "title": "Caporales Shoppistas del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-12",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1418",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-13",
+      "title": "Morenada Artística Trinidad",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-13",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2017C-1621",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-14",
+      "title": "Caporales Urus del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-14",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2017C-1623",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-15",
+      "title": "Negritos del Colegio Nacional Ayacucho",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-15",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1419",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-16",
+      "title": "Los Verdaderos Líderes de la Juventud Morenada Siempre Vacunos de La Paz",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-16",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1420",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-17",
+      "title": "Los X del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-17",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1475",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-18",
+      "title": "Cullaguada Laikas del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-18",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1421",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-19",
+      "title": "Zánganos de Sopocachi",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-19",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1422",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-20",
+      "title": "Morenada Juventud Unión Comercial del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-20",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1423",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-21",
+      "title": "Reyes Relámpagos de Santiago de Ojje",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-21",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2017C-1625",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-22",
+      "title": "Juventud Rosas Residentes de Viacha Los Legítimos",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-22",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1424",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-23",
+      "title": "Caporales Hermanos Escalier",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-23",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1425",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-24",
+      "title": "Verdaderos Mosaicos en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-24",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1426",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-25",
+      "title": "Bolivia Joven 77 Caporales del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-25",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1427",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-26",
+      "title": "Llamerada Verdaderos Indios del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-26",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1428",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-27",
+      "title": "Estrellas Nuevas del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-27",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1429",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-28",
+      "title": "Tinkus Arco Iris Boliviano en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-28",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1431",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-29",
+      "title": "Morenada Juventud Verdaderas Rosas de Viacha Revelación 82",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-29",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1432",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-30",
+      "title": "Rey Fíeros Caporales Chukiagu Producciones del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-30",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1433",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-31",
+      "title": "Juventud Fantásticos Aranzayas en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-31",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1434",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-32",
+      "title": "Señor de Mayo de Transporte Pesado La Paz",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-32",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1466",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-33",
+      "title": "Kullawada Mosaicos Amigos Dignos del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-33",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1435",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-34",
+      "title": "Porvenir Aymara",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-34",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1436",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-35",
+      "title": "Raymis en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-35",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1438",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-36",
+      "title": "Morenada Poderosa Plana Mayor La Familia Multitudinaria",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-36",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1439",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-37",
+      "title": "Internacional Juventud Relámpago del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-37",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2017C-1626",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-38",
+      "title": "Luminantes Inti Waras",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-38",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1440",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-39",
+      "title": "Comunidad 3 de Mayo",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-39",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1441",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-40",
+      "title": "Antawara La Paz",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-40",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1442",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-41",
+      "title": "Caporales Juvenil Brillantes – La Paz en el Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-41",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1443",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-42",
+      "title": "Llamerada San Andrés",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-42",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2017C-1627",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-43",
+      "title": "Tobas Villarroelistas",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-43",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1444",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-44",
+      "title": "Fraternidad 24 de Junio",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-44",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1445",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-45",
+      "title": "Caporales Simón Bolívar",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-45",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1446",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-46",
+      "title": "Centro Cultural Gente Nueva",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-46",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1447",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-47",
+      "title": "Morenada X del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-47",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1475",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-48",
+      "title": "Tobas Siempre Amigos Carahuatas del Pilcomayo",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-48",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2017C-1611",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-49",
+      "title": "La Nueva Elegancia en Gran Poder Morenos y Achachis Los Verdaderos Intocables",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-49",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1449",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-50",
+      "title": "1° Escuela de Hotelería y Turismo",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-50",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2017C-1612",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-51",
+      "title": "Fanáticos en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-51",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2017C-1613",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-52",
+      "title": "Corazones Jóvenes",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-52",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1450",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-53",
+      "title": "Eucaliptus La Paz del Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-53",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1451",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-54",
+      "title": "Tinkus Jina Villamista",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-54",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1452",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-55",
+      "title": "Kullawada Nuevo Amanecer",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-55",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1454",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-56",
+      "title": "Kullawada Los Paceños",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-56",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1458",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-57",
+      "title": "Caporales Amigos por Siempre",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-57",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1459",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-58",
+      "title": "Nueva Generación Viajeros La Paz – Charaña en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-58",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1460",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-59",
+      "title": "Jach’a Phujllay La Paz",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-59",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1461",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-60",
+      "title": "Tinkus Wistus Bolivia",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-60",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1462",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-61",
+      "title": "Morenos y Achachis Majestad Bolivia",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-61",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2017C-1614",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-62",
+      "title": "Folklórica y Cultural Tobas Agu’je",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-62",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2017C-1616",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-63",
+      "title": "Movimiento Cultural Saya Afroboliviana",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-63",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MC2012C-21",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-64",
+      "title": "Unión Folklórica y Cultural de Achachis y Morenos Señorial Illimani en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-64",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2017C-1618",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-65",
+      "title": "Morenada Poderosa Illimani de La Paz para el Mundo",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-65",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2017C-1619",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-66",
+      "title": "Caporales La Paz de los Andes 3D",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-66",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1463",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-67",
+      "title": "Sociedad de Morenos Bullangueros en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-67",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1467",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-68",
+      "title": "Caporales GEB",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-68",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1464",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-inventario-2017-69",
+      "title": "Sociedad Morenos La Paz Maravilla del Mundo en Gran Poder",
+      "section": "Fraternidades",
+      "type": "Inventario histórico",
+      "url": "pages/fraternidades.html#inventario-2017-69",
+      "summary": "Fraternidad registrada en el inventario estatal de 2017.",
+      "keywords": [
+        "MDCyT2016C-1465",
+        "2017"
+      ]
+    },
+    {
+      "id": "generated-ruta-2026",
+      "title": "Recorrido del Gran Poder 2026",
+      "section": "Recorrido y Agenda",
+      "type": "Itinerario histórico",
+      "url": "pages/recorrido.html?mapa=2026#recorrido",
+      "summary": "Avenida Mariano Baptista, a la altura del Cementerio General a Avenida Simón Bolívar, cerca de la calle Wenceslao Argandoña.",
+      "keywords": [
+        "Plaza Garita de Lima",
+        "Max Paredes",
+        "Avenida Buenos Aires",
+        "Pedro de la Gasca",
+        "Los Andes",
+        "Calle Antonio Gallardo y Santuario del Gran Poder",
+        "Plaza Gran Poder",
+        "Sagárnaga",
+        "Illampu",
+        "Plaza Eguino",
+        "Pando",
+        "Avenida Ismael Montes",
+        "Pérez Velasco",
+        "Avenida Mariscal Santa Cruz",
+        "Avenida Camacho",
+        "Avenida Simón Bolívar"
+      ]
+    },
+    {
+      "id": "generated-ruta-2025",
+      "title": "Recorrido del Gran Poder 2025",
+      "section": "Recorrido y Agenda",
+      "type": "Itinerario histórico",
+      "url": "pages/recorrido.html?mapa=2025#recorrido",
+      "summary": "Cementerio General a parque de los Monos.",
+      "keywords": []
+    },
+    {
+      "id": "generated-ruta-2024",
+      "title": "Recorrido del Gran Poder 2024",
+      "section": "Recorrido y Agenda",
+      "type": "Itinerario histórico",
+      "url": "pages/recorrido.html?mapa=2024#recorrido",
+      "summary": "avenida Mariano Baptista a avenida Wenceslao Argandoña, entre las avenidas Simón Bolívar y Del Ejército.",
+      "keywords": [
+        "plaza Garita de Lima",
+        "avenida Buenos Aires",
+        "calle Vicente Ochoa",
+        "calle Sebastián Segurola",
+        "calle Antonio Gallardo",
+        "plazuela Gran Poder",
+        "calle Sagárnaga",
+        "calle Illampu",
+        "plaza Vicenta Juaristi Eguino",
+        "calle José Manuel Pando",
+        "avenida Ismael Montes",
+        "avenida Mariscal Santa Cruz",
+        "avenida Camacho",
+        "avenida Simón Bolívar"
+      ]
+    },
+    {
+      "id": "generated-lanzamiento-2026",
+      "title": "Lanzamiento de la edición 2026",
+      "section": "Recorrido y Agenda",
+      "type": "Actividad histórica",
+      "url": "pages/recorrido.html?edicion=2026#actividad-lanzamiento-2026",
+      "summary": "Una entrada simbólica dio inicio a las actividades de la edición 2026. El lanzamiento se realizó en diciembre de 2025.",
+      "keywords": [
+        "2026",
+        "Lanzamiento",
+        "Avenida Entre Ríos y calle Los Andes"
+      ]
+    },
+    {
+      "id": "generated-cambio-manto-2026",
+      "title": "Cambio de manto de la imagen venerada",
+      "section": "Recorrido y Agenda",
+      "type": "Actividad histórica",
+      "url": "pages/recorrido.html?edicion=2026#actividad-cambio-manto-2026",
+      "summary": "La cobertura de Revista Qamasa documenta la ceremonia celebrada por el Preste Mayor en el santuario de la calle Antonio Gallardo.",
+      "keywords": [
+        "2026",
+        "Devoción",
+        "Santuario del Señor Jesús del Gran Poder"
+      ]
+    },
+    {
+      "id": "generated-procesion-preste-2026",
+      "title": "Misa y procesión del Preste Mayor",
+      "section": "Recorrido y Agenda",
+      "type": "Actividad histórica",
+      "url": "pages/recorrido.html?edicion=2026#actividad-procesion-preste-2026",
+      "summary": "Registro local de la misa y procesión celebradas en junio, antes de la Promesa y de la Entrada de la edición reprogramada.",
+      "keywords": [
+        "2026",
+        "Devoción",
+        "Santuario del Señor Jesús del Gran Poder"
+      ]
+    },
+    {
+      "id": "generated-promesa-2026",
+      "title": "Promesa al Señor Jesús del Gran Poder",
+      "section": "Recorrido y Agenda",
+      "type": "Actividad histórica",
+      "url": "pages/recorrido.html?edicion=2026#actividad-promesa-2026",
+      "summary": "Hora programada para la comitiva. El ingreso de las fraternidades se anunció para las 08:00.",
+      "keywords": [
+        "2026",
+        "Devoción",
+        "Avenida Baptista a plaza Eguino"
+      ]
+    },
+    {
+      "id": "generated-entrada-2026",
+      "title": "Entrada principal del Gran Poder",
+      "section": "Recorrido y Agenda",
+      "type": "Actividad histórica",
+      "url": "pages/recorrido.html?edicion=2026#actividad-entrada-2026",
+      "summary": "Hora prevista de inicio de las fraternidades. La concentración se anunció para las 07:00.",
+      "keywords": [
+        "2026",
+        "Entrada",
+        "Cementerio General a avenida Simón Bolívar"
+      ]
+    },
+    {
+      "id": "generated-diana-2026",
+      "title": "Diana del Gran Poder",
+      "section": "Recorrido y Agenda",
+      "type": "Actividad histórica",
+      "url": "pages/recorrido.html?edicion=2026#actividad-diana-2026",
+      "summary": "Celebración del domingo posterior a la Entrada. ABI documentó los preparativos de las fraternidades y sus presentaciones musicales.",
+      "keywords": [
+        "2026",
+        "Celebración",
+        "La Paz"
+      ]
+    },
+    {
+      "id": "generated-traspaso-preste-2026",
+      "title": "Misa de traspaso del Preste Mayor",
+      "section": "Recorrido y Agenda",
+      "type": "Actividad histórica",
+      "url": "pages/recorrido.html?edicion=2026#actividad-traspaso-preste-2026",
+      "summary": "Fecha y hora anunciadas en la cobertura previa de Revista Qamasa.",
+      "keywords": [
+        "2026",
+        "Devoción",
+        "Santuario del Señor Jesús del Gran Poder"
+      ]
+    },
+    {
+      "id": "generated-entrada-2023",
+      "title": "Entrada del Señor Jesús del Gran Poder",
+      "section": "Recorrido y Agenda",
+      "type": "Actividad histórica",
+      "url": "pages/recorrido.html?edicion=2023#actividad-entrada-2023",
+      "summary": "La comitiva abrió la Entrada con la imagen venerada y el acompañamiento de la Banda Municipal Eduardo Caba.",
+      "keywords": [
+        "2023",
+        "Entrada",
+        "La Paz"
+      ]
+    },
+    {
+      "id": "generated-foto-mercado-fiesta-gran-poder-2011",
+      "title": "Gran Poder en el mercado de Max Paredes",
+      "section": "Memoria",
+      "type": "Fotografía",
+      "url": "pages/memoria.html?foto=mercado-fiesta-gran-poder-2011#archivo",
+      "summary": "Registro de la fiesta en el mercado de Max Paredes, según la descripción de la autora o autor.",
+      "keywords": [
+        "Yurizzama",
+        "2011",
+        "CC BY-SA 4.0"
+      ]
+    },
+    {
+      "id": "generated-foto-gran-poder-2011",
+      "title": "La Paz, Gran Poder 2011",
+      "section": "Memoria",
+      "type": "Fotografía",
+      "url": "pages/memoria.html?foto=gran-poder-2011#archivo",
+      "summary": "Mujeres con vestimenta tradicional participan en la festividad de 2011.",
+      "keywords": [
+        "Senorhorst Jahnsen",
+        "2011",
+        "CC BY 2.0"
+      ]
+    },
+    {
+      "id": "generated-foto-morenada-gran-poder-2014",
+      "title": "Morenada, Gran Poder",
+      "section": "Memoria",
+      "type": "Fotografía",
+      "url": "pages/memoria.html?foto=morenada-gran-poder-2014#archivo",
+      "summary": "Integrantes de una morenada durante la festividad en La Paz.",
+      "keywords": [
+        "Carlillasa",
+        "2014",
+        "CC BY-SA 4.0"
+      ]
+    },
+    {
+      "id": "generated-foto-bailarin-morenada-gran-poder-2014",
+      "title": "Bailarín de morenada",
+      "section": "Memoria",
+      "type": "Fotografía",
+      "url": "pages/memoria.html?foto=bailarin-morenada-gran-poder-2014#archivo",
+      "summary": "Bailarín con máscara y vestimenta de morenada durante el Gran Poder.",
+      "keywords": [
+        "Carlillasa",
+        "2014",
+        "CC BY-SA 4.0"
+      ]
+    },
+    {
+      "id": "generated-foto-cholas-gran-poder-2014",
+      "title": "Cholas en el Gran Poder",
+      "section": "Memoria",
+      "type": "Fotografía",
+      "url": "pages/memoria.html?foto=cholas-gran-poder-2014#archivo",
+      "summary": "Registro de mujeres con vestimenta de chola durante la festividad.",
+      "keywords": [
+        "Carlillasa",
+        "2014",
+        "CC BY-SA 4.0"
+      ]
+    },
+    {
+      "id": "generated-foto-diablada-eucaliptus-gran-poder-2015",
+      "title": "Diablada Eucaliptus",
+      "section": "Memoria",
+      "type": "Fotografía",
+      "url": "pages/memoria.html?foto=diablada-eucaliptus-gran-poder-2015#archivo",
+      "summary": "Personajes de la Fraternidad Diablada Eucaliptus durante la entrada de 2015.",
+      "keywords": [
+        "Eucas",
+        "2015",
+        "CC BY-SA 4.0"
+      ]
+    },
+    {
+      "id": "generated-foto-caporales-gran-poder-2017",
+      "title": "Caporales en Gran Poder",
+      "section": "Memoria",
+      "type": "Fotografía",
+      "url": "pages/memoria.html?foto=caporales-gran-poder-2017#archivo",
+      "summary": "Bailarines de caporales durante el Gran Poder de 2017.",
+      "keywords": [
+        "Cahuana Ordoño Ruddy",
+        "2017",
+        "CC BY-SA 4.0"
+      ]
+    },
+    {
+      "id": "generated-foto-kullawada-gran-poder-2017",
+      "title": "Kullawada en Gran Poder",
+      "section": "Memoria",
+      "type": "Fotografía",
+      "url": "pages/memoria.html?foto=kullawada-gran-poder-2017#archivo",
+      "summary": "Bailarinas de Kullawada participan en el Gran Poder de 2017.",
+      "keywords": [
+        "Cahuana Ordoño Ruddy",
+        "2017",
+        "CC BY-SA 4.0"
+      ]
+    },
+    {
+      "id": "generated-foto-llamerada-gran-poder-2017",
+      "title": "Llamerada en Gran Poder",
+      "section": "Memoria",
+      "type": "Fotografía",
+      "url": "pages/memoria.html?foto=llamerada-gran-poder-2017#archivo",
+      "summary": "Participantes de Llamerada durante el Gran Poder de 2017.",
+      "keywords": [
+        "Cahuana Ordoño Ruddy",
+        "2017",
+        "CC BY-SA 4.0"
+      ]
+    },
+    {
+      "id": "generated-foto-mujeres-percusionistas-gran-poder-2023",
+      "title": "Mujeres percusionistas",
+      "section": "Memoria",
+      "type": "Fotografía",
+      "url": "pages/memoria.html?foto=mujeres-percusionistas-gran-poder-2023#archivo",
+      "summary": "Mujeres percusionistas participan en la entrada del Gran Poder de 2023.",
+      "keywords": [
+        "Carlillasa",
+        "2023",
+        "CC BY-SA 4.0"
+      ]
+    },
+    {
+      "id": "generated-foto-platilleros-gran-poder-2023",
+      "title": "Platilleros en Gran Poder",
+      "section": "Memoria",
+      "type": "Fotografía",
+      "url": "pages/memoria.html?foto=platilleros-gran-poder-2023#archivo",
+      "summary": "Platilleros avanzan durante la Festividad del Gran Poder de 2023.",
+      "keywords": [
+        "Carlillasa",
+        "2023",
+        "CC BY-SA 4.0"
+      ]
+    },
+    {
+      "id": "generated-foto-trajes-caporal-gran-poder-2023",
+      "title": "Trajes de caporal brillantes",
+      "section": "Memoria",
+      "type": "Fotografía",
+      "url": "pages/memoria.html?foto=trajes-caporal-gran-poder-2023#archivo",
+      "summary": "Detalle de trajes brillantes de caporal durante la festividad.",
+      "keywords": [
+        "Carlillasa",
+        "2023",
+        "CC BY-SA 4.0"
+      ]
+    },
+    {
+      "id": "generated-foto-tinku-gran-poder-2024",
+      "title": "Vestimenta de bailarina de Tinku",
+      "section": "Memoria",
+      "type": "Fotografía",
+      "url": "pages/memoria.html?foto=tinku-gran-poder-2024#archivo",
+      "summary": "Bailarina de Tinku con vestimenta bordada en la entrada de 2024.",
+      "keywords": [
+        "Manny Pardo",
+        "2024",
+        "CC BY-SA 4.0"
+      ]
+    },
+    {
+      "id": "generated-foto-bailarinas-pujllay-2023",
+      "title": "Bailarinas de pujllay en la Entrada",
+      "section": "Memoria",
+      "type": "Fotografía",
+      "url": "pages/memoria.html?foto=bailarinas-pujllay-2023#archivo",
+      "summary": "Bailarinas de pujllay durante la Entrada del Gran Poder de 2023 en la avenida Max Paredes.",
+      "keywords": [
+        "Carlillasa",
+        "2023",
+        "CC BY-SA 4.0"
+      ]
+    },
+    {
+      "id": "generated-foto-capa-inca-gran-poder-2023",
+      "title": "Detalle de la capa de un inca",
+      "section": "Memoria",
+      "type": "Fotografía",
+      "url": "pages/memoria.html?foto=capa-inca-gran-poder-2023#archivo",
+      "summary": "Detalle de la capa de un inca fotografiada durante el Gran Poder de 2023.",
+      "keywords": [
+        "Carlillasa",
+        "2023",
+        "CC BY-SA 4.0"
+      ]
+    },
+    {
+      "id": "generated-video-unesco-gran-poder-2019",
+      "title": "La festividad de la Santísima Trinidad del Señor Jesús del Gran Poder",
+      "section": "Multimedia",
+      "type": "Video institucional",
+      "url": "pages/multimedia.html?video=unesco-gran-poder-2019#videos",
+      "summary": "Documental asociado al expediente de inscripción de la festividad en la Lista Representativa del Patrimonio Cultural Inmaterial de la Humanidad.",
+      "keywords": [
+        "UNESCO",
+        "2018"
+      ]
+    },
+    {
+      "id": "generated-video-gamlp-gran-poder-2026",
+      "title": "Gran Poder 2026 · registro municipal",
+      "section": "Multimedia",
+      "type": "Video institucional",
+      "url": "pages/multimedia.html?video=gamlp-gran-poder-2026#videos",
+      "summary": "Registro difundido por el canal de la Alcaldía después de la Entrada de 2026.",
+      "keywords": [
+        "Alcaldía La Paz",
+        "2026"
+      ]
+    },
+    {
+      "id": "generated-video-btv-anuncio-gran-poder-2026",
+      "title": "Entrada del Gran Poder 2026 · anuncio",
+      "section": "Multimedia",
+      "type": "Video institucional",
+      "url": "pages/multimedia.html?video=btv-anuncio-gran-poder-2026#videos",
+      "summary": "Anuncio institucional de la cobertura especial de la Entrada del 1 de agosto de 2026.",
+      "keywords": [
+        "Bolivia TV Oficial",
+        "2026"
+      ]
+    }
+  ]
+}

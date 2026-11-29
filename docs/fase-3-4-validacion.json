@@ -1,0 +1,354 @@
+{
+  "generatedAt": "2026-11-25T14:47:41.275Z",
+  "pages": {
+    "inicio": {
+      "390": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 412308,
+        "axe": [],
+        "errors": []
+      },
+      "1024": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 501418,
+        "axe": [],
+        "errors": []
+      },
+      "1440": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 585200,
+        "axe": [],
+        "errors": []
+      }
+    },
+    "gran-poder": {
+      "390": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 172441,
+        "axe": [],
+        "errors": []
+      },
+      "1024": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 696271,
+        "axe": [],
+        "errors": []
+      },
+      "1440": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 335255,
+        "axe": [],
+        "errors": []
+      }
+    },
+    "danzas": {
+      "390": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 359123,
+        "axe": [],
+        "errors": []
+      },
+      "1024": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 725473,
+        "axe": [],
+        "errors": []
+      },
+      "1440": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 437645,
+        "axe": [],
+        "errors": []
+      }
+    },
+    "fraternidades": {
+      "390": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 243919,
+        "axe": [],
+        "errors": []
+      },
+      "1024": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 944497,
+        "axe": [],
+        "errors": []
+      },
+      "1440": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 406215,
+        "axe": [],
+        "errors": []
+      }
+    },
+    "vestimenta": {
+      "390": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 546666,
+        "axe": [],
+        "errors": []
+      },
+      "1024": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 1451070,
+        "axe": [],
+        "errors": []
+      },
+      "1440": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 864990,
+        "axe": [],
+        "errors": []
+      }
+    },
+    "recorrido": {
+      "390": {
+        "overflowX": 0,
+        "brokenImages": [
+          "https://tile.openstreetmap.org/13/2545/4476.png",
+          "https://tile.openstreetmap.org/13/2545/4475.png",
+          "https://tile.openstreetmap.org/13/2544/4476.png",
+          "https://tile.openstreetmap.org/13/2546/4476.png",
+          "https://tile.openstreetmap.org/13/2545/4477.png",
+          "https://tile.openstreetmap.org/13/2544/4475.png",
+          "https://tile.openstreetmap.org/13/2546/4475.png",
+          "https://tile.openstreetmap.org/13/2544/4477.png",
+          "https://tile.openstreetmap.org/13/2546/4477.png"
+        ],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 309441,
+        "axe": [],
+        "errors": []
+      },
+      "1024": {
+        "overflowX": 0,
+        "brokenImages": [
+          "https://tile.openstreetmap.org/13/2545/4476.png",
+          "https://tile.openstreetmap.org/13/2545/4477.png",
+          "https://tile.openstreetmap.org/13/2544/4476.png",
+          "https://tile.openstreetmap.org/13/2546/4476.png",
+          "https://tile.openstreetmap.org/13/2544/4477.png",
+          "https://tile.openstreetmap.org/13/2546/4477.png",
+          "https://tile.openstreetmap.org/13/2545/4475.png",
+          "https://tile.openstreetmap.org/13/2545/4478.png",
+          "https://tile.openstreetmap.org/13/2544/4475.png",
+          "https://tile.openstreetmap.org/13/2546/4475.png",
+          "https://tile.openstreetmap.org/13/2544/4478.png",
+          "https://tile.openstreetmap.org/13/2546/4478.png"
+        ],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 1186489,
+        "axe": [],
+        "errors": []
+      },
+      "1440": {
+        "overflowX": 0,
+        "brokenImages": [
+          "https://tile.openstreetmap.org/13/2545/4476.png",
+          "https://tile.openstreetmap.org/13/2545/4477.png",
+          "https://tile.openstreetmap.org/13/2544/4476.png",
+          "https://tile.openstreetmap.org/13/2546/4476.png",
+          "https://tile.openstreetmap.org/13/2544/4477.png",
+          "https://tile.openstreetmap.org/13/2546/4477.png",
+          "https://tile.openstreetmap.org/13/2545/4475.png",
+          "https://tile.openstreetmap.org/13/2545/4478.png",
+          "https://tile.openstreetmap.org/13/2544/4475.png",
+          "https://tile.openstreetmap.org/13/2546/4475.png",
+          "https://tile.openstreetmap.org/13/2544/4478.png",
+          "https://tile.openstreetmap.org/13/2546/4478.png",
+          "https://tile.openstreetmap.org/13/2543/4476.png",
+          "https://tile.openstreetmap.org/13/2547/4476.png",
+          "https://tile.openstreetmap.org/13/2543/4477.png",
+          "https://tile.openstreetmap.org/13/2547/4477.png",
+          "https://tile.openstreetmap.org/13/2543/4475.png",
+          "https://tile.openstreetmap.org/13/2547/4475.png",
+          "https://tile.openstreetmap.org/13/2543/4478.png",
+          "https://tile.openstreetmap.org/13/2547/4478.png"
+        ],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 472627,
+        "axe": [],
+        "errors": []
+      }
+    },
+    "memoria": {
+      "390": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 346521,
+        "axe": [],
+        "errors": []
+      },
+      "1024": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 474473,
+        "axe": [],
+        "errors": []
+      },
+      "1440": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 474473,
+        "axe": [],
+        "errors": []
+      }
+    },
+    "multimedia": {
+      "390": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 448649,
+        "axe": [],
+        "errors": []
+      },
+      "1024": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 704477,
+        "axe": [],
+        "errors": []
+      },
+      "1440": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 704477,
+        "axe": [],
+        "errors": []
+      }
+    }
+  },
+  "functionality": {
+    "danzas": {
+      "cards": 6,
+      "enriched": "La UNESCO presenta la morenada como la danza icónica del Gran Poder y la sitúa entre las danzas pesadas, denominadas así por el paso lento y el peso de los trajes.",
+      "dialog": true,
+      "focusRestored": true,
+      "filtered": 1
+    },
+    "fraternidades": {
+      "inventory": 69,
+      "filtered": 1
+    },
+    "memoria": {
+      "initial": 6,
+      "buttonVisible": true,
+      "after": 12,
+      "focus": "6",
+      "viewer": true
+    },
+    "search": {
+      "results": 3,
+      "invalidPhotoIndexed": false
+    },
+    "vestimenta": {
+      "opened": true,
+      "focusRestored": true
+    },
+    "multimedia": {
+      "opened": true,
+      "focusRestored": true,
+      "officialIframeOnDemand": true,
+      "externalPlaybackVerified": false
+    },
+    "recorrido": {
+      "zoomBefore": "13",
+      "zoomAfter": "14",
+      "offline": true
+    },
+    "mobileMenu": {
+      "inicio": true,
+      "gran-poder": true,
+      "danzas": true,
+      "fraternidades": true,
+      "vestimenta": true,
+      "recorrido": true,
+      "memoria": true,
+      "multimedia": true
+    }
+  }
+}

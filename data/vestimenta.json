@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "locale": "es-BO",
+  "status": "documentary-prototype",
+  "publication": {
+    "allowed": false,
+    "blockingReasons": [
+      "La galería no constituye un inventario exhaustivo de vestimenta ni bordado",
+      "Falta revisión especializada para atribuir materiales, técnicas y simbolismo a cada fotografía",
+      "Faltan créditos y contenidos documentales definitivos aprobados por el proyecto"
+    ]
+  },
+  "galleryPolicy": {
+    "isOfficialCompleteArchive": false,
+    "filtersEnabled": false,
+    "reason": "Los siete registros no forman grupos documentales suficientemente amplios para ofrecer filtros culturales responsables.",
+    "availableInteractions": [
+      "gallery-navigation",
+      "image-viewer",
+      "keyboard-navigation"
+    ]
+  },
+  "documentarySource": {
+    "title": "Fiesta y Poder",
+    "institution": "Fundación Cultural del Banco Central de Bolivia",
+    "url": "https://www.fundacionculturalbcb.gob.bo/documentos/fiesta-y-poder/fiesta-y-poder.pdf",
+    "consultedAt": "2026-11-20",
+    "sectionsUsed": [
+      "Bordadores en el periodo actual",
+      "Los trajes como portadores de elementos sagrados"
+    ]
+  },
+  "documentaryNotes": [
+    {
+      "id": "vestimenta",
+      "title": "La vestimenta",
+      "text": "La publicación consultada plantea que el traje de Moreno no debe entenderse solamente como accesorio o disfraz, sino en relación con el sentir religioso de quien lo porta.",
+      "sourceSection": "Los trajes como portadores de elementos sagrados",
+      "verification": "verified-source-summary"
+    },
+    {
+      "id": "bordado",
+      "title": "Bordado festivo",
+      "text": "La fuente distingue el bordado festivo de la danza, destinado a trajes folklóricos, dentro de los tipos de bordado producidos en torno al Gran Poder.",
+      "sourceSection": "Bordadores en el periodo actual",
+      "verification": "verified-source-summary"
+    },
+    {
+      "id": "proceso",
+      "title": "Trabajo en bastidor",
+      "text": "La fuente describe un trabajo de bastidor en el que la aguja pasa de una mano a otra y pequeñas puntadas de algodón sujetan los hilos metálicos mientras avanza el bordado.",
+      "sourceSection": "Los trajes como portadores de elementos sagrados",
+      "verification": "verified-source-summary"
+    },
+    {
+      "id": "mascaras-yeso",
+      "title": "Máscaras de yeso",
+      "text": "La publicación documenta una práctica artesanal en la que cada máscara de yeso es trabajada como pieza única, frente a procesos de reproducción por molde en otros materiales.",
+      "sourceSection": "Entrevista a artesano mascarero",
+      "verification": "verified-source-summary"
+    },
+    {
+      "id": "tiempos-mascaras",
+      "title": "Tiempo de elaboración",
+      "text": "El artesano entrevistado estima entre doce y quince días para una máscara de diablo y entre cinco y seis días para una de moreno, con variaciones según tamaño y cantidad.",
+      "sourceSection": "Entrevista a artesano mascarero",
+      "verification": "verified-attributed-testimony"
+    },
+    {
+      "id": "cambio-artesanal",
+      "title": "Continuidad y cambio",
+      "text": "La fuente registra cambios de materiales y de personajes, y presenta la preservación de técnicas tradicionales como una preocupación de los propios artesanos.",
+      "sourceSection": "Entrevista a artesano mascarero",
+      "verification": "verified-source-summary"
+    }
+  ],
+  "items": [
+    {
+      "id": "trajes-caporal-2023",
+      "title": "Trajes de caporal brillantes",
+      "visualType": "trajes",
+      "caption": "Registro de trajes de caporal durante la entrada folklórica del Gran Poder.",
+      "documentaryStatus": "photo-verified-details-pending",
+      "materials": null,
+      "techniques": null,
+      "symbolism": null,
+      "media": {
+        "author": "Carlillasa",
+        "dateCreated": "2023-06-03",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trajes_de_caporal_brillantes.jpg",
+        "src960": "../assets/images/gran-poder/trajes-caporal-gran-poder-2023-960.webp",
+        "src1920": "../assets/images/gran-poder/trajes-caporal-gran-poder-2023-1920.webp",
+        "width": 3024,
+        "height": 2176,
+        "focalPoint": "50% 42%",
+        "alt": "Detalle de trajes brillantes de caporal durante el Gran Poder de 2023"
+      }
+    },
+    {
+      "id": "detalle-bordado-moreno-2023",
+      "title": "Detalle de bordado en traje de moreno",
+      "visualType": "bordado",
+      "caption": "Vista posterior de un traje de moreno con ornamentación visible durante la festividad.",
+      "documentaryStatus": "photo-verified-details-pending",
+      "materials": null,
+      "techniques": null,
+      "symbolism": null,
+      "media": {
+        "author": "Carlillasa",
+        "dateCreated": "2023-06-03",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Detalle_de_bordado_en_traje_de_moreno.jpg",
+        "src960": "../assets/images/vestimenta/detalle-bordado-moreno-gran-poder-2023-960.webp",
+        "src1920": "../assets/images/vestimenta/detalle-bordado-moreno-gran-poder-2023-1920.webp",
+        "width": 2904,
+        "height": 2352,
+        "focalPoint": "50% 50%",
+        "alt": "Detalle posterior del bordado de un traje de moreno en el Gran Poder de 2023"
+      }
+    },
+    {
+      "id": "perlas-traje-moreno-2023",
+      "title": "Detalles con perlas de traje de moreno",
+      "visualType": "detalle",
+      "caption": "Registro cercano de la ornamentación y las hileras de cuentas visibles en trajes de moreno.",
+      "documentaryStatus": "photo-verified-details-pending",
+      "materials": null,
+      "techniques": null,
+      "symbolism": null,
+      "media": {
+        "author": "Carlillasa",
+        "dateCreated": "2023-06-03",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Detalles_con_perlas_de_traje_de_moreno.jpg",
+        "src960": "../assets/images/vestimenta/perlas-traje-moreno-gran-poder-2023-960.webp",
+        "src1920": "../assets/images/vestimenta/perlas-traje-moreno-gran-poder-2023-1920.webp",
+        "width": 1920,
+        "height": 2837,
+        "focalPoint": "50% 46%",
+        "alt": "Detalle de hileras de cuentas y ornamentación en trajes de moreno del Gran Poder de 2023"
+      }
+    },
+    {
+      "id": "mascara-verde-2014",
+      "title": "Máscara verde en el Gran Poder",
+      "visualType": "mascara",
+      "caption": "Primer plano de una máscara verde fotografiada durante el Gran Poder.",
+      "documentaryStatus": "photo-verified-details-pending",
+      "materials": null,
+      "techniques": null,
+      "symbolism": null,
+      "media": {
+        "author": "François Bianco",
+        "dateCreated": "2014-06-14",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_mask_at_Gran_Poder_(14246548570).jpg",
+        "src960": "../assets/images/vestimenta/mascara-verde-gran-poder-2014-960.webp",
+        "src1920": "../assets/images/vestimenta/mascara-verde-gran-poder-2014-1920.webp",
+        "width": 5472,
+        "height": 3648,
+        "focalPoint": "54% 42%",
+        "alt": "Primer plano de una máscara verde fotografiada durante el Gran Poder de 2014"
+      }
+    },
+    {
+      "id": "capa-inca-2023",
+      "title": "Detalle de la capa de un inca",
+      "visualType": "capa",
+      "caption": "Vista posterior de una capa de personaje inca durante la entrada folklórica.",
+      "documentaryStatus": "photo-verified-details-pending",
+      "materials": null,
+      "techniques": null,
+      "symbolism": null,
+      "media": {
+        "author": "Carlillasa",
+        "dateCreated": "2023-06-03",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Detalle_de_la_capa_de_un_inca,_Gran_Poder.jpg",
+        "src960": "../assets/images/vestimenta/capa-inca-gran-poder-2023-960.webp",
+        "src1920": "../assets/images/vestimenta/capa-inca-gran-poder-2023-1920.webp",
+        "width": 1776,
+        "height": 2669,
+        "focalPoint": "55% 48%",
+        "alt": "Detalle posterior de la capa roja de un personaje inca en el Gran Poder de 2023"
+      }
+    },
+    {
+      "id": "bailarin-morenada-2014",
+      "title": "Bailarín de morenada con máscara",
+      "visualType": "mascara-y-traje",
+      "caption": "Bailarín de morenada con máscara durante el Gran Poder.",
+      "documentaryStatus": "photo-verified-details-pending",
+      "materials": null,
+      "techniques": null,
+      "symbolism": null,
+      "media": {
+        "author": "Carlillasa",
+        "dateCreated": "2014-05-30",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bailar%C3%ADn_de_morenada,_Gran_Poder.jpg",
+        "src960": "../assets/images/gran-poder/bailarin-morenada-gran-poder-2014-960.webp",
+        "src1920": "../assets/images/gran-poder/bailarin-morenada-gran-poder-2014-1920.webp",
+        "width": 3648,
+        "height": 2432,
+        "focalPoint": "50% 46%",
+        "alt": "Bailarín de morenada con máscara durante el Gran Poder de 2014"
+      }
+    },
+    {
+      "id": "tinku-2024",
+      "title": "Vestimenta de bailarina de Tinku",
+      "visualType": "traje",
+      "caption": "Registro de una bailarina de Tinku durante la entrada del Gran Poder.",
+      "documentaryStatus": "photo-verified-details-pending",
+      "materials": null,
+      "techniques": null,
+      "symbolism": null,
+      "media": {
+        "author": "Manny Pardo",
+        "dateCreated": "2024-05-25",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vestimenta_de_bailarina_de_Tinku_en_la_entrada_del_Gran_Poder.jpg",
+        "src960": "../assets/images/danzas/tinku-gran-poder-2024-960.webp",
+        "src1920": "../assets/images/danzas/tinku-gran-poder-2024-1920.webp",
+        "width": 4000,
+        "height": 6000,
+        "focalPoint": "50% 34%",
+        "alt": "Bailarina de Tinku con vestimenta durante la entrada del Gran Poder de 2024"
+      }
+    }
+  ]
+}

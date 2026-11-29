@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "locale": "es-BO",
+  "consultedAt": "2026-11-24",
+  "publication": {
+    "allowed": false,
+    "reason": "Inventario de trabajo. La revisión documental no sustituye la aprobación cultural, editorial y legal final."
+  },
+  "sources": [
+    {"id":"radio-splendid-lanzamiento-2027","type":"launch-coverage","title":"Gran Poder 2027 se realizará el 22 de mayo y estrenará palco principal","authorOrInstitution":"Radio Splendid","publicationDate":"2026-11-25","url":"https://radiosplendid.bo/gran-poder-2027-se-realizara-el-22-de-mayo-y-estrenara-palco-principal/","accessedAt":"2026-11-29","verificationStatus":"verified-reference-only","supports":["día anunciado para la Entrada de 2027; no aporta hora ni itinerario completo"]},
+    {"id":"gamlp-entrada-2023","type":"municipal-report","title":"Con la imagen del Gran Poder por delante, Alcalde inicia entrada y activa ‘ejército de drones’","authorOrInstitution":"GAMLP / AMUN","publicationDate":"2023-06-03","url":"https://lapaz.bo/con-la-imagen-del-gran-poder-por-delante-alcalde-inicia-entrada-y-activa-ejercito-de-drones/","accessedAt":"2026-11-25","verificationStatus":"verified-institutional","supports":["agenda histórica de 2023"]},
+    {"id":"gamlp-mapa-2023","type":"municipal-map-index","title":"Mapa Gran Poder 2023","authorOrInstitution":"GAMLP","publicationDate":"2023-05-31","url":"https://lapaz.bo/mapa-gran-poder-2023/","accessedAt":"2026-11-25","verificationStatus":"verified-reference-only","supports":["existencia del mapa municipal de 2023"]},
+    {
+      "id": "unesco-element-01389",
+      "type": "institutional-record",
+      "title": "Festividad del Señor Jesús del Gran Poder en la ciudad de La Paz el día de la Santísima Trinidad",
+      "authorOrInstitution": "UNESCO — Patrimonio Cultural Inmaterial",
+      "publicationDate": "2019-12-11",
+      "url": "https://ich.unesco.org/es/RL/la-fiesta-de-la-santisima-trinidad-del-senor-jesus-del-gran-poder-en-la-ciudad-de-la-paz-01389",
+      "accessedAt": "2026-11-24",
+      "verificationStatus": "verified-primary",
+      "supports": ["reconocimiento UNESCO", "descripción de la festividad", "fraternidades", "música", "danzas", "transmisión"]
+    },
+    {
+      "id": "unesco-decision-14-com-10-b-5",
+      "type": "institutional-decision",
+      "title": "Decisión del Comité Intergubernamental 14.COM 10.b.5",
+      "authorOrInstitution": "UNESCO",
+      "publicationDate": "2019-12-11",
+      "url": "https://ich.unesco.org/en/Decisions/14.COM/10.b.5",
+      "accessedAt": "2026-11-24",
+      "verificationStatus": "verified-primary",
+      "supports": ["inscripción en la Lista Representativa", "cohesión social", "transmisión familiar", "salvaguardia"]
+    },
+    {
+      "id": "unesco-consent-38112",
+      "type": "nomination-annex",
+      "title": "Consentimiento libre, previo e informado de la ACFGP",
+      "authorOrInstitution": "Asociación de Conjuntos Folklóricos del Gran Poder / expediente UNESCO",
+      "publicationDate": "2017-01",
+      "url": "https://ich.unesco.org/doc/src/38112.pdf",
+      "accessedAt": "2026-11-24",
+      "verificationStatus": "verified-primary",
+      "supports": ["fundación de la ACFGP", "reconocimientos de 1995 y 2002", "69 fraternidades en la candidatura"]
+    },
+    {
+      "id": "unesco-inventory-41790",
+      "type": "national-inventory-annex",
+      "title": "Inventarios nacionales de la Festividad del Gran Poder",
+      "authorOrInstitution": "Ministerio de Culturas y Turismo / expediente UNESCO",
+      "publicationDate": "2018-09-14",
+      "url": "https://ich.unesco.org/doc/src/41790.pdf",
+      "accessedAt": "2026-11-24",
+      "verificationStatus": "verified-primary",
+      "supports": ["registro estatal de 69 fraternidades", "inventario fotográfico MUSEF 1975–2017", "inventarios audiovisuales", "bordado litúrgico"]
+    },
+    {
+      "id": "unesco-slideshow-01389",
+      "type": "nomination-photographs",
+      "title": "Fotografías del expediente de candidatura 01389",
+      "authorOrInstitution": "UNESCO / Juan Yupanqui",
+      "publicationDate": "2016",
+      "url": "https://ich.unesco.org/es/10b-lista-representativa-01098?call=slideshow&id=01389&include=slideshow_inc.php&mode=scroll&width=620",
+      "accessedAt": "2026-11-24",
+      "verificationStatus": "verified-reference-only",
+      "rightsNotes": "Se usan los textos documentales del expediente; no se descargan ni reutilizan las fotografías sin una licencia separada.",
+      "supports": ["morenada", "caporales", "kullawada", "prestes", "procesión"]
+    },
+    {
+      "id": "gamlp-gran-poder-unesco",
+      "type": "municipal-article",
+      "title": "Gran Poder UNESCO",
+      "authorOrInstitution": "Gobierno Autónomo Municipal de La Paz",
+      "publicationDate": "2019",
+      "url": "https://lapaz.bo/agendajiwaki/gran-poder-unesco/",
+      "accessedAt": "2026-11-24",
+      "verificationStatus": "verified-institutional",
+      "supports": ["entrada de 1964", "fundación ACFGP en 1974", "expansión urbana de 1975", "inscripción UNESCO"]
+    },
+    {
+      "id": "gamlp-tourism-gran-poder",
+      "type": "municipal-tourism-record",
+      "title": "Fiesta del Señor Jesús del Gran Poder",
+      "authorOrInstitution": "Gobierno Autónomo Municipal de La Paz — Turismo",
+      "publicationDate": "2026",
+      "url": "https://lapaz.bo/turismo/gran-poder/",
+      "accessedAt": "2026-11-24",
+      "verificationStatus": "verified-institutional",
+      "supports": ["síntesis cultural", "danzas participantes", "devoción", "periodicidad"]
+    },
+    {
+      "id": "gamlp-documentary-2023",
+      "type": "municipal-article",
+      "title": "Documental del Gran Poder muestra historia, la fe y devoción que moviliza a bailarines",
+      "authorOrInstitution": "Gobierno Autónomo Municipal de La Paz / AMUN",
+      "publicationDate": "2023-06-02",
+      "url": "https://lapaz.bo/documental-del-gran-poder-muestra-historia-la-fe-y-devocion-que-moviliza-a-bailarines/",
+      "accessedAt": "2026-11-24",
+      "verificationStatus": "verified-institutional",
+      "supports": ["fe y promesa", "procesión danzada", "expansión al Prado en 1975", "testimonios publicados"]
+    },
+    {
+      "id": "fcbcb-fiesta-y-poder",
+      "type": "institutional-publication",
+      "title": "Fiesta y Poder",
+      "authorOrInstitution": "Fundación Cultural del Banco Central de Bolivia",
+      "publicationDate": "2022",
+      "url": "https://www.fundacionculturalbcb.gob.bo/documentos/fiesta-y-poder/fiesta-y-poder.pdf",
+      "accessedAt": "2026-11-24",
+      "verificationStatus": "verified-institutional",
+      "supports": ["bordado festivo", "trabajo en bastidor", "máscaras de yeso", "transmisión artesanal"]
+    },
+    {
+      "id": "gamlp-route-2024",
+      "type": "municipal-article",
+      "title": "¡Atención! Esta es la ruta del Gran Poder para este sábado",
+      "authorOrInstitution": "Agencia Municipal de Noticias",
+      "publicationDate": "2024-05-22",
+      "url": "https://amun.bo/atencion-esta-es-la-ruta-del-gran-poder-para-este-sabado/",
+      "accessedAt": "2026-11-24",
+      "verificationStatus": "verified-institutional",
+      "supports": ["itinerario textual histórico 2024"]
+    },
+    {
+      "id": "gamlp-route-2025",
+      "type": "municipal-article",
+      "title": "Gran Poder 2025: Fe, cultura y devoción rumbo al Bicentenario",
+      "authorOrInstitution": "Gobierno Autónomo Municipal de La Paz",
+      "publicationDate": "2025-05-05",
+      "url": "https://lapaz.bo/agendajiwaki/gran-poder-2025-fe-cultura-y-devocion-rumbo-al-bicentenario/",
+      "accessedAt": "2026-11-24",
+      "verificationStatus": "verified-institutional",
+      "supports": ["extremos del recorrido histórico 2025"]
+    },
+    {
+      "id": "gamlp-route-2026",
+      "type": "municipal-article",
+      "title": "Alcaldía pondrá a punto recorrido para la entrada del Gran Poder",
+      "authorOrInstitution": "Gobierno Autónomo Municipal de La Paz",
+      "publicationDate": "2026-07-15",
+      "url": "https://lapaz.bo/alcaldia-pondra-a-punto-recorrido-para-que-entrada-del-gran-poder-sea-una-fiesta-sensacional-reactive-la-economia-y-el-animo-de-los-pacenos/",
+      "accessedAt": "2026-11-24",
+      "verificationStatus": "verified-institutional",
+      "supports": ["extremos del recorrido histórico 2026"]
+    }
+  ]
+}

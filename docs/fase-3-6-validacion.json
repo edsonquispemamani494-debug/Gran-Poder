@@ -1,0 +1,314 @@
+{
+  "generatedAt": "2026-11-25T17:12:24.356Z",
+  "browser": "157.0.4341.60",
+  "executablePath": "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
+  "pages": {
+    "inicio": {
+      "390": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 624559,
+        "axe": [],
+        "errors": []
+      },
+      "1024": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 723927,
+        "axe": [],
+        "errors": []
+      },
+      "1440": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 807709,
+        "axe": [],
+        "errors": []
+      }
+    },
+    "gran-poder": {
+      "390": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 377195,
+        "axe": [],
+        "errors": []
+      },
+      "1024": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 901025,
+        "axe": [],
+        "errors": []
+      },
+      "1440": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 540009,
+        "axe": [],
+        "errors": []
+      }
+    },
+    "danzas": {
+      "390": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 1065198,
+        "axe": [],
+        "errors": []
+      },
+      "1024": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 1431548,
+        "axe": [],
+        "errors": []
+      },
+      "1440": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 1143806,
+        "axe": [],
+        "errors": []
+      }
+    },
+    "fraternidades": {
+      "390": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 475951,
+        "axe": [],
+        "errors": []
+      },
+      "1024": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 1176529,
+        "axe": [],
+        "errors": []
+      },
+      "1440": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 638247,
+        "axe": [],
+        "errors": []
+      }
+    },
+    "vestimenta": {
+      "390": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 727860,
+        "axe": [],
+        "errors": []
+      },
+      "1024": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 1563978,
+        "axe": [],
+        "errors": []
+      },
+      "1440": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 977898,
+        "axe": [],
+        "errors": []
+      }
+    },
+    "recorrido": {
+      "390": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 516461,
+        "axe": [],
+        "errors": []
+      },
+      "1024": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 1393509,
+        "axe": [],
+        "errors": []
+      },
+      "1440": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 679647,
+        "axe": [],
+        "errors": []
+      }
+    },
+    "memoria": {
+      "390": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 518133,
+        "axe": [],
+        "errors": []
+      },
+      "1024": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 646085,
+        "axe": [],
+        "errors": []
+      },
+      "1440": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 665073,
+        "axe": [],
+        "errors": []
+      }
+    },
+    "multimedia": {
+      "390": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 749361,
+        "axe": [],
+        "errors": []
+      },
+      "1024": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 1005189,
+        "axe": [],
+        "errors": []
+      },
+      "1440": {
+        "overflowX": 0,
+        "brokenImages": [],
+        "missingAlt": 0,
+        "h1": 1,
+        "noindex": true,
+        "localResourceBytes": 1024177,
+        "axe": [],
+        "errors": []
+      }
+    }
+  },
+  "functionality": {
+    "danzas": {
+      "cards": 6,
+      "enriched": "La UNESCO presenta la morenada como la danza icónica del Gran Poder y la sitúa entre las danzas pesadas, denominadas así por el paso lento y el peso de los trajes.",
+      "dialog": true,
+      "focusRestored": true,
+      "filtered": 1
+    },
+    "fraternidades": {
+      "inventory": 69,
+      "filtered": 1
+    },
+    "memoria": {
+      "initial": 6,
+      "buttonVisible": true,
+      "after": 12,
+      "focus": "6",
+      "viewer": true
+    },
+    "search": {
+      "results": 5,
+      "invalidPhotoIndexed": false
+    },
+    "vestimenta": {
+      "opened": true,
+      "focusRestored": true
+    },
+    "multimedia": {
+      "opened": true,
+      "focusRestored": true,
+      "officialIframeOnDemand": true,
+      "externalPlaybackVerified": false
+    },
+    "recorrido": {
+      "zoomBefore": "14",
+      "zoomAfter": "15",
+      "offline": true,
+      "markers": "4",
+      "segments": "1"
+    },
+    "mobileMenu": {
+      "inicio": true,
+      "gran-poder": true,
+      "danzas": true,
+      "fraternidades": true,
+      "vestimenta": true,
+      "recorrido": true,
+      "memoria": true,
+      "multimedia": true
+    }
+  }
+}

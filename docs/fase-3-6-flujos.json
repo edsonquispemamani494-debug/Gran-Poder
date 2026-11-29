@@ -1,0 +1,42 @@
+{
+  "directorio": {
+    "promesa": 74,
+    "entradaCorroborada": 2,
+    "paginacion": true,
+    "filtro": true,
+    "ordenAlfabetico": true,
+    "enlaceMismaPagina": true
+  },
+  "danzas": {
+    "fichasIlustradas": 6,
+    "inventario": 13,
+    "alias": true
+  },
+  "buscador": {
+    "parcial": true,
+    "teclado": true,
+    "enlaceExacto": true
+  },
+  "agenda": {
+    "filtros": true,
+    "fechaOficialPendiente": "Programación 2027 · por confirmar"
+  },
+  "mapa": {
+    "markers": 4,
+    "segments": 1,
+    "zoomRecenter": true,
+    "markerKeyboard": true,
+    "network": "● Mapa base conectado. Referencias del archivo histórico."
+  },
+  "multimedia": {
+    "opciones": 3,
+    "iframeBajoDemanda": true,
+    "autoplay": false,
+    "reproduccionMunicipal": "no comprobada"
+  },
+  "cuentaRegresiva": {
+    "produccionLocalInactiva": true,
+    "simulacionAislada": true
+  },
+  "erroresJavaScript": []
+}

@@ -1,0 +1,1446 @@
+{
+  "version": 1,
+  "locale": "es-BO",
+  "status": "partial-documentary-selection",
+  "publication": {
+    "allowed": false,
+    "blockingReasons": [
+      "El inventario de 69 colectividades corresponde a 2017 y no constituye un padrón vigente",
+      "Dos registros visuales no identifican la afiliación institucional",
+      "Faltan fuentes verificadas para historia, fundación, integrantes y trayectoria de cada colectividad"
+    ]
+  },
+  "directoryPolicy": {
+    "isOfficialCompleteList": false,
+    "culturalCategoriesEnabled": false,
+    "availableFilters": [
+      "text-search",
+      "documentary-status"
+    ],
+    "availableSorts": [
+      "guide-order",
+      "name-ascending"
+    ],
+    "note": "Solo se incluyen entidades o registros visuales respaldados por las fuentes fotográficas verificadas."
+  },
+  "profiles": [
+    {
+      "records": ["inventario-2017-1", "promesa-2026-01", "entrada-2026-01", "entrada-2026-transcripcion-01"],
+      "foundationDate": "19 de mayo de 1927, según AMUN",
+      "history": "La nota municipal sitúa su fundación entre Illampu y Max Paredes, bajo el nombre Diablada de La Paz. En 2023 encabezó el paso de las fraternidades en la Entrada.",
+      "dance": "Diablada",
+      "sourceIds": ["gamlp-diablada-bordadores-2023"],
+      "photoReferences": [{"label":"Ver las fotografías en la nota municipal de 2023","url":"https://lapaz.bo/arranca-la-fuerza-del-gran-poder-con-diablada-union-de-bordadores-en-sus-97-anos-de-vida/"}]
+    },
+    {
+      "records": ["inventario-2017-53", "promesa-2026-51", "entrada-2026-transcripcion-52", "diablada-eucaliptus"],
+      "visualRecordId": "diablada-eucaliptus",
+      "dance": "Diablada",
+      "history": "El registro fotográfico de 2015 identifica la figura de los Siete Pecados en su participación en la Entrada del Gran Poder.",
+      "photoReferences": [{"label":"Ángel y Buzos Dorados · Eucas · CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:Fraternidad_Diablada_Eucaliptus_La_Paz_del_G.P._Angel_y_los_Buzos_Dorados_en_la_Fiesta_del_Gran_Poder.jpg"}]
+    },
+    {
+      "records": ["inventario-2017-42", "promesa-2026-41", "entrada-2026-transcripcion-41"],
+      "dance": "Llamerada",
+      "history": "La agrupación surgió de la participación de la UMSA en el Gran Poder. Fernando Cajías sitúa su refundación el 6 de marzo de 1986 y documenta su participación ese año en la Entrada. La fraternidad también participó en la primera Entrada Universitaria en 1988.",
+      "sourceIds": ["cajias-llamerada", "gamlp-tricolor-2023"]
+    },
+    {
+      "records": ["inventario-2017-6", "promesa-2026-06", "entrada-2026-transcripcion-06"],
+      "dance": "Morenada",
+      "history": "El Archivo de La Paz conserva invitaciones y registros de los Catedráticos correspondientes a 2007 y 2008. El catálogo describe documentación de bloques, pasantes y actividades.",
+      "sourceIds": ["alp-umsa-gran-poder"]
+    },
+    {
+      "records": ["inventario-2017-49", "promesa-2026-47", "entrada-2026-transcripcion-47"],
+      "dance": "Morenada",
+      "history": "El Archivo de La Paz conserva invitaciones de los Verdaderos Intocables para el Gran Poder, entre ellas programas de 2004, 2005 y 2008 con referencias a ensayos, bloques y bandas.",
+      "sourceIds": ["alp-umsa-gran-poder"]
+    },
+    {
+      "records": ["inventario-2017-64", "promesa-2026-56", "entrada-2026-transcripcion-57"],
+      "dance": "Morenada",
+      "history": "El Archivo de La Paz registra invitaciones y un calendario de actividades de la Fraternidad Señorial Illimani para la gestión 2008.",
+      "sourceIds": ["alp-umsa-gran-poder"]
+    },
+    {
+      "records": ["inventario-2017-3", "promesa-2026-03", "entrada-2026-transcripcion-03"],
+      "dance": "Waka waka",
+      "history": "La crónica municipal de la Entrada de 2023 registra su paso tras la Diablada Tradicional Unión de Bordadores y la Morenada Comercial Eloy Salmón.",
+      "sourceIds": ["gamlp-comitiva-2023"]
+    },
+    {
+      "records": ["inventario-2017-2", "promesa-2026-02", "entrada-2026-transcripcion-02"],
+      "dance": "Morenada",
+      "history": "En la Entrada de 2023 esta morenada pasó inmediatamente después de la Diablada Tradicional Unión de Bordadores, según la cobertura municipal.",
+      "sourceIds": ["gamlp-comitiva-2023"]
+    },
+    {
+      "records": ["inventario-2017-33", "promesa-2026-32", "entrada-2026-transcripcion-31"],
+      "dance": "Kullawada",
+      "history": "La Alcaldía documentó su presentación en 2023 y describió el uso de los colores de la bandera boliviana en las perlas de los sombreros.",
+      "sourceIds": ["gamlp-tricolor-2023"]
+    },
+    {
+      "records": ["inventario-2017-39", "promesa-2026-38", "entrada-2026-transcripcion-38"],
+      "dance": "Suri sicuris",
+      "history": "En su cobertura de 2023, la Alcaldía documentó la participación de este conjunto de Italaque y describió el uso de ponchos y sombreros con la tricolor.",
+      "sourceIds": ["gamlp-tricolor-2023"]
+    }
+  ],
+  "officialInventory": {
+    "status": "historical-institutional-inventory",
+    "isCurrentOfficialRoster": false,
+    "referenceYear": 2017,
+    "source": {
+      "title": "Inventarios nacionales de la Festividad del Gran Poder",
+      "institution": "Ministerio de Culturas y Turismo / expediente UNESCO",
+      "url": "https://ich.unesco.org/doc/src/41790.pdf",
+      "accessedAt": "2026-11-24"
+    },
+    "note": "Selección de nombres de consulta, algunos abreviados, y códigos transcritos del inventario histórico de 2017. Para la denominación íntegra y posibles códigos repetidos, consultar el documento original.",
+    "items": [
+      {
+        "number": 1,
+        "name": "Diablada Juventud Tradicional Unión de Bordadores del Gran Poder de La Paz",
+        "code": "MDCyT2016C-1410"
+      },
+      {
+        "number": 2,
+        "name": "Gran Tradicional Fraternidad Morenada Comercial Eloy Salmón de los Señores Maquineros",
+        "code": "MDCyT2016C-1409"
+      },
+      {
+        "number": 3,
+        "name": "Juventud Wacas Estrellas del Gran Poder Rey de Wacas",
+        "code": "MDCyT2016C-1411"
+      },
+      {
+        "number": 4,
+        "name": "Morenada La Paz Unión de Bordadores del Gran Poder A.M.A.B.A.",
+        "code": "MDCyT2017C-1622"
+      },
+      {
+        "number": 5,
+        "name": "Mallkus Perdidos en Gran Poder",
+        "code": "MDCyT2016C-1412"
+      },
+      {
+        "number": 6,
+        "name": "Morenada Juventud San Pedro Residentes de Achacachi Los Catedráticos",
+        "code": "MDCyT2016C-1413"
+      },
+      {
+        "number": 7,
+        "name": "Luminosos en Gran Poder",
+        "code": "MDCyT2017C-1620"
+      },
+      {
+        "number": 8,
+        "name": "Morenada Juventud Diamantes de La Paz en Gran Poder",
+        "code": "MDCyT2016C-1414"
+      },
+      {
+        "number": 9,
+        "name": "Fraternidad Internacional Arte Illimani",
+        "code": "MDCyT2016C-1415"
+      },
+      {
+        "number": 10,
+        "name": "Los Verdaderos Rebeldes Extraños del Pelo Largo",
+        "code": "MDCyT2016C-1416"
+      },
+      {
+        "number": 11,
+        "name": "Waca Tokh’oris de La Paz Aymaras de Bolivia",
+        "code": "MDCyT2016C-1417"
+      },
+      {
+        "number": 12,
+        "name": "Caporales Shoppistas del Gran Poder",
+        "code": "MDCyT2016C-1418"
+      },
+      {
+        "number": 13,
+        "name": "Morenada Artística Trinidad",
+        "code": "MDCyT2017C-1621"
+      },
+      {
+        "number": 14,
+        "name": "Caporales Urus del Gran Poder",
+        "code": "MDCyT2017C-1623"
+      },
+      {
+        "number": 15,
+        "name": "Negritos del Colegio Nacional Ayacucho",
+        "code": "MDCyT2016C-1419"
+      },
+      {
+        "number": 16,
+        "name": "Los Verdaderos Líderes de la Juventud Morenada Siempre Vacunos de La Paz",
+        "code": "MDCyT2016C-1420"
+      },
+      {
+        "number": 17,
+        "name": "Los X del Gran Poder",
+        "code": "MDCyT2016C-1475"
+      },
+      {
+        "number": 18,
+        "name": "Cullaguada Laikas del Gran Poder",
+        "code": "MDCyT2016C-1421"
+      },
+      {
+        "number": 19,
+        "name": "Zánganos de Sopocachi",
+        "code": "MDCyT2016C-1422"
+      },
+      {
+        "number": 20,
+        "name": "Morenada Juventud Unión Comercial del Gran Poder",
+        "code": "MDCyT2016C-1423"
+      },
+      {
+        "number": 21,
+        "name": "Reyes Relámpagos de Santiago de Ojje",
+        "code": "MDCyT2017C-1625"
+      },
+      {
+        "number": 22,
+        "name": "Juventud Rosas Residentes de Viacha Los Legítimos",
+        "code": "MDCyT2016C-1424"
+      },
+      {
+        "number": 23,
+        "name": "Caporales Hermanos Escalier",
+        "code": "MDCyT2016C-1425"
+      },
+      {
+        "number": 24,
+        "name": "Verdaderos Mosaicos en Gran Poder",
+        "code": "MDCyT2016C-1426"
+      },
+      {
+        "number": 25,
+        "name": "Bolivia Joven 77 Caporales del Gran Poder",
+        "code": "MDCyT2016C-1427"
+      },
+      {
+        "number": 26,
+        "name": "Llamerada Verdaderos Indios del Gran Poder",
+        "code": "MDCyT2016C-1428"
+      },
+      {
+        "number": 27,
+        "name": "Estrellas Nuevas del Gran Poder",
+        "code": "MDCyT2016C-1429"
+      },
+      {
+        "number": 28,
+        "name": "Tinkus Arco Iris Boliviano en Gran Poder",
+        "code": "MDCyT2016C-1431"
+      },
+      {
+        "number": 29,
+        "name": "Morenada Juventud Verdaderas Rosas de Viacha Revelación 82",
+        "code": "MDCyT2016C-1432"
+      },
+      {
+        "number": 30,
+        "name": "Rey Fíeros Caporales Chukiagu Producciones del Gran Poder",
+        "code": "MDCyT2016C-1433"
+      },
+      {
+        "number": 31,
+        "name": "Juventud Fantásticos Aranzayas en Gran Poder",
+        "code": "MDCyT2016C-1434"
+      },
+      {
+        "number": 32,
+        "name": "Señor de Mayo de Transporte Pesado La Paz",
+        "code": "MDCyT2016C-1466"
+      },
+      {
+        "number": 33,
+        "name": "Kullawada Mosaicos Amigos Dignos del Gran Poder",
+        "code": "MDCyT2016C-1435"
+      },
+      {
+        "number": 34,
+        "name": "Porvenir Aymara",
+        "code": "MDCyT2016C-1436"
+      },
+      {
+        "number": 35,
+        "name": "Raymis en Gran Poder",
+        "code": "MDCyT2016C-1438"
+      },
+      {
+        "number": 36,
+        "name": "Morenada Poderosa Plana Mayor La Familia Multitudinaria",
+        "code": "MDCyT2016C-1439"
+      },
+      {
+        "number": 37,
+        "name": "Internacional Juventud Relámpago del Gran Poder",
+        "code": "MDCyT2017C-1626"
+      },
+      {
+        "number": 38,
+        "name": "Luminantes Inti Waras",
+        "code": "MDCyT2016C-1440"
+      },
+      {
+        "number": 39,
+        "name": "Comunidad 3 de Mayo",
+        "code": "MDCyT2016C-1441"
+      },
+      {
+        "number": 40,
+        "name": "Antawara La Paz",
+        "code": "MDCyT2016C-1442"
+      },
+      {
+        "number": 41,
+        "name": "Caporales Juvenil Brillantes – La Paz en el Gran Poder",
+        "code": "MDCyT2016C-1443"
+      },
+      {
+        "number": 42,
+        "name": "Llamerada San Andrés",
+        "code": "MDCyT2017C-1627"
+      },
+      {
+        "number": 43,
+        "name": "Tobas Villarroelistas",
+        "code": "MDCyT2016C-1444"
+      },
+      {
+        "number": 44,
+        "name": "Fraternidad 24 de Junio",
+        "code": "MDCyT2016C-1445"
+      },
+      {
+        "number": 45,
+        "name": "Caporales Simón Bolívar",
+        "code": "MDCyT2016C-1446"
+      },
+      {
+        "number": 46,
+        "name": "Centro Cultural Gente Nueva",
+        "code": "MDCyT2016C-1447"
+      },
+      {
+        "number": 47,
+        "name": "Morenada X del Gran Poder",
+        "code": "MDCyT2016C-1475"
+      },
+      {
+        "number": 48,
+        "name": "Tobas Siempre Amigos Carahuatas del Pilcomayo",
+        "code": "MDCyT2017C-1611"
+      },
+      {
+        "number": 49,
+        "name": "La Nueva Elegancia en Gran Poder Morenos y Achachis Los Verdaderos Intocables",
+        "code": "MDCyT2016C-1449"
+      },
+      {
+        "number": 50,
+        "name": "1° Escuela de Hotelería y Turismo",
+        "code": "MDCyT2017C-1612"
+      },
+      {
+        "number": 51,
+        "name": "Fanáticos en Gran Poder",
+        "code": "MDCyT2017C-1613"
+      },
+      {
+        "number": 52,
+        "name": "Corazones Jóvenes",
+        "code": "MDCyT2016C-1450"
+      },
+      {
+        "number": 53,
+        "name": "Eucaliptus La Paz del Gran Poder",
+        "code": "MDCyT2016C-1451"
+      },
+      {
+        "number": 54,
+        "name": "Tinkus Jina Villamista",
+        "code": "MDCyT2016C-1452"
+      },
+      {
+        "number": 55,
+        "name": "Kullawada Nuevo Amanecer",
+        "code": "MDCyT2016C-1454"
+      },
+      {
+        "number": 56,
+        "name": "Kullawada Los Paceños",
+        "code": "MDCyT2016C-1458"
+      },
+      {
+        "number": 57,
+        "name": "Caporales Amigos por Siempre",
+        "code": "MDCyT2016C-1459"
+      },
+      {
+        "number": 58,
+        "name": "Nueva Generación Viajeros La Paz – Charaña en Gran Poder",
+        "code": "MDCyT2016C-1460"
+      },
+      {
+        "number": 59,
+        "name": "Jach’a Phujllay La Paz",
+        "code": "MDCyT2016C-1461"
+      },
+      {
+        "number": 60,
+        "name": "Tinkus Wistus Bolivia",
+        "code": "MDCyT2016C-1462"
+      },
+      {
+        "number": 61,
+        "name": "Morenos y Achachis Majestad Bolivia",
+        "code": "MDCyT2017C-1614"
+      },
+      {
+        "number": 62,
+        "name": "Folklórica y Cultural Tobas Agu’je",
+        "code": "MDCyT2017C-1616"
+      },
+      {
+        "number": 63,
+        "name": "Movimiento Cultural Saya Afroboliviana",
+        "code": "MC2012C-21"
+      },
+      {
+        "number": 64,
+        "name": "Unión Folklórica y Cultural de Achachis y Morenos Señorial Illimani en Gran Poder",
+        "code": "MDCyT2017C-1618"
+      },
+      {
+        "number": 65,
+        "name": "Morenada Poderosa Illimani de La Paz para el Mundo",
+        "code": "MDCyT2017C-1619"
+      },
+      {
+        "number": 66,
+        "name": "Caporales La Paz de los Andes 3D",
+        "code": "MDCyT2016C-1463"
+      },
+      {
+        "number": 67,
+        "name": "Sociedad de Morenos Bullangueros en Gran Poder",
+        "code": "MDCyT2016C-1467"
+      },
+      {
+        "number": 68,
+        "name": "Caporales GEB",
+        "code": "MDCyT2016C-1464"
+      },
+      {
+        "number": 69,
+        "name": "Sociedad Morenos La Paz Maravilla del Mundo en Gran Poder",
+        "code": "MDCyT2016C-1465"
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "diablada-eucaliptus",
+      "recordType": "identified-fraternity",
+      "officialName": "Fraternidad Diablada Eucaliptus La Paz del Gran Poder",
+      "displayName": "Fraternidad Diablada Eucaliptus",
+      "documentaryStatus": "identified",
+      "danceReference": "Diablada",
+      "foundationDate": null,
+      "memberCount": null,
+      "history": null,
+      "trajectory": null,
+      "participations": [],
+      "verifiedFields": [
+        "officialName",
+        "danceReference",
+        "photoAuthor",
+        "photoDate",
+        "photoLicense"
+      ],
+      "media": {
+        "year": 2015,
+        "author": "Eucas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fraternidad_Diablada_Eucaliptus_La_Paz_del_Gran_Poder.jpg",
+        "src960": "../assets/images/danzas/diablada-eucaliptus-gran-poder-2015-960.webp",
+        "src1920": "../assets/images/danzas/diablada-eucaliptus-gran-poder-2015-1920.webp",
+        "width": 1920,
+        "height": 1280,
+        "focalPoint": "50% 54%",
+        "alt": "Personajes de la Fraternidad Diablada Eucaliptus en la entrada del Gran Poder de 2015"
+      }
+    },
+    {
+      "id": "registro-morenada",
+      "recordType": "visual-record",
+      "officialName": null,
+      "displayName": "Registro visual de fraternidad de Morenada",
+      "documentaryStatus": "pending-identification",
+      "danceReference": "Morenada",
+      "foundationDate": null,
+      "memberCount": null,
+      "history": null,
+      "trajectory": null,
+      "participations": [],
+      "verifiedFields": [
+        "danceReference",
+        "photoAuthor",
+        "photoDate",
+        "photoLicense"
+      ],
+      "media": {
+        "year": 2014,
+        "author": "Carlillasa",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morenada,_Gran_Poder.jpg",
+        "src960": "../assets/images/gran-poder/morenada-gran-poder-2014-960.webp",
+        "src1920": "../assets/images/gran-poder/morenada-gran-poder-2014-1920.webp",
+        "width": 1920,
+        "height": 1280,
+        "focalPoint": "54% 48%",
+        "alt": "Integrantes de una fraternidad de Morenada bailando en la festividad del Gran Poder en La Paz"
+      }
+    },
+    {
+      "id": "registro-caporales",
+      "recordType": "visual-record",
+      "officialName": null,
+      "displayName": "Registro visual de Caporales",
+      "documentaryStatus": "pending-identification",
+      "danceReference": "Caporales",
+      "foundationDate": null,
+      "memberCount": null,
+      "history": null,
+      "trajectory": null,
+      "participations": [],
+      "verifiedFields": [
+        "danceReference",
+        "photoAuthor",
+        "photoDate",
+        "photoLicense"
+      ],
+      "media": {
+        "year": 2017,
+        "author": "Cahuana Ordoño Ruddy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danza_Caporales_2_en_Gran_Poder_La_Paz_2017.jpg",
+        "src960": "../assets/images/gran-poder/caporales-gran-poder-2017-960.webp",
+        "src1920": "../assets/images/gran-poder/caporales-gran-poder-2017-1920.webp",
+        "width": 1920,
+        "height": 1350,
+        "focalPoint": "52% 40%",
+        "alt": "Bailarines de Caporales durante el Gran Poder de 2017 en La Paz; afiliación institucional pendiente"
+      }
+    }
+  ],
+  "inventorySources": [
+    {"id":"entradasfolkloricas-rol-entrada-2026","institution":"Entradas Folklóricas de Bolivia","title":"Rol de ingreso y recorrido del Gran Poder 2026 · transcripción secundaria","url":"https://www.entradasfolkloricas.com/2026/07/rol-de-ingreso-y-recorrido-del-gran.html"},
+    {"id":"gamlp-diablada-bordadores-2023","institution":"GAMLP / AMUN","title":"Diablada Tradicional Unión de Bordadores en la Entrada de 2023","url":"https://lapaz.bo/arranca-la-fuerza-del-gran-poder-con-diablada-union-de-bordadores-en-sus-97-anos-de-vida/"},
+    {"id":"cajias-llamerada","institution":"Fernando Cajías · Revista Ciencia y Cultura","title":"Culturas juveniles folclóricas universitarias","url":"https://www.scielo.org.bo/pdf/rcc/v27n50/2077-3323-rcc-27-50-89.pdf#page=5"},
+    {"id":"alp-umsa-gran-poder","institution":"Archivo de La Paz · UMSA","title":"Catálogo de invitaciones del Gran Poder, fondo ALP/CFPP","url":"https://archivolapaz.umsa.bo/wp-content/uploads/2025/01/ALP_059_FPP_8717992478.pdf#page=34"},
+    {"id":"gamlp-tricolor-2023","institution":"GAMLP / AMUN","title":"Participaciones y vestimenta en la Entrada de 2023","url":"https://lapaz.bo/bailarines-sellaron-con-la-tricolor-boliviana-las-danzas-folkloricas-en-el-centenario-de-la-devocion/"},
+    {"id":"gamlp-comitiva-2023","institution":"GAMLP / AMUN","title":"Inicio de la Entrada de 2023","url":"https://lapaz.bo/con-la-imagen-del-gran-poder-por-delante-alcalde-inicia-entrada-y-activa-ejercito-de-drones/"},
+    {
+      "id": "abi-rol-promesa-2026",
+      "institution": "ABI",
+      "title": "Orden de ingreso de la Promesa 2026",
+      "url": "https://abi.bo/gran-poder-movera-us-21-millones-conozca-la-ruta-horarios-orden-de-ingreso-de-las-74-fraternidades/",
+      "accessedAt": "2026-11-25"
+    },
+    {
+      "id": "el-deber-rol-entrada-2026",
+      "institution": "El Deber",
+      "title": "Cobertura del rol de la Entrada 2026",
+      "url": "https://eldeber.com.bo/pais/paz-alista-gran-poder-2026-conozca-rol-ingreso-74-fraternidades_1785504501",
+      "accessedAt": "2026-11-25"
+    },
+    {
+      "id": "abi-guia-2026",
+      "institution": "ABI",
+      "title": "Guía del Gran Poder 2026",
+      "url": "https://abi.bo/guia-del-gran-poder-2026-todo-lo-que-debe-saber-sobre-la-fiesta-mayor-de-los-andes/",
+      "accessedAt": "2026-11-25"
+    }
+  ],
+  "programs": [
+    {
+      "id": "entrada-2026-transcripcion",
+      "edition": 2026,
+      "label": "Entrada 2026 · transcripción secundaria (74)",
+      "provisional": true,
+      "note": "Transcripción del orden y los horarios difundidos para el 1 de agosto de 2026. El documento original de la Asociación no pudo comprobarse íntegramente. No confundir estos horarios con los de la Promesa ni con las horas reales de paso.",
+      "records": [
+        {"id":"entrada-2026-transcripcion-01","order":1,"time":"08:00","dance":"Diablada","name":"Diablada Tradicional Unión de Bordadores","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-02","order":2,"time":"08:05","dance":"Morenada","name":"Morenada Comercial Eloy Salmón de los Señores Maquineros","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-03","order":3,"time":"08:15","dance":"Wacas","name":"Wacas Juventud Estrellas del Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-04","order":4,"time":"08:25","dance":"Morenada","name":"Morenada La Paz Unión Bordadores del Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-05","order":5,"time":"08:30","dance":"Salay","name":"Salay Mallkus Perdidos en Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-06","order":6,"time":"08:40","dance":"Morenada","name":"Morenada Juventud San Pedro Residentes de Achacachi los Catedráticos","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-07","order":7,"time":"08:50","dance":"Doctorcitos","name":"Doctorcitos Luminosos en Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-08","order":8,"time":"09:00","dance":"Morenada","name":"Morenada Juventud Diamantes de la Paz","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-09","order":9,"time":"09:10","dance":"Morenada","name":"Morenada Verdaderos Rebeldes en Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-10","order":10,"time":"09:20","dance":"Waca Thokoris","name":"Waca Thokoris Aymaras de Bolivia","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-11","order":11,"time":"09:30","dance":"Caporales","name":"Caporales Shoppistas en Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-12","order":12,"time":"09:40","dance":"Morenada","name":"Morenada Artística Trinidad en Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-13","order":13,"time":"09:45","dance":"Caporales","name":"Caporales Urus del Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-14","order":14,"time":"09:55","dance":"Saya","name":"Saya Negritos del Colegio Nacional San Simón de Ayacucho","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-15","order":15,"time":"10:05","dance":"Morenada","name":"Morenada Líderes Siempre Vacunos de la Paz","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-16","order":16,"time":"10:15","dance":"Kullawada","name":"Kullawada Los X del Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-17","order":17,"time":"10:25","dance":"Kullawada","name":"Kullawada Laykas en Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-18","order":18,"time":"10:35","dance":"Moseñada","name":"Moseñada Zanganos de Sopocachi","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-19","order":19,"time":"10:45","dance":"Morenada","name":"Morenada Juventud Unión Comercial del Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-20","order":20,"time":"10:55","dance":"Pujllay","name":"Pujllay Reyes Relampagos Santiago de Oue","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-21","order":21,"time":"11:05","dance":"Morenada","name":"Morenada Juventud Rosas Residentes de Viagha &#8220;los Legítimos&#8221; (Ganadores Danza Pesada 2025)","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-22","order":22,"time":"11:15","dance":"Caporales","name":"Caporales Hermanos Escalier","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-23","order":23,"time":"11:25","dance":"Kullawada","name":"Kullawada Verdaderos Mosaicos en Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-24","order":24,"time":"11:35","dance":"Caporales","name":"Caporales Bolmia Joven 77","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-25","order":25,"time":"11:45","dance":"Llamerada","name":"Llamerada Juvenil Verdaderos Indios en Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-26","order":26,"time":"11:55","dance":"Caporales","name":"Caporales Estrellas Nuevas del Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-27","order":27,"time":"12:10","dance":"Morenada","name":"Morenada Juventud Verdaderos Rosas de Viacha Revelación 82","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-28","order":28,"time":"12:15","dance":"Caporales","name":"Caporales Chuquiago Producciones","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-29","order":29,"time":"12:25","dance":"Jalkas","name":"Jalkas Juventud Aransayas en Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-30","order":30,"time":"12:30","dance":"Morenada","name":"Morenada Folklorica y Cultural Señor de Mayo Transporte Pesado","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-31","order":31,"time":"12:40","dance":"Kullawada","name":"Kullawada Sensacional Mosaicos Amigos Dignos","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-32","order":32,"time":"12:50","dance":"Suri Sicuris","name":"Suri Sicuris Porvenir Aymara","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-33","order":33,"time":"13:00","dance":"Incas","name":"Incas Cultural Incas Raymis en Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-34","order":34,"time":"13:10","dance":"Morenada","name":"Morenada Poderosa Plana Mayor la Familia Multitudinaria","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-35","order":35,"time":"13:20","dance":"Diablada","name":"Diablada Internacional Juventud Relampago del Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-36","order":36,"time":"13:30","dance":"Kullawada","name":"Kullawada Luminantes Inti Wara","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-37","order":37,"time":"13:40","dance":"Salay","name":"Salay Internacional Arte Illimani","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-38","order":38,"time":"13:50","dance":"Suri Sicuris","name":"Suri Sicuris Comunidad 3 de Mayo","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-39","order":39,"time":"13:55","dance":"Kullaguada","name":"Kullaguada Antawara la Paz","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-40","order":40,"time":"14:05","dance":"Caporales","name":"Caporales Juvenil Brillantes de la Paz","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-41","order":41,"time":"14:15","dance":"Llamerada","name":"Llamerada San Andrés","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-42","order":42,"time":"14:25","dance":"Khantus","name":"Khantus Comunidad 24 de Junio","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-43","order":43,"time":"14:30","dance":"Caporales","name":"Caporales Simón Bolívar","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-44","order":44,"time":"14:40","dance":"Tinkus","name":"Tinkus Centro Cultural Gente Nueva","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-45","order":45,"time":"14:50","dance":"Morenada","name":"Morenada &#8220;x&#8221; del Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-46","order":46,"time":"15:00","dance":"Tobas","name":"Tobas Siempre Amigos Carahuatas del Pilgomayo","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-47","order":47,"time":"15:10","dance":"Morenada","name":"Morenada Verdaderos Intocables","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-48","order":48,"time":"15:20","dance":"Tinkus","name":"Tinkus Puros (Ganador Danza Limana 2025)","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-49","order":49,"time":"15:30","dance":"Sicureada","name":"Sicureada Primera Escuela de Hoteleria y Turismo","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-50","order":50,"time":"15:40","dance":"Morenada","name":"Morenada Señorial de Morenos y Achachis Fanaticos en Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-51","order":51,"time":"15:50","dance":"Kullawada","name":"Kullawada Gorazones Jovenes del Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-52","order":52,"time":"16:00","dance":"Diablada","name":"Diablada Eucaliptus la Paz del Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-53","order":53,"time":"16:10","dance":"Tinkus","name":"Tinkus Jina Villamlistas","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-54","order":54,"time":"16:20","dance":"Kullawada","name":"Kullawada Nuevo Amanecer","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-55","order":55,"time":"16:30","dance":"Kullawada","name":"Kullawada Moderna los Pagenos en Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-56","order":56,"time":"16:40","dance":"Caporales","name":"Caporales Amigos Por Siempre","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-57","order":57,"time":"16:50","dance":"Morenada","name":"Morenada Señorial Illimani en Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-58","order":58,"time":"17:00","dance":"Morenada","name":"Morenada Nueva Generación Viajeros la Paz Charaná en Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-59","order":59,"time":"17:10","dance":"Pulllay","name":"Pulllay Jacha Pulllay la Paz","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-60","order":60,"time":"17:20","dance":"Tinkus","name":"Tinkus Taller Cultural &#8220;tinkus Wistus&#8221;","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-61","order":61,"time":"17:30","dance":"Morenada","name":"Morenada Morenos y Aghachis Majestad Bolívia","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-62","order":62,"time":"17:40","dance":"Diablada","name":"Diablada Folklorica y Cultural Aguyie","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-63","order":63,"time":"17:50","dance":"Saya","name":"Saya Movimiento Cultural Saya Afro Boliviana (Ganador Danza Autogona 2025)","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-64","order":64,"time":"18:00","dance":"Morenada","name":"Morenada Poderosa Illimani de la Paz Para El Mundo en Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-65","order":65,"time":"18:10","dance":"Caporales","name":"Caporales La Paz los Andes 3d","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-66","order":66,"time":"18:20","dance":"Morenada","name":"Morenada Sociedad de Morenos Bullangueros en Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-67","order":67,"time":"18:30","dance":"Caporales","name":"Caporales G.e.b. Orgullo de la Paz en Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-68","order":68,"time":"18:40","dance":"Morenada","name":"Morenada Sociedad Folklorica de Morenos la Paz Maravilla del Mundo en Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-69","order":69,"time":"18:50","dance":"Morenada","name":"Morenada Central Aroma","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-70","order":70,"time":"19:00","dance":"Tobas","name":"Tobas Siempre Taitas del Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-71","order":71,"time":"19:10","dance":"Salay","name":"Salay Folklorica y Cultural Salay Bolivia la Paz","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-72","order":72,"time":"19:20","dance":"Potolos","name":"Potolos Coquetos","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-73","order":73,"time":"19:30","dance":"Tinkus","name":"Tinkus Sociedad Tinkuy los Inocentes del Amor Chuyma Miskis en Gran Poder","sourceIds":["entradasfolkloricas-rol-entrada-2026"]},
+        {"id":"entrada-2026-transcripcion-74","order":74,"time":"19:40","dance":"Morenada","name":"Morenada Espegtacular Peso Pesado","sourceIds":["entradasfolkloricas-rol-entrada-2026"]}
+      ]
+    },
+    {
+      "id": "entrada-2026",
+      "edition": 2026,
+      "date": "2026-08-01",
+      "label": "Entrada · 1 de agosto de 2026",
+      "status": "partial-corroboration",
+      "announcedCount": 74,
+      "note": "Se anunciaron 74 fraternidades. Aquí se muestran los extremos del programa corroborados por la cobertura. Para contrastar las demás denominaciones y horarios hace falta consultar íntegramente el rol de la Asociación.",
+      "records": [
+        {
+          "id": "entrada-2026-01",
+          "order": 1,
+          "time": "08:00",
+          "dance": "Diablada",
+          "name": "Diablada Tradicional Unión de Bordadores",
+          "sourceIds": [
+            "el-deber-rol-entrada-2026",
+            "abi-guia-2026"
+          ]
+        },
+        {
+          "id": "entrada-2026-74",
+          "order": 74,
+          "time": null,
+          "dance": "Morenada",
+          "name": "Morenada Espectacular Peso Pesado",
+          "sourceIds": [
+            "el-deber-rol-entrada-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "promesa-2026",
+      "edition": 2026,
+      "date": "2026-07-26",
+      "label": "Promesa · 26 de julio de 2026",
+      "status": "documented-historical-schedule",
+      "announcedCount": 74,
+      "note": "ABI documentó 74 registros para la Promesa. Los nombres corresponden al programa difundido para esa actividad.",
+      "records": [
+        {
+          "id": "promesa-2026-01",
+          "order": 1,
+          "time": "08:00",
+          "dance": "Diablada",
+          "name": "Diablada Tradicional Unión de Bordadores La Paz",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-02",
+          "order": 2,
+          "time": "08:05",
+          "dance": "Morenada",
+          "name": "Morenada Comercial Eloy Salmón",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-03",
+          "order": 3,
+          "time": "08:10",
+          "dance": "Waka waka",
+          "name": "Wacas Juventud Estrellas del Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-04",
+          "order": 4,
+          "time": "08:20",
+          "dance": "Morenada",
+          "name": "Morenada La Paz Unión Bordadores del Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-05",
+          "order": 5,
+          "time": "08:30",
+          "dance": "Salay",
+          "name": "Salay Mallkus Perdidos en Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-06",
+          "order": 6,
+          "time": "08:40",
+          "dance": "Morenada",
+          "name": "Morenada Juventud San Pedro Residentes de Achacachi",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-07",
+          "order": 7,
+          "time": "08:50",
+          "dance": "Doctorcitos",
+          "name": "Doctorcitos Luminosos en Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-08",
+          "order": 8,
+          "time": "08:55",
+          "dance": "Morenada",
+          "name": "Morenada Juventud Diamantes en Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-09",
+          "order": 9,
+          "time": "09:05",
+          "dance": "Salay",
+          "name": "Salay Internacional Arte Illimani",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-10",
+          "order": 10,
+          "time": "09:15",
+          "dance": "Morenada",
+          "name": "Morenada Verdaderos Rebeldes En Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-11",
+          "order": 11,
+          "time": "09:25",
+          "dance": "Waka waka",
+          "name": "Waca Thokoris Aymaras de Bolivia",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-12",
+          "order": 12,
+          "time": "09:35",
+          "dance": "Caporales",
+          "name": "Caporales Shoppistas en Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-13",
+          "order": 13,
+          "time": "09:45",
+          "dance": "Morenada",
+          "name": "Morenada Artistica Trinidad en Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-14",
+          "order": 14,
+          "time": "09:55",
+          "dance": "Caporales",
+          "name": "Caporales Urus del Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-15",
+          "order": 15,
+          "time": "10:05",
+          "dance": "Saya",
+          "name": "Saya Negritos del Colegio Nacional San Simón de Ayacucho",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-16",
+          "order": 16,
+          "time": "10:15",
+          "dance": "Morenada",
+          "name": "Morenada Lideres Siempre Vacunos De La Paz",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-17",
+          "order": 17,
+          "time": "10:25",
+          "dance": "Kullawada",
+          "name": "Kullawada Los X del Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-18",
+          "order": 18,
+          "time": "10:35",
+          "dance": "Kullawada",
+          "name": "Kullawada Laykas en Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-19",
+          "order": 19,
+          "time": "10:45",
+          "dance": "Moseñada",
+          "name": "Moseñada Zánganos de Sopocachi",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-20",
+          "order": 20,
+          "time": "10:55",
+          "dance": "Morenada",
+          "name": "Morenada Juventud Unión Comercial del Gran Poder en La Paz",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-21",
+          "order": 21,
+          "time": "11:05",
+          "dance": "Pujllay",
+          "name": "Pujllay Reyes Relámpagos Santiago de Ojje",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-22",
+          "order": 22,
+          "time": "11:15",
+          "dance": "Morenada",
+          "name": "Morenada Juventud Rosas Residentes de Viacha «Los Legítimos»",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-23",
+          "order": 23,
+          "time": "11:25",
+          "dance": "Caporales",
+          "name": "Caporales Hermanos Escalier",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-24",
+          "order": 24,
+          "time": "11:35",
+          "dance": "Kullawada",
+          "name": "Kullawada Verdaderos Mosaicos en Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-25",
+          "order": 25,
+          "time": "11:40",
+          "dance": "Caporales",
+          "name": "Caporales Bolivia Joven 77",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-26",
+          "order": 26,
+          "time": "11:50",
+          "dance": "Llamerada",
+          "name": "Llamerada Juvenil Verdaderos Indios en Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-27",
+          "order": 27,
+          "time": "12:00",
+          "dance": "Caporales",
+          "name": "Caporales Estrellas Nuevas del Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-28",
+          "order": 28,
+          "time": "12:10",
+          "dance": "Morenada",
+          "name": "Morenada Juventud Verdaderos Rosas de Viacha Revelación 82",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-29",
+          "order": 29,
+          "time": "12:20",
+          "dance": "Caporales",
+          "name": "Caporales Chuquiago Producciones",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-30",
+          "order": 30,
+          "time": "12:30",
+          "dance": "Jalkas",
+          "name": "Jalkas Juventud Aransayas en Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-31",
+          "order": 31,
+          "time": "12:35",
+          "dance": "Morenada",
+          "name": "Morenada Folclórica y Cultural Señor de Mayo Transporte Pesado",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-32",
+          "order": 32,
+          "time": "12:45",
+          "dance": "Kullawada",
+          "name": "Kullawada Sensacional Mosaicos Amigos Dignos",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-33",
+          "order": 33,
+          "time": "12:55",
+          "dance": "Suri sicuris",
+          "name": "Suri Sicuris Porvenir Aymara",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-34",
+          "order": 34,
+          "time": "13:00",
+          "dance": "Incas",
+          "name": "Incas Cultural Incas Raymis en Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-35",
+          "order": 35,
+          "time": "13:05",
+          "dance": "Morenada",
+          "name": "Morenada Poderosa Plana Mayor",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-36",
+          "order": 36,
+          "time": "13:15",
+          "dance": "Diablada",
+          "name": "Diablada Internacional Juventud Relámpago del Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-37",
+          "order": 37,
+          "time": "13:25",
+          "dance": "Kullawada",
+          "name": "Kullawada Luminantes Inti Wara",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-38",
+          "order": 38,
+          "time": "13:30",
+          "dance": "Suri sicuris",
+          "name": "Sicuris Comunidad 3 de Mayo",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-39",
+          "order": 39,
+          "time": "13:35",
+          "dance": "Kullawada",
+          "name": "Kullawada Antawara La Paz",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-40",
+          "order": 40,
+          "time": "13:45",
+          "dance": "Caporales",
+          "name": "Caporales Juvenil Brillantes de La Paz",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-41",
+          "order": 41,
+          "time": "13:55",
+          "dance": "Llamerada",
+          "name": "Llamerada San Andrés",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-42",
+          "order": 42,
+          "time": "14:05",
+          "dance": "Khantus",
+          "name": "Khantus Comunidad 24 de Junio",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-43",
+          "order": 43,
+          "time": "14:10",
+          "dance": "Caporales",
+          "name": "Caporales Simón Bolívar",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-44",
+          "order": 44,
+          "time": "14:20",
+          "dance": "Tinku",
+          "name": "Tinkus Centro Cultural Gente Nueva",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-45",
+          "order": 45,
+          "time": "14:30",
+          "dance": "Morenada",
+          "name": "Morenada «X» Del Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-46",
+          "order": 46,
+          "time": "14:40",
+          "dance": "Tobas",
+          "name": "Tobas Siempre Amigos Carahuatas del Pilcomayo",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-47",
+          "order": 47,
+          "time": "14:50",
+          "dance": "Morenada",
+          "name": "Morenada Verdaderos Intocables",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-48",
+          "order": 48,
+          "time": "15:00",
+          "dance": "Sicureada",
+          "name": "Sicureada Primera Escuela de Hotelería y Turismo",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-49",
+          "order": 49,
+          "time": "15:05",
+          "dance": "Morenada",
+          "name": "Morenada Señorial De Morenos y Achachis Fanáticos Del Folclore en Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-50",
+          "order": 50,
+          "time": "15:15",
+          "dance": "Kullawada",
+          "name": "Kullawada Corazones Jóvenes del Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-51",
+          "order": 51,
+          "time": "15:25",
+          "dance": "Diablada",
+          "name": "Diablada Eucaliptus La Paz del Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-52",
+          "order": 52,
+          "time": "15:35",
+          "dance": "Tinku",
+          "name": "Tinkus Jina Villamilistas",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-53",
+          "order": 53,
+          "time": "15:45",
+          "dance": "Kullawada",
+          "name": "Kullawada Nuevo Amanecer",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-54",
+          "order": 54,
+          "time": "15:55",
+          "dance": "Kullawada",
+          "name": "Kullawada Moderna Los Paceños en Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-55",
+          "order": 55,
+          "time": "16:05",
+          "dance": "Caporales",
+          "name": "Caporales Amigos Por Siempre",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-56",
+          "order": 56,
+          "time": "16:15",
+          "dance": "Morenada",
+          "name": "Morenada Señorial Illimani en Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-57",
+          "order": 57,
+          "time": "16:25",
+          "dance": "Morenada",
+          "name": "Morenada Nueva Generación Viajeros La Paz Charaña en Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-58",
+          "order": 58,
+          "time": "16:35",
+          "dance": "Pujllay",
+          "name": "Pujllay Jacha Pujllay La Paz",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-59",
+          "order": 59,
+          "time": "16:40",
+          "dance": "Tinku",
+          "name": "Tinkus Taller Cultural «Tinkus Wistus»",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-60",
+          "order": 60,
+          "time": "16:50",
+          "dance": "Morenada",
+          "name": "Morenada Morenos y Achachis Majestad Bolivia",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-61",
+          "order": 61,
+          "time": "17:00",
+          "dance": "Diablada",
+          "name": "Diablada Aguyje",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-62",
+          "order": 62,
+          "time": "17:05",
+          "dance": "Saya",
+          "name": "Saya Movimiento Cultural Saya Afro Boliviana",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-63",
+          "order": 63,
+          "time": "17:10",
+          "dance": "Morenada",
+          "name": "Morenada Poderosa Illimani de La Paz para el mundo en Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-64",
+          "order": 64,
+          "time": "17:20",
+          "dance": "Caporales",
+          "name": "Caporales La Paz Los Andes 3D",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-65",
+          "order": 65,
+          "time": "17:30",
+          "dance": "Morenada",
+          "name": "Morenada Sociedad de Morenos bullangueros en Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-66",
+          "order": 66,
+          "time": "17:40",
+          "dance": "Caporales",
+          "name": "Caporales G.E.B.",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-67",
+          "order": 67,
+          "time": "17:50",
+          "dance": "Morenada",
+          "name": "Morenada Sociedad Folclórica de Morenos La Paz Maravilla del mundo en Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-68",
+          "order": 68,
+          "time": "18:00",
+          "dance": "Tinku",
+          "name": "Tinkus Puros",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-69",
+          "order": 69,
+          "time": "18:10",
+          "dance": "Morenada",
+          "name": "Morenada Central Aroma en Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-70",
+          "order": 70,
+          "time": "18:20",
+          "dance": "Tobas",
+          "name": "Tobas Siempre Taitas del Gran Poder",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-71",
+          "order": 71,
+          "time": "18:30",
+          "dance": "Salay",
+          "name": "Salay Folklorica y Cultural Salay Bolivia La Paz",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-72",
+          "order": 72,
+          "time": "18:40",
+          "dance": "Potolos",
+          "name": "Potolos Coquetos",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-73",
+          "order": 73,
+          "time": "18:50",
+          "dance": "Tinku",
+          "name": "Tinkus Sociedad Inocentes del Amor",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        },
+        {
+          "id": "promesa-2026-74",
+          "order": 74,
+          "time": "18:55",
+          "dance": "Morenada",
+          "name": "Morenada Espectacular Peso Pesado",
+          "sourceIds": [
+            "abi-rol-promesa-2026"
+          ]
+        }
+      ]
+    }
+  ]
+}

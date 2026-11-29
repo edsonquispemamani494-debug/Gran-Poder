@@ -1,0 +1,690 @@
+{
+  "version": 1,
+  "locale": "es-BO",
+  "status": "partial-verified-media",
+  "publication": {
+    "allowed": false,
+    "blockingReasons": [
+      "Faltan descripciones culturales verificadas",
+      "Faltan fuentes institucionales para historia, personajes y vestimenta",
+      "Las fichas están preparadas para revisión editorial y comunitaria"
+    ]
+  },
+  "filterPolicy": {
+    "culturalClassificationsEnabled": false,
+    "reason": "La Guía Maestra no documenta una taxonomía cultural para clasificar las danzas.",
+    "availableFilters": [
+      "text-search",
+      "photographic-record-year"
+    ]
+  },
+  "sources": [
+    {
+      "id": "unesco-element-01389",
+      "title": "Festividad del Señor Jesús del Gran Poder",
+      "institution": "UNESCO",
+      "url": "https://ich.unesco.org/es/RL/la-fiesta-de-la-santisima-trinidad-del-senor-jesus-del-gran-poder-en-la-ciudad-de-la-paz-01389",
+      "accessedAt": "2026-11-24"
+    },
+    {
+      "id": "unesco-slideshow-01389",
+      "title": "Fotografías y descripciones del expediente 01389",
+      "institution": "UNESCO",
+      "url": "https://ich.unesco.org/es/10b-lista-representativa-01098?call=slideshow&id=01389&include=slideshow_inc.php&mode=scroll&width=620",
+      "accessedAt": "2026-11-24"
+    },
+    {
+      "id": "gamlp-tourism-gran-poder",
+      "title": "Fiesta del Señor Jesús del Gran Poder",
+      "institution": "GAMLP — Turismo",
+      "url": "https://lapaz.bo/turismo/gran-poder/",
+      "accessedAt": "2026-11-24"
+    },
+    {
+      "id": "gamlp-launch-2026",
+      "title": "Con danza, fe y color se lanza la entrada del Gran Poder 2026",
+      "institution": "GAMLP / AMUN",
+      "url": "https://lapaz.bo/agendajiwaki/con-danza-fe-y-color-se-lanza-la-entrada-del-gran-poder-2026-en-la-avenida-entre-rios/",
+      "accessedAt": "2026-11-24"
+    }
+  ],
+  "documentedInventory": [
+    {
+      "id": "salay",
+      "name": "Salay",
+      "aliases": [],
+      "summary": "El municipio documentó su zapateo en la minientrada de lanzamiento de la edición 2023.",
+      "sourceIds": [
+        "gamlp-salay-2023"
+      ],
+      "photo": {
+        "id": "salay-cochabamba-2026",
+        "title": "Cochabamba - Bolivia - Salay dancer and street vendor",
+        "author": "Guillotinado",
+        "dateCreated": "2026-02-21",
+        "year": 2026,
+        "caption": "Danzarín de salay junto a un vendedor en el Corso de Corsos de Cochabamba en 2026.",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cochabamba_-_Bolivia_-_Salay_dancer_and_street_vendor.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Guillotinado / Wikimedia Commons / CC BY-SA 4.0 · versión WebP redimensionada",
+        "verificationStatus": "verified-license",
+        "permissionStatus": "reusable-with-attribution-sharealike",
+        "consentStatus": "not-documented",
+        "contextual": true,
+        "media": {
+          "src480": "../assets/images/danzas/salay-cochabamba-2026-480.webp",
+          "src960": "../assets/images/danzas/salay-cochabamba-2026-865.webp",
+          "src1920": "../assets/images/danzas/salay-cochabamba-2026-865.webp",
+          "width": 865,
+          "height": 933,
+          "focalPoint": "50% 44%",
+          "alt": "Danzarín de salay junto a un vendedor en el Corso de Corsos de Cochabamba en 2026."
+        }
+      }
+    },
+    {
+      "id": "waka-waka",
+      "name": "Waka waka",
+      "aliases": [
+        "Waca waca",
+        "Wacas"
+      ],
+      "summary": "Bolivia TV la incluye entre las danzas registradas durante la Promesa de 2026.",
+      "sourceIds": [
+        "btv-promesa-2026"
+      ],
+      "photo": {
+        "id": "waka-waka-jiska-anata-2024",
+        "title": "Bailarines de waca waca en el Jisk'a Anata 2",
+        "author": "Carlillasa",
+        "dateCreated": "2024-02-11",
+        "year": 2024,
+        "caption": "Waka waka en el Jisk’a Anata de La Paz, 2024.",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bailarines_de_waca_waca_en_el_Jisk%27a_Anata_2.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Carlillasa / Wikimedia Commons / CC BY-SA 4.0 · versión WebP redimensionada",
+        "verificationStatus": "verified-license",
+        "permissionStatus": "reusable-with-attribution-sharealike",
+        "consentStatus": "not-documented",
+        "contextual": true,
+        "media": {
+          "src480": "../assets/images/danzas/waka-waka-jiska-anata-2024-480.webp",
+          "src960": "../assets/images/danzas/waka-waka-jiska-anata-2024-960.webp",
+          "src1920": "../assets/images/danzas/waka-waka-jiska-anata-2024-1440.webp",
+          "width": 1440,
+          "height": 1099,
+          "focalPoint": "50% 44%",
+          "alt": "Waka waka en el Jisk’a Anata de La Paz, 2024."
+        }
+      }
+    },
+    {
+      "id": "doctorcitos",
+      "name": "Doctorcitos",
+      "aliases": [],
+      "summary": "Figura entre las expresiones que Bolivia TV documentó en la Promesa de 2026.",
+      "sourceIds": [
+        "btv-promesa-2026"
+      ]
+    },
+    {
+      "id": "saya",
+      "name": "Saya afroboliviana",
+      "aliases": [
+        "Saya"
+      ],
+      "summary": "El portal turístico municipal la registra entre las danzas del Gran Poder. Bolivia TV también la identifica en la Promesa de 2026.",
+      "sourceIds": [
+        "gamlp-tourism-gran-poder",
+        "btv-promesa-2026"
+      ],
+      "photo": {
+        "id": "saya-gran-poder-2023",
+        "title": "Bailarinas de saya",
+        "author": "Carlillasa",
+        "dateCreated": "2023-06-03",
+        "year": 2023,
+        "caption": "Bailarinas de saya en la Entrada del Gran Poder de 2023, en la avenida Max Paredes.",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bailarinas_de_saya.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Carlillasa / Wikimedia Commons / CC BY-SA 4.0 · versión WebP redimensionada",
+        "verificationStatus": "verified-license",
+        "permissionStatus": "reusable-with-attribution-sharealike",
+        "consentStatus": "not-documented",
+        "contextual": false,
+        "media": {
+          "src480": "../assets/images/danzas/saya-gran-poder-2023-480.webp",
+          "src960": "../assets/images/danzas/saya-gran-poder-2023-960.webp",
+          "src1920": "../assets/images/danzas/saya-gran-poder-2023-1440.webp",
+          "width": 1440,
+          "height": 2668,
+          "focalPoint": "50% 44%",
+          "alt": "Bailarinas de saya en la Entrada del Gran Poder de 2023, en la avenida Max Paredes."
+        }
+      }
+    },
+    {
+      "id": "pujllay",
+      "name": "Pujllay",
+      "aliases": [
+        "Pujllay de Tarabuco"
+      ],
+      "summary": "Registrado en la Promesa de 2026. La ficha de UNESCO sobre el Pujllay y el Ayarichi permite consultar su contexto ritual en la cultura yampara.",
+      "sourceIds": [
+        "btv-promesa-2026",
+        "unesco-yampara"
+      ],
+      "photo": {
+        "id": "bailarinas-pujllay-2023",
+        "title": "Bailarinas de pujllay en la Entrada",
+        "author": "Carlillasa",
+        "dateCreated": "2023-06-03",
+        "year": 2023,
+        "caption": "Bailarinas de pujllay durante la Entrada del Gran Poder de 2023 en la avenida Max Paredes.",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bailarinas_de_pujllay.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Carlillasa / Wikimedia Commons / CC BY-SA 4.0 · versión WebP redimensionada",
+        "verificationStatus": "verified-license",
+        "permissionStatus": "reusable-with-attribution-sharealike",
+        "consentStatus": "not-documented",
+        "media": {
+          "src960": "../assets/images/gran-poder/bailarinas-pujllay-2023-960.webp",
+          "src1920": "../assets/images/gran-poder/bailarinas-pujllay-2023-1920.webp",
+          "width": 3592,
+          "height": 2600,
+          "src1920Width": 1920,
+          "focalPoint": "50% 50%",
+          "alt": "Bailarinas de pujllay durante la Entrada del Gran Poder de 2023 en la avenida Max Paredes"
+        }
+      }
+    },
+    {
+      "id": "mosenada",
+      "name": "Moseñada",
+      "aliases": [
+        "Mohoseñada"
+      ],
+      "summary": "ABI registra esta danza en su cobertura de la Promesa del Gran Poder de 2026.",
+      "sourceIds": [
+        "abi-promesa-2026"
+      ],
+      "photo": {
+        "id": "mosenada-cochabamba-2024",
+        "title": "Moseñada Cochabamba",
+        "author": "Jhumeluvi",
+        "dateCreated": "2024-02-29",
+        "year": 2024,
+        "caption": "Moseñada del cantón Leque, provincia Tapacarí, Cochabamba.",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mose%C3%B1ada_Cochabamba.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Jhumeluvi / Wikimedia Commons / CC BY-SA 4.0 · versión WebP redimensionada",
+        "verificationStatus": "verified-license",
+        "permissionStatus": "reusable-with-attribution-sharealike",
+        "consentStatus": "not-documented",
+        "contextual": true,
+        "media": {
+          "src480": "../assets/images/danzas/mosenada-cochabamba-2024-480.webp",
+          "src960": "../assets/images/danzas/mosenada-cochabamba-2024-960.webp",
+          "src1920": "../assets/images/danzas/mosenada-cochabamba-2024-1440.webp",
+          "width": 1440,
+          "height": 960,
+          "focalPoint": "50% 44%",
+          "alt": "Moseñada del cantón Leque, provincia Tapacarí, Cochabamba."
+        }
+      }
+    },
+    {
+      "id": "suri-sicuris",
+      "name": "Suri sicuris",
+      "aliases": [
+        "Suri sikuri"
+      ],
+      "summary": "Bolivia TV lo registra en la Promesa de 2026. El expediente patrimonial del Gran Poder lo menciona entre las danzas indígenas.",
+      "sourceIds": [
+        "btv-promesa-2026",
+        "unesco-element-01389"
+      ],
+      "photo": {
+        "id": "suri-sicuris-corso-2024",
+        "title": "Corso de corsos baile Suri sikuri",
+        "author": "Búho Turquesa",
+        "dateCreated": "2024-03-10",
+        "year": 2024,
+        "caption": "Suri sicuris en el Corso de Corsos.",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corso_de_corsos_baile_Suri_sikuri.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Búho Turquesa / Wikimedia Commons / CC BY-SA 4.0 · versión WebP redimensionada",
+        "verificationStatus": "verified-license",
+        "permissionStatus": "reusable-with-attribution-sharealike",
+        "consentStatus": "not-documented",
+        "contextual": true,
+        "media": {
+          "src480": "../assets/images/danzas/suri-sicuris-corso-2024-480.webp",
+          "src960": "../assets/images/danzas/suri-sicuris-corso-2024-576.webp",
+          "src1920": "../assets/images/danzas/suri-sicuris-corso-2024-576.webp",
+          "width": 576,
+          "height": 1280,
+          "focalPoint": "50% 44%",
+          "alt": "Suri sicuris en el Corso de Corsos."
+        }
+      }
+    },
+    {
+      "id": "sicureada",
+      "name": "Sicureada",
+      "aliases": [],
+      "summary": "Bolivia TV incluye la sicureada en la cobertura de la Promesa de 2026.",
+      "sourceIds": [
+        "btv-promesa-2026"
+      ]
+    },
+    {
+      "id": "incas",
+      "name": "Incas",
+      "aliases": [],
+      "summary": "La cobertura de Bolivia TV la identifica entre las expresiones de la Promesa de 2026.",
+      "sourceIds": [
+        "btv-promesa-2026"
+      ],
+      "photo": {
+        "id": "capa-inca-gran-poder-2023",
+        "title": "Detalle de la capa de un inca",
+        "author": "Carlillasa",
+        "dateCreated": "2023-06-03",
+        "year": 2023,
+        "caption": "Detalle de la capa de un inca fotografiada durante el Gran Poder de 2023.",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Detalle_de_la_capa_de_un_inca%2C_Gran_Poder.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Carlillasa / Wikimedia Commons / CC BY-SA 4.0 · versión WebP redimensionada",
+        "verificationStatus": "verified-license",
+        "permissionStatus": "reusable-with-attribution-sharealike",
+        "consentStatus": "not-documented",
+        "media": {
+          "src960": "../assets/images/vestimenta/capa-inca-gran-poder-2023-960.webp",
+          "src1920": "../assets/images/vestimenta/capa-inca-gran-poder-2023-1920.webp",
+          "width": 1776,
+          "height": 2669,
+          "src1920Width": 1776,
+          "focalPoint": "50% 50%",
+          "alt": "Detalle de la capa de un inca fotografiada durante el Gran Poder de 2023"
+        }
+      }
+    },
+    {
+      "id": "potos",
+      "name": "Potolos",
+      "aliases": [],
+      "summary": "Bolivia TV la documenta entre las danzas de la Promesa de 2026.",
+      "sourceIds": [
+        "btv-promesa-2026"
+      ],
+      "photo": {
+        "id": "potolos-corso-2024",
+        "title": "Potolos",
+        "author": "Jn6662",
+        "dateCreated": "2024-03-14",
+        "year": 2024,
+        "caption": "Intérpretes con zampoñas en una presentación de Potolos en el Corso.",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Potolos.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Jn6662 / Wikimedia Commons / CC BY-SA 4.0 · versión WebP redimensionada",
+        "verificationStatus": "verified-license",
+        "permissionStatus": "reusable-with-attribution-sharealike",
+        "consentStatus": "not-documented",
+        "contextual": true,
+        "media": {
+          "src480": "../assets/images/danzas/potolos-corso-2024-480.webp",
+          "src960": "../assets/images/danzas/potolos-corso-2024-960.webp",
+          "src1920": "../assets/images/danzas/potolos-corso-2024-1440.webp",
+          "width": 1440,
+          "height": 810,
+          "focalPoint": "50% 44%",
+          "alt": "Intérpretes con zampoñas en una presentación de Potolos en el Corso."
+        }
+      }
+    },
+    {
+      "id": "khantus",
+      "name": "Khantus",
+      "aliases": [
+        "Kantus"
+      ],
+      "summary": "La descripción patrimonial de UNESCO identifica el kantus entre las danzas indígenas del Gran Poder.",
+      "sourceIds": [
+        "unesco-element-01389"
+      ],
+      "photo": {
+        "id": "khantus-carnaval-2023",
+        "title": "Bailarines de Kantus",
+        "author": "Saidalefotografia",
+        "dateCreated": "2023-02-20",
+        "year": 2023,
+        "caption": "Bailarines de Kantus durante el Carnaval de 2023.",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bailarines_de_Kantus.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Saidalefotografia / Wikimedia Commons / CC BY-SA 4.0 · versión WebP redimensionada",
+        "verificationStatus": "verified-license",
+        "permissionStatus": "reusable-with-attribution-sharealike",
+        "consentStatus": "not-documented",
+        "contextual": true,
+        "media": {
+          "src480": "../assets/images/danzas/khantus-carnaval-2023-480.webp",
+          "src960": "../assets/images/danzas/khantus-carnaval-2023-960.webp",
+          "src1920": "../assets/images/danzas/khantus-carnaval-2023-1440.webp",
+          "width": 1440,
+          "height": 954,
+          "focalPoint": "50% 44%",
+          "alt": "Bailarines de Kantus durante el Carnaval de 2023."
+        }
+      }
+    },
+    {
+      "id": "tobas",
+      "name": "Tobas",
+      "aliases": [],
+      "summary": "Su denominación figura en el rol de la Promesa de 2026 difundido por ABI.",
+      "sourceIds": [
+        "abi-rol-promesa-2026"
+      ],
+      "photo": {
+        "id": "tobas-sucre-2008",
+        "title": "Danseur dans une Tobas, danse traditionnelle aymara de Bolivie",
+        "author": "Pierre André Leclercq",
+        "dateCreated": "2008-08-01",
+        "year": 2008,
+        "caption": "Bailarín de Tobas en el espectáculo Orígenes, en Sucre.",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danseur_dans_une_Tobas%2C_danse_traditionnelle_aymara_de_Bolivie.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Pierre André Leclercq / Wikimedia Commons / CC BY-SA 4.0 · versión WebP redimensionada",
+        "verificationStatus": "verified-license",
+        "permissionStatus": "reusable-with-attribution-sharealike",
+        "consentStatus": "not-documented",
+        "contextual": true,
+        "media": {
+          "src480": "../assets/images/danzas/tobas-sucre-2008-480.webp",
+          "src960": "../assets/images/danzas/tobas-sucre-2008-960.webp",
+          "src1920": "../assets/images/danzas/tobas-sucre-2008-1440.webp",
+          "width": 1440,
+          "height": 1419,
+          "focalPoint": "50% 44%",
+          "alt": "Bailarín de Tobas en el espectáculo Orígenes, en Sucre."
+        }
+      }
+    },
+    {
+      "id": "jalkas",
+      "name": "Jalkas",
+      "aliases": [],
+      "summary": "Su denominación figura en el rol de la Promesa de 2026 difundido por ABI.",
+      "sourceIds": [
+        "abi-rol-promesa-2026"
+      ],
+      "photo": {
+        "id": "jalkas-el-alto-2025",
+        "title": "Intérprete danza Jalkas",
+        "author": "MeyvisMLM",
+        "dateCreated": "2025-07-15",
+        "year": 2025,
+        "caption": "Intérprete de Jalkas en la Entrada 16 de Julio de El Alto en 2025.",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rprete_danza_Jalkas.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "MeyvisMLM / Wikimedia Commons / CC BY-SA 4.0 · versión WebP redimensionada",
+        "verificationStatus": "verified-license",
+        "permissionStatus": "reusable-with-attribution-sharealike",
+        "consentStatus": "not-documented",
+        "contextual": true,
+        "media": {
+          "src480": "../assets/images/danzas/jalkas-el-alto-2025-480.webp",
+          "src960": "../assets/images/danzas/jalkas-el-alto-2025-752.webp",
+          "src1920": "../assets/images/danzas/jalkas-el-alto-2025-752.webp",
+          "width": 752,
+          "height": 915,
+          "focalPoint": "50% 44%",
+          "alt": "Intérprete de Jalkas en la Entrada 16 de Julio de El Alto en 2025."
+        }
+      }
+    }
+  ],
+  "inventorySources": [
+    {
+      "id": "gamlp-salay-2023",
+      "institution": "GAMLP",
+      "title": "Lanzamiento de Gran Poder 2023",
+      "url": "https://lapaz.bo/brilla-la-minientrada-del-gran-poder-en-su-lanzamiento-por-segundo-ano-consecutivo/",
+      "accessedAt": "2026-11-25"
+    },
+    {
+      "id": "btv-promesa-2026",
+      "institution": "Bolivia TV",
+      "title": "Cobertura de la Promesa 2026",
+      "url": "https://www.boliviatv.bo/principal/nota.php?noticia=81fa43458ccbbd40b7334d91931a66c4",
+      "accessedAt": "2026-11-25"
+    },
+    {
+      "id": "abi-promesa-2026",
+      "institution": "ABI",
+      "title": "Promesa del Gran Poder 2026",
+      "url": "https://abi.bo/unas-74-fraternidades-participaran-este-domingo-en-la-promesa-al-senor-jesus-del-gran-poder/",
+      "accessedAt": "2026-11-25"
+    },
+    {
+      "id": "abi-rol-promesa-2026",
+      "institution": "ABI",
+      "title": "Orden de ingreso de la Promesa 2026",
+      "url": "https://abi.bo/gran-poder-movera-us-21-millones-conozca-la-ruta-horarios-orden-de-ingreso-de-las-74-fraternidades/",
+      "accessedAt": "2026-11-25"
+    },
+    {
+      "id": "unesco-yampara",
+      "institution": "UNESCO",
+      "title": "Pujllay y Ayarichi de la cultura yampara",
+      "url": "https://ich.unesco.org/es/RL/el-pujllay-y-el-ayarichi-musicas-y-danzas-de-la-cultura-yampara-00630",
+      "accessedAt": "2026-11-25"
+    }
+  ],
+  "items": [
+    {
+      "id": "morenada",
+      "name": "Morenada",
+      "documentedInGuide": true,
+      "contentStatus": "partial-verified",
+      "summary": "La UNESCO presenta la morenada como la danza icónica del Gran Poder y la sitúa entre las danzas pesadas, denominadas así por el paso lento y el peso de los trajes.",
+      "history": null,
+      "characters": null,
+      "clothing": "El expediente UNESCO destaca el traje como campo de creación para joyería y bordados. Los materiales específicos requieren documentación por pieza.",
+      "characteristics": "Paso lento dentro del conjunto de danzas pesadas descrito por la UNESCO.",
+      "culturalSignificance": "Danza emblemática dentro del desfile del Gran Poder.",
+      "granPoderParticipation": "Participación documentada por UNESCO, GAMLP y el registro fotográfico de 2014.",
+      "sources": [
+        "unesco-element-01389",
+        "unesco-slideshow-01389",
+        "gamlp-tourism-gran-poder"
+      ],
+      "media": {
+        "year": 2014,
+        "author": "Carlillasa",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morenada,_Gran_Poder.jpg",
+        "src960": "../assets/images/gran-poder/morenada-gran-poder-2014-960.webp",
+        "src1920": "../assets/images/gran-poder/morenada-gran-poder-2014-1920.webp",
+        "width": 1920,
+        "height": 1280,
+        "focalPoint": "54% 48%",
+        "alt": "Integrantes de una fraternidad de morenada bailando en la festividad del Gran Poder en La Paz"
+      }
+    },
+    {
+      "id": "caporales",
+      "name": "Caporales",
+      "documentedInGuide": true,
+      "contentStatus": "partial-verified",
+      "summary": "Los caporales forman parte de las danzas documentadas en la festividad por fuentes UNESCO y municipales.",
+      "history": "El texto del expediente UNESCO atribuye la creación de la danza a la familia Estrada Pacheco y señala que representa a capataces mestizos bajo las órdenes del patrón.",
+      "characters": null,
+      "clothing": "La fotografía documenta trajes brillantes y botas; una descripción técnica completa permanece pendiente.",
+      "characteristics": null,
+      "culturalSignificance": "Su presencia integra la diversidad dancística contemporánea de la festividad.",
+      "granPoderParticipation": "Documentada en el expediente UNESCO, en fuentes municipales y en el registro fotográfico de 2017.",
+      "sources": [
+        "unesco-slideshow-01389",
+        "gamlp-tourism-gran-poder",
+        "gamlp-launch-2026"
+      ],
+      "media": {
+        "year": 2017,
+        "author": "Cahuana Ordoño Ruddy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danza_Caporales_2_en_Gran_Poder_La_Paz_2017.jpg",
+        "src960": "../assets/images/gran-poder/caporales-gran-poder-2017-960.webp",
+        "src1920": "../assets/images/gran-poder/caporales-gran-poder-2017-1920.webp",
+        "width": 1920,
+        "height": 1350,
+        "focalPoint": "52% 40%",
+        "alt": "Bailarines de caporales durante el Gran Poder de 2017 en La Paz"
+      }
+    },
+    {
+      "id": "tinku",
+      "name": "Tinku",
+      "documentedInGuide": true,
+      "contentStatus": "partial-verified",
+      "summary": "El Tinku aparece documentado entre las expresiones dancísticas participantes del Gran Poder.",
+      "history": null,
+      "characters": null,
+      "clothing": "El registro de 2024 muestra vestimenta bordada de una bailarina; materiales y simbolismo específico no se atribuyen sin una fuente especializada.",
+      "characteristics": null,
+      "culturalSignificance": null,
+      "granPoderParticipation": "Respaldada por fuente municipal y fotografía licenciada de la entrada de 2024.",
+      "sources": [
+        "gamlp-launch-2026",
+        "gamlp-tourism-gran-poder"
+      ],
+      "media": {
+        "year": 2024,
+        "author": "Manny Pardo",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vestimenta_de_bailarina_de_Tinku_en_la_entrada_del_Gran_Poder.jpg",
+        "src960": "../assets/images/danzas/tinku-gran-poder-2024-960.webp",
+        "src1920": "../assets/images/danzas/tinku-gran-poder-2024-1920.webp",
+        "width": 1920,
+        "height": 2880,
+        "focalPoint": "50% 42%",
+        "alt": "Bailarina de Tinku con vestimenta bordada durante la festividad del Gran Poder en La Paz"
+      }
+    },
+    {
+      "id": "kullawada",
+      "name": "Kullawada",
+      "documentedInGuide": true,
+      "contentStatus": "partial-verified",
+      "summary": "La Kullawada es una de las danzas documentadas en el Gran Poder por UNESCO y el municipio paceño.",
+      "history": null,
+      "characters": null,
+      "clothing": "El texto fotográfico del expediente UNESCO alude al uso de máscara para proteger la identidad de las parejas danzantes.",
+      "characteristics": "El expediente la describe como una representación del carácter juguetón de parejas jóvenes.",
+      "culturalSignificance": null,
+      "granPoderParticipation": "Documentada en el expediente UNESCO, fuentes municipales y fotografía de 2017.",
+      "sources": [
+        "unesco-slideshow-01389",
+        "gamlp-tourism-gran-poder",
+        "gamlp-launch-2026"
+      ],
+      "media": {
+        "year": 2017,
+        "author": "Cahuana Ordoño Ruddy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danza_Kullawada_en_Gran_Poder_La_Paz_2017.jpg",
+        "src960": "../assets/images/danzas/kullawada-gran-poder-2017-960.webp",
+        "src1920": "../assets/images/danzas/kullawada-gran-poder-2017-1920.webp",
+        "width": 1920,
+        "height": 1249,
+        "focalPoint": "50% 44%",
+        "alt": "Bailarinas de Kullawada participan en el Gran Poder de 2017 en La Paz"
+      }
+    },
+    {
+      "id": "llamerada",
+      "name": "Llamerada",
+      "documentedInGuide": true,
+      "contentStatus": "partial-verified",
+      "summary": "La Llamerada forma parte de las danzas documentadas en la festividad por el municipio de La Paz.",
+      "history": null,
+      "characters": null,
+      "clothing": null,
+      "characteristics": null,
+      "culturalSignificance": null,
+      "granPoderParticipation": "Respaldada por la fuente turística municipal y el registro fotográfico de 2017.",
+      "sources": [
+        "gamlp-tourism-gran-poder"
+      ],
+      "media": {
+        "year": 2017,
+        "author": "Cahuana Ordoño Ruddy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danza_Llamerada_en_Gran_Poder_La_Paz_2017.jpg",
+        "src960": "../assets/images/danzas/llamerada-gran-poder-2017-960.webp",
+        "src1920": "../assets/images/danzas/llamerada-gran-poder-2017-1920.webp",
+        "width": 1920,
+        "height": 1440,
+        "focalPoint": "52% 42%",
+        "alt": "Participantes de Llamerada durante el Gran Poder de 2017 en La Paz"
+      }
+    },
+    {
+      "id": "diablada",
+      "name": "Diablada",
+      "documentedInGuide": true,
+      "contentStatus": "partial-verified",
+      "summary": "La Diablada está documentada en la programación y los registros visuales de la festividad.",
+      "history": null,
+      "characters": null,
+      "clothing": "La fotografía de 2015 registra máscaras y trajes de la Fraternidad Diablada Eucaliptus; los materiales específicos permanecen pendientes.",
+      "characteristics": null,
+      "culturalSignificance": null,
+      "granPoderParticipation": "Documentada por GAMLP y por una fotografía identificada de la Fraternidad Diablada Eucaliptus en 2015.",
+      "sources": [
+        "gamlp-tourism-gran-poder"
+      ],
+      "media": {
+        "year": 2015,
+        "author": "Eucas",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fraternidad_Diablada_Eucaliptus_La_Paz_del_Gran_Poder.jpg",
+        "src960": "../assets/images/danzas/diablada-eucaliptus-gran-poder-2015-960.webp",
+        "src1920": "../assets/images/danzas/diablada-eucaliptus-gran-poder-2015-1920.webp",
+        "width": 1920,
+        "height": 1280,
+        "focalPoint": "50% 54%",
+        "alt": "Personajes de la Fraternidad Diablada Eucaliptus en la entrada del Gran Poder de 2015"
+      }
+    }
+  ]
+}

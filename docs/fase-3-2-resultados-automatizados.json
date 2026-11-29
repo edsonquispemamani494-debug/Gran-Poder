@@ -1,0 +1,5652 @@
+{
+  "generatedAt": "2026-11-24T12:20:08.367Z",
+  "visual": {
+    "inicio": {
+      "390": {
+        "overflowX": 0,
+        "documentHeight": 2350,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 8,
+        "lazyImages": 0,
+        "picturesWithSrcset": 8,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "Accesos rápidos"
+          },
+          {
+            "level": 3,
+            "text": "Agenda oficial pendiente de verificación"
+          },
+          {
+            "level": 2,
+            "text": "Recorrido de la Entrada"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 2,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      },
+      "1024": {
+        "overflowX": 0,
+        "documentHeight": 3498,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 8,
+        "lazyImages": 0,
+        "picturesWithSrcset": 8,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "Accesos rápidos"
+          },
+          {
+            "level": 2,
+            "text": "Un patrimonio vivo de La Paz"
+          },
+          {
+            "level": 2,
+            "text": "Agenda de la Festividad"
+          },
+          {
+            "level": 3,
+            "text": "Agenda oficial pendiente de verificación"
+          },
+          {
+            "level": 3,
+            "text": "Espacio reservado para actividad verificada"
+          },
+          {
+            "level": 2,
+            "text": "Recorrido de la Entrada"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 2,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      },
+      "1440": {
+        "overflowX": 0,
+        "documentHeight": 2585,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 8,
+        "lazyImages": 0,
+        "picturesWithSrcset": 8,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "Accesos rápidos"
+          },
+          {
+            "level": 2,
+            "text": "Un patrimonio vivo de La Paz"
+          },
+          {
+            "level": 2,
+            "text": "Agenda de la Festividad"
+          },
+          {
+            "level": 3,
+            "text": "Agenda oficial pendiente de verificación"
+          },
+          {
+            "level": 3,
+            "text": "Espacio reservado para actividad verificada"
+          },
+          {
+            "level": 2,
+            "text": "Recorrido de la Entrada"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 2,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      }
+    },
+    "gran-poder": {
+      "390": {
+        "overflowX": 0,
+        "documentHeight": 7532,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 4,
+        "lazyImages": 0,
+        "picturesWithSrcset": 4,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "Origen y evolución"
+          },
+          {
+            "level": 3,
+            "text": "Línea de tiempo"
+          },
+          {
+            "level": 4,
+            "text": "Hito histórico pendiente"
+          },
+          {
+            "level": 4,
+            "text": "Hito histórico pendiente"
+          },
+          {
+            "level": 4,
+            "text": "Hito histórico pendiente"
+          },
+          {
+            "level": 4,
+            "text": "Hito histórico pendiente"
+          },
+          {
+            "level": 2,
+            "text": "Una expresión cultural viva"
+          },
+          {
+            "level": 2,
+            "text": "La dimensión devocional"
+          },
+          {
+            "level": 3,
+            "text": "Fe"
+          },
+          {
+            "level": 3,
+            "text": "Devoción"
+          },
+          {
+            "level": 2,
+            "text": "Memoria, compromiso y celebración"
+          },
+          {
+            "level": 2,
+            "text": "Iglesia del Señor Jesús del Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 3,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      },
+      "1024": {
+        "overflowX": 0,
+        "documentHeight": 5406,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 4,
+        "lazyImages": 0,
+        "picturesWithSrcset": 4,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "Origen y evolución"
+          },
+          {
+            "level": 3,
+            "text": "Línea de tiempo"
+          },
+          {
+            "level": 4,
+            "text": "Hito histórico pendiente"
+          },
+          {
+            "level": 4,
+            "text": "Hito histórico pendiente"
+          },
+          {
+            "level": 4,
+            "text": "Hito histórico pendiente"
+          },
+          {
+            "level": 4,
+            "text": "Hito histórico pendiente"
+          },
+          {
+            "level": 2,
+            "text": "Una expresión cultural viva"
+          },
+          {
+            "level": 2,
+            "text": "La dimensión devocional"
+          },
+          {
+            "level": 3,
+            "text": "Fe"
+          },
+          {
+            "level": 3,
+            "text": "Devoción"
+          },
+          {
+            "level": 2,
+            "text": "Memoria, compromiso y celebración"
+          },
+          {
+            "level": 2,
+            "text": "Iglesia del Señor Jesús del Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 3,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      },
+      "1440": {
+        "overflowX": 0,
+        "documentHeight": 4927,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 4,
+        "lazyImages": 0,
+        "picturesWithSrcset": 4,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "Origen y evolución"
+          },
+          {
+            "level": 3,
+            "text": "Línea de tiempo"
+          },
+          {
+            "level": 4,
+            "text": "Hito histórico pendiente"
+          },
+          {
+            "level": 4,
+            "text": "Hito histórico pendiente"
+          },
+          {
+            "level": 4,
+            "text": "Hito histórico pendiente"
+          },
+          {
+            "level": 4,
+            "text": "Hito histórico pendiente"
+          },
+          {
+            "level": 2,
+            "text": "Una expresión cultural viva"
+          },
+          {
+            "level": 2,
+            "text": "La dimensión devocional"
+          },
+          {
+            "level": 3,
+            "text": "Fe"
+          },
+          {
+            "level": 3,
+            "text": "Devoción"
+          },
+          {
+            "level": 2,
+            "text": "Memoria, compromiso y celebración"
+          },
+          {
+            "level": 2,
+            "text": "Iglesia del Señor Jesús del Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 3,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      }
+    },
+    "danzas": {
+      "390": {
+        "overflowX": 0,
+        "documentHeight": 5757,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 7,
+        "lazyImages": 0,
+        "picturesWithSrcset": 7,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "Danzas"
+          },
+          {
+            "level": 2,
+            "text": "Explora las danzas documentadas"
+          },
+          {
+            "level": 3,
+            "text": "Morenada"
+          },
+          {
+            "level": 3,
+            "text": "Caporales"
+          },
+          {
+            "level": 3,
+            "text": "Tinku"
+          },
+          {
+            "level": 3,
+            "text": "Kullawada"
+          },
+          {
+            "level": 3,
+            "text": "Llamerada"
+          },
+          {
+            "level": 3,
+            "text": "Diablada"
+          },
+          {
+            "level": 2,
+            "text": "Fichas preparadas para contenido real"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 2,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      },
+      "1024": {
+        "overflowX": 0,
+        "documentHeight": 3799,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 7,
+        "lazyImages": 0,
+        "picturesWithSrcset": 7,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "Danzas"
+          },
+          {
+            "level": 2,
+            "text": "Explora las danzas documentadas"
+          },
+          {
+            "level": 3,
+            "text": "Morenada"
+          },
+          {
+            "level": 3,
+            "text": "Caporales"
+          },
+          {
+            "level": 3,
+            "text": "Tinku"
+          },
+          {
+            "level": 3,
+            "text": "Kullawada"
+          },
+          {
+            "level": 3,
+            "text": "Llamerada"
+          },
+          {
+            "level": 3,
+            "text": "Diablada"
+          },
+          {
+            "level": 2,
+            "text": "Fichas preparadas para contenido real"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 2,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      },
+      "1440": {
+        "overflowX": 0,
+        "documentHeight": 3005,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 7,
+        "lazyImages": 0,
+        "picturesWithSrcset": 7,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "Danzas"
+          },
+          {
+            "level": 2,
+            "text": "Explora las danzas documentadas"
+          },
+          {
+            "level": 3,
+            "text": "Morenada"
+          },
+          {
+            "level": 3,
+            "text": "Caporales"
+          },
+          {
+            "level": 3,
+            "text": "Tinku"
+          },
+          {
+            "level": 3,
+            "text": "Kullawada"
+          },
+          {
+            "level": 3,
+            "text": "Llamerada"
+          },
+          {
+            "level": 3,
+            "text": "Diablada"
+          },
+          {
+            "level": 2,
+            "text": "Fichas preparadas para contenido real"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 2,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      }
+    },
+    "fraternidades": {
+      "390": {
+        "overflowX": 0,
+        "documentHeight": 5009,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 4,
+        "lazyImages": 0,
+        "picturesWithSrcset": 4,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "Fraternidades"
+          },
+          {
+            "level": 2,
+            "text": "Registros documentales disponibles"
+          },
+          {
+            "level": 3,
+            "text": "Fraternidad Diablada Eucaliptus"
+          },
+          {
+            "level": 3,
+            "text": "Registro visual de fraternidad de Morenada"
+          },
+          {
+            "level": 3,
+            "text": "Registro visual de Caporales"
+          },
+          {
+            "level": 2,
+            "text": "Lo identificado y lo pendiente"
+          },
+          {
+            "level": 3,
+            "text": "Identificada"
+          },
+          {
+            "level": 3,
+            "text": "Pendiente"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 2,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      },
+      "1024": {
+        "overflowX": 0,
+        "documentHeight": 2867,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 4,
+        "lazyImages": 0,
+        "picturesWithSrcset": 4,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "Fraternidades"
+          },
+          {
+            "level": 2,
+            "text": "Registros documentales disponibles"
+          },
+          {
+            "level": 3,
+            "text": "Fraternidad Diablada Eucaliptus"
+          },
+          {
+            "level": 3,
+            "text": "Registro visual de fraternidad de Morenada"
+          },
+          {
+            "level": 3,
+            "text": "Registro visual de Caporales"
+          },
+          {
+            "level": 2,
+            "text": "Lo identificado y lo pendiente"
+          },
+          {
+            "level": 3,
+            "text": "Identificada"
+          },
+          {
+            "level": 3,
+            "text": "Pendiente"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 2,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      },
+      "1440": {
+        "overflowX": 0,
+        "documentHeight": 2691,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 4,
+        "lazyImages": 0,
+        "picturesWithSrcset": 4,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "Fraternidades"
+          },
+          {
+            "level": 2,
+            "text": "Registros documentales disponibles"
+          },
+          {
+            "level": 3,
+            "text": "Fraternidad Diablada Eucaliptus"
+          },
+          {
+            "level": 3,
+            "text": "Registro visual de fraternidad de Morenada"
+          },
+          {
+            "level": 3,
+            "text": "Registro visual de Caporales"
+          },
+          {
+            "level": 2,
+            "text": "Lo identificado y lo pendiente"
+          },
+          {
+            "level": 3,
+            "text": "Identificada"
+          },
+          {
+            "level": 3,
+            "text": "Pendiente"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 2,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      }
+    },
+    "vestimenta": {
+      "390": {
+        "overflowX": 0,
+        "documentHeight": 5624,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 9,
+        "lazyImages": 0,
+        "picturesWithSrcset": 9,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "Vestimentay Bordado"
+          },
+          {
+            "level": 2,
+            "text": "La vestimenta"
+          },
+          {
+            "level": 2,
+            "text": "Galería de detalles"
+          },
+          {
+            "level": 3,
+            "text": "Trajes de caporal brillantes"
+          },
+          {
+            "level": 3,
+            "text": "Detalle de bordado en traje de moreno"
+          },
+          {
+            "level": 3,
+            "text": "Detalles con perlas de traje de moreno"
+          },
+          {
+            "level": 3,
+            "text": "Máscara verde en el Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "Detalle de la capa de un inca"
+          },
+          {
+            "level": 3,
+            "text": "Bailarín de morenada con máscara"
+          },
+          {
+            "level": 3,
+            "text": "Vestimenta de bailarina de Tinku"
+          },
+          {
+            "level": 2,
+            "text": "Bordado y proceso artesanal"
+          },
+          {
+            "level": 3,
+            "text": "Bordado festivo"
+          },
+          {
+            "level": 3,
+            "text": "Trabajo en bastidor"
+          },
+          {
+            "level": 3,
+            "text": "Sujeción de los hilos"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 3,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      },
+      "1024": {
+        "overflowX": 0,
+        "documentHeight": 3806,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 9,
+        "lazyImages": 0,
+        "picturesWithSrcset": 9,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "Vestimentay Bordado"
+          },
+          {
+            "level": 2,
+            "text": "La vestimenta"
+          },
+          {
+            "level": 2,
+            "text": "Galería de detalles"
+          },
+          {
+            "level": 3,
+            "text": "Trajes de caporal brillantes"
+          },
+          {
+            "level": 3,
+            "text": "Detalle de bordado en traje de moreno"
+          },
+          {
+            "level": 3,
+            "text": "Detalles con perlas de traje de moreno"
+          },
+          {
+            "level": 3,
+            "text": "Máscara verde en el Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "Detalle de la capa de un inca"
+          },
+          {
+            "level": 3,
+            "text": "Bailarín de morenada con máscara"
+          },
+          {
+            "level": 3,
+            "text": "Vestimenta de bailarina de Tinku"
+          },
+          {
+            "level": 2,
+            "text": "Bordado y proceso artesanal"
+          },
+          {
+            "level": 3,
+            "text": "Bordado festivo"
+          },
+          {
+            "level": 3,
+            "text": "Trabajo en bastidor"
+          },
+          {
+            "level": 3,
+            "text": "Sujeción de los hilos"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 3,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      },
+      "1440": {
+        "overflowX": 0,
+        "documentHeight": 3730,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 9,
+        "lazyImages": 0,
+        "picturesWithSrcset": 9,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "Vestimentay Bordado"
+          },
+          {
+            "level": 2,
+            "text": "La vestimenta"
+          },
+          {
+            "level": 2,
+            "text": "Galería de detalles"
+          },
+          {
+            "level": 3,
+            "text": "Trajes de caporal brillantes"
+          },
+          {
+            "level": 3,
+            "text": "Detalle de bordado en traje de moreno"
+          },
+          {
+            "level": 3,
+            "text": "Detalles con perlas de traje de moreno"
+          },
+          {
+            "level": 3,
+            "text": "Máscara verde en el Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "Detalle de la capa de un inca"
+          },
+          {
+            "level": 3,
+            "text": "Bailarín de morenada con máscara"
+          },
+          {
+            "level": 3,
+            "text": "Vestimenta de bailarina de Tinku"
+          },
+          {
+            "level": 2,
+            "text": "Bordado y proceso artesanal"
+          },
+          {
+            "level": 3,
+            "text": "Bordado festivo"
+          },
+          {
+            "level": 3,
+            "text": "Trabajo en bastidor"
+          },
+          {
+            "level": 3,
+            "text": "Sujeción de los hilos"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 3,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      }
+    },
+    "recorrido": {
+      "390": {
+        "overflowX": 0,
+        "documentHeight": 5046,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 10,
+        "lazyImages": 0,
+        "picturesWithSrcset": 1,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "Recorridoy Agenda"
+          },
+          {
+            "level": 2,
+            "text": "Recorrido oficial"
+          },
+          {
+            "level": 3,
+            "text": "Próximo recorrido oficial"
+          },
+          {
+            "level": 3,
+            "text": "Estado y referencias históricas"
+          },
+          {
+            "level": 2,
+            "text": "Agenda oficial"
+          },
+          {
+            "level": 3,
+            "text": "Programación oficial pendiente"
+          },
+          {
+            "level": 3,
+            "text": "Fuentes y fecha de consulta"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 3,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      },
+      "1024": {
+        "overflowX": 0,
+        "documentHeight": 3438,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 13,
+        "lazyImages": 0,
+        "picturesWithSrcset": 1,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "Recorridoy Agenda"
+          },
+          {
+            "level": 2,
+            "text": "Recorrido oficial"
+          },
+          {
+            "level": 3,
+            "text": "Próximo recorrido oficial"
+          },
+          {
+            "level": 3,
+            "text": "Estado y referencias históricas"
+          },
+          {
+            "level": 2,
+            "text": "Agenda oficial"
+          },
+          {
+            "level": 3,
+            "text": "Programación oficial pendiente"
+          },
+          {
+            "level": 3,
+            "text": "Fuentes y fecha de consulta"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 3,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      },
+      "1440": {
+        "overflowX": 0,
+        "documentHeight": 3371,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 21,
+        "lazyImages": 0,
+        "picturesWithSrcset": 1,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "Recorridoy Agenda"
+          },
+          {
+            "level": 2,
+            "text": "Recorrido oficial"
+          },
+          {
+            "level": 3,
+            "text": "Próximo recorrido oficial"
+          },
+          {
+            "level": 3,
+            "text": "Estado y referencias históricas"
+          },
+          {
+            "level": 2,
+            "text": "Agenda oficial"
+          },
+          {
+            "level": 3,
+            "text": "Programación oficial pendiente"
+          },
+          {
+            "level": 3,
+            "text": "Fuentes y fecha de consulta"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 3,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      }
+    },
+    "memoria": {
+      "390": {
+        "overflowX": 0,
+        "documentHeight": 8419,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 14,
+        "lazyImages": 0,
+        "picturesWithSrcset": 14,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "Memoria"
+          },
+          {
+            "level": 2,
+            "text": "Una memoria en imágenes"
+          },
+          {
+            "level": 3,
+            "text": "Imagen del Señor del Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "La Paz, Gran Poder 2011"
+          },
+          {
+            "level": 3,
+            "text": "Morenada, Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "Bailarín de morenada"
+          },
+          {
+            "level": 3,
+            "text": "Cholas en el Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "Diablada Eucaliptus"
+          },
+          {
+            "level": 3,
+            "text": "Caporales en Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "Kullawada en Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "Llamerada en Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "Mujeres percusionistas"
+          },
+          {
+            "level": 3,
+            "text": "Platilleros en Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "Trajes de caporal brillantes"
+          },
+          {
+            "level": 3,
+            "text": "Vestimenta de bailarina de Tinku"
+          },
+          {
+            "level": 2,
+            "text": "Antes y ahora"
+          },
+          {
+            "level": 2,
+            "text": "Voces de la festividad"
+          },
+          {
+            "level": 3,
+            "text": "Testimonios pendientes"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 3,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      },
+      "1024": {
+        "overflowX": 0,
+        "documentHeight": 5925,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 14,
+        "lazyImages": 0,
+        "picturesWithSrcset": 14,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "Memoria"
+          },
+          {
+            "level": 2,
+            "text": "Una memoria en imágenes"
+          },
+          {
+            "level": 3,
+            "text": "Imagen del Señor del Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "La Paz, Gran Poder 2011"
+          },
+          {
+            "level": 3,
+            "text": "Morenada, Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "Bailarín de morenada"
+          },
+          {
+            "level": 3,
+            "text": "Cholas en el Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "Diablada Eucaliptus"
+          },
+          {
+            "level": 3,
+            "text": "Caporales en Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "Kullawada en Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "Llamerada en Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "Mujeres percusionistas"
+          },
+          {
+            "level": 3,
+            "text": "Platilleros en Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "Trajes de caporal brillantes"
+          },
+          {
+            "level": 3,
+            "text": "Vestimenta de bailarina de Tinku"
+          },
+          {
+            "level": 2,
+            "text": "Antes y ahora"
+          },
+          {
+            "level": 2,
+            "text": "Voces de la festividad"
+          },
+          {
+            "level": 3,
+            "text": "Testimonios pendientes"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 3,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      },
+      "1440": {
+        "overflowX": 0,
+        "documentHeight": 4749,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 14,
+        "lazyImages": 0,
+        "picturesWithSrcset": 14,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "Memoria"
+          },
+          {
+            "level": 2,
+            "text": "Una memoria en imágenes"
+          },
+          {
+            "level": 3,
+            "text": "Imagen del Señor del Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "La Paz, Gran Poder 2011"
+          },
+          {
+            "level": 3,
+            "text": "Morenada, Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "Bailarín de morenada"
+          },
+          {
+            "level": 3,
+            "text": "Cholas en el Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "Diablada Eucaliptus"
+          },
+          {
+            "level": 3,
+            "text": "Caporales en Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "Kullawada en Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "Llamerada en Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "Mujeres percusionistas"
+          },
+          {
+            "level": 3,
+            "text": "Platilleros en Gran Poder"
+          },
+          {
+            "level": 3,
+            "text": "Trajes de caporal brillantes"
+          },
+          {
+            "level": 3,
+            "text": "Vestimenta de bailarina de Tinku"
+          },
+          {
+            "level": 2,
+            "text": "Antes y ahora"
+          },
+          {
+            "level": 2,
+            "text": "Voces de la festividad"
+          },
+          {
+            "level": 3,
+            "text": "Testimonios pendientes"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 3,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      }
+    },
+    "multimedia": {
+      "390": {
+        "overflowX": 0,
+        "documentHeight": 4970,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 10,
+        "lazyImages": 0,
+        "picturesWithSrcset": 10,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "Multimedia"
+          },
+          {
+            "level": 2,
+            "text": "La festividad en movimiento"
+          },
+          {
+            "level": 3,
+            "text": "Documentales"
+          },
+          {
+            "level": 3,
+            "text": "La festividad de la Santísima Trinidad del Señor Jesús del Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "Ritmo, color y encuentro"
+          },
+          {
+            "level": 2,
+            "text": "Entrevistas documentales"
+          },
+          {
+            "level": 3,
+            "text": "Material autorizado pendiente"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 3,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      },
+      "1024": {
+        "overflowX": 0,
+        "documentHeight": 4254,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 10,
+        "lazyImages": 0,
+        "picturesWithSrcset": 10,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "Multimedia"
+          },
+          {
+            "level": 2,
+            "text": "La festividad en movimiento"
+          },
+          {
+            "level": 3,
+            "text": "Documentales"
+          },
+          {
+            "level": 3,
+            "text": "La festividad de la Santísima Trinidad del Señor Jesús del Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "Ritmo, color y encuentro"
+          },
+          {
+            "level": 2,
+            "text": "Entrevistas documentales"
+          },
+          {
+            "level": 3,
+            "text": "Material autorizado pendiente"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 3,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      },
+      "1440": {
+        "overflowX": 0,
+        "documentHeight": 3745,
+        "brokenLocalImages": [],
+        "imagesWithoutAlt": [],
+        "images": 10,
+        "lazyImages": 0,
+        "picturesWithSrcset": 10,
+        "smallControls": [],
+        "tinyText": [],
+        "headings": [
+          {
+            "level": 1,
+            "text": "Multimedia"
+          },
+          {
+            "level": 2,
+            "text": "La festividad en movimiento"
+          },
+          {
+            "level": 3,
+            "text": "Documentales"
+          },
+          {
+            "level": 3,
+            "text": "La festividad de la Santísima Trinidad del Señor Jesús del Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "Ritmo, color y encuentro"
+          },
+          {
+            "level": 2,
+            "text": "Entrevistas documentales"
+          },
+          {
+            "level": 3,
+            "text": "Material autorizado pendiente"
+          },
+          {
+            "level": 2,
+            "text": "El Gran Poder"
+          },
+          {
+            "level": 2,
+            "text": "La Festividad"
+          },
+          {
+            "level": 2,
+            "text": "Información"
+          }
+        ],
+        "headingSkips": [],
+        "h1Count": 1,
+        "duplicateIds": [],
+        "desktopActive": 1,
+        "mobileActive": 1,
+        "mainCount": 1,
+        "navCount": 3,
+        "footerCount": 1,
+        "htmlLang": "es",
+        "h1CoveredByHeader": false,
+        "playfairReady": true,
+        "montserratReady": true,
+        "errors": [],
+        "externalNetworkErrors": [
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED",
+          "Failed to load resource: net::ERR_NETWORK_ACCESS_DENIED"
+        ]
+      }
+    }
+  },
+  "accessibility": {
+    "inicio": {
+      "390": {
+        "axe": {
+          "violations": [],
+          "passes": 26,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 16
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          \n            Gran Pode",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir menú\n            ☰",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Explorar la festividad →",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Senorhorst Jahnsen · CC BY 2.0\n    ",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(33, 33, 33, 0.08) 0px 2px 8px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Cahuana Ordoño Ruddy · CC BY-SA 4.0",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(33, 33, 33, 0.08) 0px 2px 8px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Carlillasa · CC BY-SA 4.0\n         ",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(33, 33, 33, 0.08) 0px 2px 8px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Carlillasa · CC BY-SA 4.0\n         ",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(33, 33, 33, 0.08) 0px 2px 8px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Carlillasa · CC BY-SA 4.0\n         ",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(33, 33, 33, 0.08) 0px 2px 8px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Mrduranch · CC BY-SA 3.0\n          ",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(33, 33, 33, 0.08) 0px 2px 8px 0px",
+              "visible": true
+            },
+            {
+              "tag": "SUMMARY",
+              "label": "Un patrimonio vivo de La Paz",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      },
+      "1024": {
+        "axe": {
+          "violations": [],
+          "passes": 26,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 20
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          \n            Gran Pode",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir menú\n            ☰",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Explorar la festividad →",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Ver recorrido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Senorhorst Jahnsen · CC BY 2.0\n    ",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(33, 33, 33, 0.08) 0px 2px 8px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Cahuana Ordoño Ruddy · CC BY-SA 4.0",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(33, 33, 33, 0.08) 0px 2px 8px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Carlillasa · CC BY-SA 4.0\n         ",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(33, 33, 33, 0.08) 0px 2px 8px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Carlillasa · CC BY-SA 4.0\n         ",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(33, 33, 33, 0.08) 0px 2px 8px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Carlillasa · CC BY-SA 4.0\n         ",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(33, 33, 33, 0.08) 0px 2px 8px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Mrduranch · CC BY-SA 3.0\n          ",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(33, 33, 33, 0.08) 0px 2px 8px 0px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      },
+      "1440": {
+        "axe": {
+          "violations": [],
+          "passes": 26,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 19
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          \n            Gran Pode",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Inicio",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "El Gran Poder",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Danzas",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Fraternidades",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Vestimenta",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Recorrido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Memoria",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Multimedia",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Explorar la festividad →",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      }
+    },
+    "gran-poder": {
+      "390": {
+        "axe": {
+          "violations": [],
+          "passes": 28,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 67
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          \n            Gran Pode",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir menú\n            ☰",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Historia",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Patrimonio cultural",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Fe y devoción",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Promesas",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Iglesia",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Historia",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Fe y devoción",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Patrimonio cultural",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      },
+      "1024": {
+        "axe": {
+          "violations": [],
+          "passes": 27,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 68
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          \n            Gran Pode",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir menú\n            ☰",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Historia",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Patrimonio cultural",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Fe y devoción",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Promesas",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Iglesia",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Historia",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Fe y devoción",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Patrimonio cultural",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      },
+      "1440": {
+        "axe": {
+          "violations": [],
+          "passes": 27,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 74
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          \n            Gran Pode",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Inicio",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "El Gran Poder",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Danzas",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Fraternidades",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Vestimenta",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Recorrido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Memoria",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Multimedia",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Historia",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      }
+    },
+    "danzas": {
+      "390": {
+        "axe": {
+          "violations": [],
+          "passes": 29,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 22
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          \n            Gran Pode",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir menú☰",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Explorar danzas ↓",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "INPUT",
+              "label": "",
+              "outline": "none 0px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "SELECT",
+              "label": "Todos los registros fotográficos\n  ",
+              "outline": "none 0px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Limpiar",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Ver ficha →",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Ver ficha →",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Ver ficha →",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Ver ficha →",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      },
+      "1024": {
+        "axe": {
+          "violations": [],
+          "passes": 30,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 22
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          \n            Gran Pode",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir menú☰",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Explorar danzas ↓",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "INPUT",
+              "label": "",
+              "outline": "none 0px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "SELECT",
+              "label": "Todos los registros fotográficos\n  ",
+              "outline": "none 0px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Limpiar",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Ver ficha →",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Ver ficha →",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Ver ficha →",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Ver ficha →",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      },
+      "1440": {
+        "axe": {
+          "violations": [],
+          "passes": 30,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 21
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          \n            Gran Pode",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Inicio",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "El Gran Poder",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Danzas",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Fraternidades",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Vestimenta",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Recorrido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Memoria",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Multimedia",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Explorar danzas ↓",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      }
+    },
+    "fraternidades": {
+      "390": {
+        "axe": {
+          "violations": [],
+          "passes": 30,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 23
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          Gran PoderLa Paz - Bol",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir menú☰",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Explorar registros ↓",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "INPUT",
+              "label": "",
+              "outline": "none 0px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "SELECT",
+              "label": "Orden documentalNombre A–Z",
+              "outline": "none 0px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Todos los registros 3",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Identificada 1",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Identificación pendiente 2",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir ficha de Fraternidad Diablada Eucaliptus",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir ficha de Registro visual de fraternidad de Morenada",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      },
+      "1024": {
+        "axe": {
+          "violations": [],
+          "passes": 30,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 20
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          Gran PoderLa Paz - Bol",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir menú☰",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Explorar registros ↓",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "INPUT",
+              "label": "",
+              "outline": "none 0px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "SELECT",
+              "label": "Orden documentalNombre A–Z",
+              "outline": "none 0px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Todos los registros 3",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Identificada 1",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Identificación pendiente 2",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir ficha de Fraternidad Diablada Eucaliptus",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir ficha de Registro visual de fraternidad de Morenada",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      },
+      "1440": {
+        "axe": {
+          "violations": [],
+          "passes": 30,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 19
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          Gran PoderLa Paz - Bol",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Inicio",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "El Gran Poder",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Danzas",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Fraternidades",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Vestimenta",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Recorrido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Memoria",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Multimedia",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Explorar registros ↓",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      }
+    },
+    "vestimenta": {
+      "390": {
+        "axe": {
+          "violations": [],
+          "passes": 27,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 31
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          Gran PoderLa Paz - Bol",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir menú☰",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Explorar detalles ↓",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Vestimenta",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Bordado",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Proceso artesanal",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Consultar fuente ↗",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Mostrar fotografías siguientes",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "DIV",
+              "label": "Galería desplazable; usa las flechas izquierda y derecha",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Ampliar Trajes de caporal brillantes",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      },
+      "1024": {
+        "axe": {
+          "violations": [],
+          "passes": 27,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 31
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          Gran PoderLa Paz - Bol",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir menú☰",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Explorar detalles ↓",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Vestimenta",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Bordado",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Proceso artesanal",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Consultar fuente ↗",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Mostrar fotografías siguientes",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "DIV",
+              "label": "Galería desplazable; usa las flechas izquierda y derecha",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Ampliar Trajes de caporal brillantes",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      },
+      "1440": {
+        "axe": {
+          "violations": [],
+          "passes": 27,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 31
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          Gran PoderLa Paz - Bol",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Inicio",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "El Gran Poder",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Danzas",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Fraternidades",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Vestimenta",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Recorrido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Memoria",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Multimedia",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Explorar detalles ↓",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      }
+    },
+    "recorrido": {
+      "390": {
+        "axe": {
+          "violations": [],
+          "passes": 28,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 19
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          Gran PoderLa Paz - Bol",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir menú☰",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Consultar estado ↓",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Recorrido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Agenda",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Ubicación",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "DIV",
+              "label": "Mapa interactivo de referencia de La Paz, sin ruta oficial trazada",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Zoom in",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Zoom out",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Leaflet",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      },
+      "1024": {
+        "axe": {
+          "violations": [],
+          "passes": 28,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 19
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          Gran PoderLa Paz - Bol",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir menú☰",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Consultar estado ↓",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Recorrido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Agenda",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Ubicación",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "DIV",
+              "label": "Mapa interactivo de referencia de La Paz, sin ruta oficial trazada",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Zoom in",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Zoom out",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Leaflet",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      },
+      "1440": {
+        "axe": {
+          "violations": [],
+          "passes": 28,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 18
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          Gran PoderLa Paz - Bol",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Inicio",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "El Gran Poder",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Danzas",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Fraternidades",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Vestimenta",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Recorrido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Memoria",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Multimedia",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Consultar estado ↓",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      }
+    },
+    "memoria": {
+      "390": {
+        "axe": {
+          "violations": [],
+          "passes": 30,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 38
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          Gran PoderLa Paz - Bol",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir menú☰",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Explorar el archivo ↓",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Archivo fotográfico",
+              "outline": "solid 3px",
+              "boxShadow": "none",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Antes y ahora",
+              "outline": "solid 3px",
+              "boxShadow": "none",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Testimonios",
+              "outline": "solid 3px",
+              "boxShadow": "none",
+              "visible": true
+            },
+            {
+              "tag": "INPUT",
+              "label": "",
+              "outline": "none 0px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Todos",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "2010",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "2011",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      },
+      "1024": {
+        "axe": {
+          "violations": [],
+          "passes": 29,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 38
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          Gran PoderLa Paz - Bol",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir menú☰",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Explorar el archivo ↓",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Archivo fotográfico",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(33, 33, 33, 0.08) 0px 2px 8px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Antes y ahora",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(33, 33, 33, 0.08) 0px 2px 8px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Testimonios",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(33, 33, 33, 0.08) 0px 2px 8px 0px",
+              "visible": true
+            },
+            {
+              "tag": "INPUT",
+              "label": "",
+              "outline": "none 0px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Todos",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "2010",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "2011",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      },
+      "1440": {
+        "axe": {
+          "violations": [],
+          "passes": 29,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 37
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          Gran PoderLa Paz - Bol",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Inicio",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "El Gran Poder",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Danzas",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Fraternidades",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Vestimenta",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Recorrido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Memoria",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Multimedia",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Explorar el archivo ↓",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      }
+    },
+    "multimedia": {
+      "390": {
+        "axe": {
+          "violations": [],
+          "passes": 29,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 33
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          Gran PoderLa Paz - Bol",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir menú☰",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Explorar contenidos ↓",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Videos",
+              "outline": "solid 3px",
+              "boxShadow": "none",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Fotografías",
+              "outline": "solid 3px",
+              "boxShadow": "none",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Entrevistas",
+              "outline": "solid 3px",
+              "boxShadow": "none",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "▶\n        Cargar reproductor oficia",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "01La festividad de la Santísima Tri",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Abrir video original ↗",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Ficha UNESCO ↗",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      },
+      "1024": {
+        "axe": {
+          "violations": [],
+          "passes": 29,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 37
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          Gran PoderLa Paz - Bol",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir menú☰",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Explorar contenidos ↓",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Videos",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(33, 33, 33, 0.08) 0px 2px 8px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Fotografías",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(33, 33, 33, 0.08) 0px 2px 8px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Entrevistas",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(33, 33, 33, 0.08) 0px 2px 8px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "▶\n        Cargar reproductor oficia",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "01La festividad de la Santísima Tri",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Abrir video original ↗",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Ficha UNESCO ↗",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      },
+      "1440": {
+        "axe": {
+          "violations": [],
+          "passes": 29,
+          "incomplete": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "help": "Elements must meet minimum color contrast ratio thresholds",
+              "nodes": 39
+            }
+          ]
+        },
+        "keyboard": {
+          "activeBefore": "BODY",
+          "focusTrail": [
+            {
+              "tag": "A",
+              "label": "Saltar al contenido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "GP\n          Gran PoderLa Paz - Bol",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Inicio",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "El Gran Poder",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Danzas",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Fraternidades",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Vestimenta",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Recorrido",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Memoria",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Multimedia",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "BUTTON",
+              "label": "Abrir buscador global",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+              "visible": true
+            },
+            {
+              "tag": "A",
+              "label": "Explorar contenidos ↓",
+              "outline": "solid 3px",
+              "boxShadow": "rgba(23, 77, 155, 0.24) 0px 0px 0px 4px",
+              "visible": true
+            }
+          ],
+          "withoutVisibleIndicator": []
+        }
+      }
+    }
+  },
+  "performance": {
+    "inicio": {
+      "390": {
+        "domContentLoaded": 9181.600000023842,
+        "loadEventEnd": 9194.400000035763,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 21,
+        "transferSize": 444220,
+        "encodedBodySize": 438520,
+        "byType": {
+          "link": {
+            "count": 6,
+            "transferSize": 45638,
+            "encodedBodySize": 44138
+          },
+          "script": {
+            "count": 4,
+            "transferSize": 13450,
+            "encodedBodySize": 12250
+          },
+          "img": {
+            "count": 8,
+            "transferSize": 376142,
+            "encodedBodySize": 373742
+          },
+          "fetch": {
+            "count": 1,
+            "transferSize": 8320,
+            "encodedBodySize": 8020
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      },
+      "1024": {
+        "domContentLoaded": 9196.5,
+        "loadEventEnd": 9215.399999976158,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 21,
+        "transferSize": 989006,
+        "encodedBodySize": 983306,
+        "byType": {
+          "link": {
+            "count": 6,
+            "transferSize": 45638,
+            "encodedBodySize": 44138
+          },
+          "img": {
+            "count": 8,
+            "transferSize": 920928,
+            "encodedBodySize": 918528
+          },
+          "script": {
+            "count": 4,
+            "transferSize": 13450,
+            "encodedBodySize": 12250
+          },
+          "fetch": {
+            "count": 1,
+            "transferSize": 8320,
+            "encodedBodySize": 8020
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      },
+      "1440": {
+        "domContentLoaded": 9243,
+        "loadEventEnd": 9256.5,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 21,
+        "transferSize": 617112,
+        "encodedBodySize": 611412,
+        "byType": {
+          "link": {
+            "count": 6,
+            "transferSize": 45638,
+            "encodedBodySize": 44138
+          },
+          "img": {
+            "count": 8,
+            "transferSize": 549034,
+            "encodedBodySize": 546634
+          },
+          "script": {
+            "count": 4,
+            "transferSize": 13450,
+            "encodedBodySize": 12250
+          },
+          "fetch": {
+            "count": 1,
+            "transferSize": 8320,
+            "encodedBodySize": 8020
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      }
+    },
+    "gran-poder": {
+      "390": {
+        "domContentLoaded": 9155.200000047684,
+        "loadEventEnd": 9162,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 15,
+        "transferSize": 212989,
+        "encodedBodySize": 209089,
+        "byType": {
+          "link": {
+            "count": 6,
+            "transferSize": 41888,
+            "encodedBodySize": 40388
+          },
+          "img": {
+            "count": 4,
+            "transferSize": 148432,
+            "encodedBodySize": 147232
+          },
+          "script": {
+            "count": 2,
+            "transferSize": 13679,
+            "encodedBodySize": 13079
+          },
+          "fetch": {
+            "count": 1,
+            "transferSize": 8320,
+            "encodedBodySize": 8020
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      },
+      "1024": {
+        "domContentLoaded": 9196,
+        "loadEventEnd": 9203.899999976158,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 15,
+        "transferSize": 736819,
+        "encodedBodySize": 732919,
+        "byType": {
+          "link": {
+            "count": 6,
+            "transferSize": 41888,
+            "encodedBodySize": 40388
+          },
+          "script": {
+            "count": 2,
+            "transferSize": 13679,
+            "encodedBodySize": 13079
+          },
+          "img": {
+            "count": 4,
+            "transferSize": 672262,
+            "encodedBodySize": 671062
+          },
+          "fetch": {
+            "count": 1,
+            "transferSize": 8320,
+            "encodedBodySize": 8020
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      },
+      "1440": {
+        "domContentLoaded": 9194.200000047684,
+        "loadEventEnd": 9204.100000023842,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 15,
+        "transferSize": 474257,
+        "encodedBodySize": 470357,
+        "byType": {
+          "link": {
+            "count": 6,
+            "transferSize": 41888,
+            "encodedBodySize": 40388
+          },
+          "script": {
+            "count": 2,
+            "transferSize": 13679,
+            "encodedBodySize": 13079
+          },
+          "img": {
+            "count": 4,
+            "transferSize": 409700,
+            "encodedBodySize": 408500
+          },
+          "fetch": {
+            "count": 1,
+            "transferSize": 8320,
+            "encodedBodySize": 8020
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      }
+    },
+    "danzas": {
+      "390": {
+        "domContentLoaded": 64.60000002384186,
+        "loadEventEnd": 66.60000002384186,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 18,
+        "transferSize": 344798,
+        "encodedBodySize": 339998,
+        "byType": {
+          "link": {
+            "count": 6,
+            "transferSize": 36870,
+            "encodedBodySize": 35370
+          },
+          "img": {
+            "count": 6,
+            "transferSize": 274514,
+            "encodedBodySize": 272714
+          },
+          "script": {
+            "count": 2,
+            "transferSize": 18073,
+            "encodedBodySize": 17473
+          },
+          "fetch": {
+            "count": 2,
+            "transferSize": 14671,
+            "encodedBodySize": 14071
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      },
+      "1024": {
+        "domContentLoaded": 60.60000002384186,
+        "loadEventEnd": 63.19999998807907,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 18,
+        "transferSize": 711148,
+        "encodedBodySize": 706348,
+        "byType": {
+          "link": {
+            "count": 6,
+            "transferSize": 36870,
+            "encodedBodySize": 35370
+          },
+          "script": {
+            "count": 2,
+            "transferSize": 18073,
+            "encodedBodySize": 17473
+          },
+          "img": {
+            "count": 6,
+            "transferSize": 640864,
+            "encodedBodySize": 639064
+          },
+          "fetch": {
+            "count": 2,
+            "transferSize": 14671,
+            "encodedBodySize": 14071
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      },
+      "1440": {
+        "domContentLoaded": 58.40000003576279,
+        "loadEventEnd": 62,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 18,
+        "transferSize": 423406,
+        "encodedBodySize": 418606,
+        "byType": {
+          "link": {
+            "count": 6,
+            "transferSize": 36870,
+            "encodedBodySize": 35370
+          },
+          "script": {
+            "count": 2,
+            "transferSize": 18073,
+            "encodedBodySize": 17473
+          },
+          "img": {
+            "count": 6,
+            "transferSize": 353122,
+            "encodedBodySize": 351322
+          },
+          "fetch": {
+            "count": 2,
+            "transferSize": 14671,
+            "encodedBodySize": 14071
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      }
+    },
+    "fraternidades": {
+      "390": {
+        "domContentLoaded": 68.90000003576279,
+        "loadEventEnd": 70.90000003576279,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 15,
+        "transferSize": 225499,
+        "encodedBodySize": 221599,
+        "byType": {
+          "link": {
+            "count": 6,
+            "transferSize": 38360,
+            "encodedBodySize": 36860
+          },
+          "script": {
+            "count": 2,
+            "transferSize": 20459,
+            "encodedBodySize": 19859
+          },
+          "img": {
+            "count": 3,
+            "transferSize": 153146,
+            "encodedBodySize": 152246
+          },
+          "fetch": {
+            "count": 2,
+            "transferSize": 12864,
+            "encodedBodySize": 12264
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      },
+      "1024": {
+        "domContentLoaded": 75.80000001192093,
+        "loadEventEnd": 78.80000001192093,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 15,
+        "transferSize": 926077,
+        "encodedBodySize": 922177,
+        "byType": {
+          "link": {
+            "count": 6,
+            "transferSize": 38360,
+            "encodedBodySize": 36860
+          },
+          "img": {
+            "count": 3,
+            "transferSize": 853724,
+            "encodedBodySize": 852824
+          },
+          "script": {
+            "count": 2,
+            "transferSize": 20459,
+            "encodedBodySize": 19859
+          },
+          "fetch": {
+            "count": 2,
+            "transferSize": 12864,
+            "encodedBodySize": 12264
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      },
+      "1440": {
+        "domContentLoaded": 71.69999998807907,
+        "loadEventEnd": 73.89999997615814,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 15,
+        "transferSize": 387795,
+        "encodedBodySize": 383895,
+        "byType": {
+          "link": {
+            "count": 6,
+            "transferSize": 38360,
+            "encodedBodySize": 36860
+          },
+          "script": {
+            "count": 2,
+            "transferSize": 20459,
+            "encodedBodySize": 19859
+          },
+          "img": {
+            "count": 3,
+            "transferSize": 315442,
+            "encodedBodySize": 314542
+          },
+          "fetch": {
+            "count": 2,
+            "transferSize": 12864,
+            "encodedBodySize": 12264
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      }
+    },
+    "vestimenta": {
+      "390": {
+        "domContentLoaded": 73.5,
+        "loadEventEnd": 77.60000002384186,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 19,
+        "transferSize": 537039,
+        "encodedBodySize": 531939,
+        "byType": {
+          "link": {
+            "count": 6,
+            "transferSize": 40513,
+            "encodedBodySize": 39013
+          },
+          "script": {
+            "count": 2,
+            "transferSize": 21664,
+            "encodedBodySize": 21064
+          },
+          "img": {
+            "count": 7,
+            "transferSize": 456056,
+            "encodedBodySize": 453956
+          },
+          "fetch": {
+            "count": 2,
+            "transferSize": 18136,
+            "encodedBodySize": 17536
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      },
+      "1024": {
+        "domContentLoaded": 75.70000004768372,
+        "loadEventEnd": 78,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 19,
+        "transferSize": 1373157,
+        "encodedBodySize": 1368057,
+        "byType": {
+          "link": {
+            "count": 6,
+            "transferSize": 40513,
+            "encodedBodySize": 39013
+          },
+          "script": {
+            "count": 2,
+            "transferSize": 21664,
+            "encodedBodySize": 21064
+          },
+          "img": {
+            "count": 7,
+            "transferSize": 1292174,
+            "encodedBodySize": 1290074
+          },
+          "fetch": {
+            "count": 2,
+            "transferSize": 18136,
+            "encodedBodySize": 17536
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      },
+      "1440": {
+        "domContentLoaded": 83.5,
+        "loadEventEnd": 85.69999998807907,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 19,
+        "transferSize": 787077,
+        "encodedBodySize": 781977,
+        "byType": {
+          "link": {
+            "count": 6,
+            "transferSize": 40513,
+            "encodedBodySize": 39013
+          },
+          "script": {
+            "count": 2,
+            "transferSize": 21664,
+            "encodedBodySize": 21064
+          },
+          "img": {
+            "count": 7,
+            "transferSize": 706094,
+            "encodedBodySize": 703994
+          },
+          "fetch": {
+            "count": 2,
+            "transferSize": 18136,
+            "encodedBodySize": 17536
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      }
+    },
+    "recorrido": {
+      "390": {
+        "domContentLoaded": 78,
+        "loadEventEnd": 80,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 24,
+        "transferSize": 299953,
+        "encodedBodySize": 296053,
+        "byType": {
+          "link": {
+            "count": 7,
+            "transferSize": 50036,
+            "encodedBodySize": 48236
+          },
+          "script": {
+            "count": 3,
+            "transferSize": 164721,
+            "encodedBodySize": 163821
+          },
+          "img": {
+            "count": 10,
+            "transferSize": 70768,
+            "encodedBodySize": 70468
+          },
+          "fetch": {
+            "count": 2,
+            "transferSize": 13758,
+            "encodedBodySize": 13158
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      },
+      "1024": {
+        "domContentLoaded": 81.80000001192093,
+        "loadEventEnd": 85.19999998807907,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 27,
+        "transferSize": 1177001,
+        "encodedBodySize": 1173101,
+        "byType": {
+          "link": {
+            "count": 7,
+            "transferSize": 50036,
+            "encodedBodySize": 48236
+          },
+          "script": {
+            "count": 3,
+            "transferSize": 164721,
+            "encodedBodySize": 163821
+          },
+          "img": {
+            "count": 13,
+            "transferSize": 947816,
+            "encodedBodySize": 947516
+          },
+          "fetch": {
+            "count": 2,
+            "transferSize": 13758,
+            "encodedBodySize": 13158
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      },
+      "1440": {
+        "domContentLoaded": 79.30000001192093,
+        "loadEventEnd": 83.09999996423721,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 35,
+        "transferSize": 463139,
+        "encodedBodySize": 459239,
+        "byType": {
+          "link": {
+            "count": 7,
+            "transferSize": 50036,
+            "encodedBodySize": 48236
+          },
+          "script": {
+            "count": 3,
+            "transferSize": 164721,
+            "encodedBodySize": 163821
+          },
+          "img": {
+            "count": 21,
+            "transferSize": 233954,
+            "encodedBodySize": 233654
+          },
+          "fetch": {
+            "count": 2,
+            "transferSize": 13758,
+            "encodedBodySize": 13158
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      }
+    },
+    "memoria": {
+      "390": {
+        "domContentLoaded": 62.89999997615814,
+        "loadEventEnd": 64.69999998807907,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 25,
+        "transferSize": 657821,
+        "encodedBodySize": 650921,
+        "byType": {
+          "link": {
+            "count": 6,
+            "transferSize": 37421,
+            "encodedBodySize": 35921
+          },
+          "script": {
+            "count": 2,
+            "transferSize": 20460,
+            "encodedBodySize": 19860
+          },
+          "img": {
+            "count": 13,
+            "transferSize": 576636,
+            "encodedBodySize": 572736
+          },
+          "fetch": {
+            "count": 2,
+            "transferSize": 22634,
+            "encodedBodySize": 22034
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      },
+      "1024": {
+        "domContentLoaded": 65.5,
+        "loadEventEnd": 67.69999998807907,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 25,
+        "transferSize": 785773,
+        "encodedBodySize": 778873,
+        "byType": {
+          "link": {
+            "count": 6,
+            "transferSize": 37421,
+            "encodedBodySize": 35921
+          },
+          "script": {
+            "count": 2,
+            "transferSize": 20460,
+            "encodedBodySize": 19860
+          },
+          "img": {
+            "count": 13,
+            "transferSize": 704588,
+            "encodedBodySize": 700688
+          },
+          "fetch": {
+            "count": 2,
+            "transferSize": 22634,
+            "encodedBodySize": 22034
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      },
+      "1440": {
+        "domContentLoaded": 72.69999998807907,
+        "loadEventEnd": 75,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 25,
+        "transferSize": 785773,
+        "encodedBodySize": 778873,
+        "byType": {
+          "link": {
+            "count": 6,
+            "transferSize": 37421,
+            "encodedBodySize": 35921
+          },
+          "script": {
+            "count": 2,
+            "transferSize": 20460,
+            "encodedBodySize": 19860
+          },
+          "img": {
+            "count": 13,
+            "transferSize": 704588,
+            "encodedBodySize": 700688
+          },
+          "fetch": {
+            "count": 2,
+            "transferSize": 22634,
+            "encodedBodySize": 22034
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      }
+    },
+    "multimedia": {
+      "390": {
+        "domContentLoaded": 66.19999998807907,
+        "loadEventEnd": 69,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 21,
+        "transferSize": 489295,
+        "encodedBodySize": 483595,
+        "byType": {
+          "link": {
+            "count": 6,
+            "transferSize": 40928,
+            "encodedBodySize": 39428
+          },
+          "img": {
+            "count": 9,
+            "transferSize": 408190,
+            "encodedBodySize": 405490
+          },
+          "script": {
+            "count": 2,
+            "transferSize": 21741,
+            "encodedBodySize": 21141
+          },
+          "fetch": {
+            "count": 2,
+            "transferSize": 17766,
+            "encodedBodySize": 17166
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      },
+      "1024": {
+        "domContentLoaded": 73.60000002384186,
+        "loadEventEnd": 75.5,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 21,
+        "transferSize": 745123,
+        "encodedBodySize": 739423,
+        "byType": {
+          "link": {
+            "count": 6,
+            "transferSize": 40928,
+            "encodedBodySize": 39428
+          },
+          "script": {
+            "count": 2,
+            "transferSize": 21741,
+            "encodedBodySize": 21141
+          },
+          "img": {
+            "count": 9,
+            "transferSize": 664018,
+            "encodedBodySize": 661318
+          },
+          "fetch": {
+            "count": 2,
+            "transferSize": 17766,
+            "encodedBodySize": 17166
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      },
+      "1440": {
+        "domContentLoaded": 69.60000002384186,
+        "loadEventEnd": 72.69999998807907,
+        "lcp": null,
+        "cls": 0,
+        "resourceCount": 21,
+        "transferSize": 745123,
+        "encodedBodySize": 739423,
+        "byType": {
+          "link": {
+            "count": 6,
+            "transferSize": 40928,
+            "encodedBodySize": 39428
+          },
+          "script": {
+            "count": 2,
+            "transferSize": 21741,
+            "encodedBodySize": 21141
+          },
+          "img": {
+            "count": 9,
+            "transferSize": 664018,
+            "encodedBodySize": 661318
+          },
+          "fetch": {
+            "count": 2,
+            "transferSize": 17766,
+            "encodedBodySize": 17166
+          },
+          "other": {
+            "count": 1,
+            "transferSize": 670,
+            "encodedBodySize": 370
+          },
+          "xmlhttprequest": {
+            "count": 1,
+            "transferSize": 0,
+            "encodedBodySize": 0
+          }
+        }
+      }
+    }
+  },
+  "functionality": {
+    "danzas": {
+      "total": 6,
+      "filtered": 1,
+      "open": true,
+      "focusRestored": true
+    },
+    "fraternidades": {
+      "total": 3,
+      "filtered": 1,
+      "open": true,
+      "focusRestored": true
+    },
+    "vestimenta": {
+      "open": true,
+      "focusRestored": true
+    },
+    "memoria": {
+      "open": true,
+      "focusRestored": true
+    },
+    "multimedia": {
+      "open": true,
+      "focusRestored": true,
+      "iframe": "https://www.youtube-nocookie.com/embed/vbssZ9hAjQE?rel=0",
+      "autoplay": false
+    },
+    "recorrido": {
+      "mapReady": "true",
+      "zoom": 1,
+      "routeLayers": "0",
+      "markerLayers": "0",
+      "emptyAgenda": true
+    }
+  },
+  "jsonFailures": {
+    "danzas": {
+      "expected": "Datos temporalmente no disponibles",
+      "visible": true,
+      "pageErrors": []
+    },
+    "fraternidades": {
+      "expected": "Datos temporalmente no disponibles",
+      "visible": true,
+      "pageErrors": []
+    },
+    "vestimenta": {
+      "expected": "Datos temporalmente no disponibles",
+      "visible": true,
+      "pageErrors": []
+    },
+    "recorrido": {
+      "expected": "No se pudieron cargar los datos documentales",
+      "visible": true,
+      "pageErrors": []
+    },
+    "memoria": {
+      "expected": "No fue posible cargar el archivo fotográfico",
+      "visible": true,
+      "pageErrors": []
+    },
+    "multimedia": {
+      "expected": "No fue posible cargar el recurso audiovisual",
+      "visible": true,
+      "pageErrors": []
+    }
+  },
+  "links": {},
+  "search": {
+    "count": 27,
+    "publicationAllowed": false,
+    "missing": [],
+    "positiveCount": 3,
+    "arrowFocus": true,
+    "emptyMessage": "Sin resultadosPrueba con otra palabra o consulta las secciones principales.",
+    "focusRestored": true
+  },
+  "reducedMotion": {
+    "matches": true,
+    "hiddenRevealElements": 0,
+    "smoothScroll": "auto"
+  }
+}

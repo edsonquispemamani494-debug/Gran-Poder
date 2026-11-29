@@ -1,0 +1,33 @@
+{
+  "home": {
+    "390": {
+      "lcp": {
+        "ms": 9236,
+        "element": "IMG",
+        "url": "http://127.0.0.1:4173/assets/images/gran-poder/morenada-gran-poder-2014-480.webp"
+      },
+      "axe": [],
+      "overflow": 0
+    },
+    "1024": {
+      "lcp": {
+        "ms": 9220,
+        "element": "IMG",
+        "url": "http://127.0.0.1:4173/assets/images/gran-poder/morenada-gran-poder-2014-960.webp"
+      },
+      "axe": [],
+      "overflow": 0
+    },
+    "1440": {
+      "lcp": {
+        "ms": 9440,
+        "element": "IMG",
+        "url": "http://127.0.0.1:4173/assets/images/gran-poder/morenada-gran-poder-2014-960.webp"
+      },
+      "axe": [],
+      "overflow": 0
+    }
+  },
+  "countdownFixturePassed": true,
+  "staticTextWithoutJs": true
+}

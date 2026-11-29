@@ -1,0 +1,659 @@
+{
+  "version": 1,
+  "consultedAt": "2026-11-24",
+  "publicationAllowed": false,
+  "repository": "Wikimedia Commons",
+  "photos": [
+    {
+      "id": "morenada-gran-poder-2014",
+      "title": "Morenada, Gran Poder",
+      "author": "Carlillasa",
+      "dateCreated": "2014-05-30",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morenada,_Gran_Poder.jpg",
+      "modifications": "Redimensionamiento, recorte para Inicio y conversión WebP. La versión móvil de 768 px se derivó del recorte local.",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "localFiles": [
+        "assets/images/gran-poder/morenada-gran-poder-2014-480.webp",
+        "assets/images/gran-poder/morenada-gran-poder-2014-480-inicio.webp",
+        "assets/images/gran-poder/morenada-gran-poder-2014-768-inicio.webp",
+        "assets/images/gran-poder/morenada-gran-poder-2014-960.webp",
+        "assets/images/gran-poder/morenada-gran-poder-2014-960-inicio.webp",
+        "assets/images/gran-poder/morenada-gran-poder-2014-1920.webp"
+      ],
+      "placements": [
+        "Inicio: hero",
+        "Conoce el Gran Poder: Patrimonio cultural",
+        "Danzas: ficha Morenada",
+        "Fraternidades: registro visual pendiente",
+        "Memoria: archivo fotográfico",
+        "Multimedia: galería fotográfica"
+      ]
+    },
+    {
+      "id": "bailarin-morenada-gran-poder-2014",
+      "title": "Bailarín de morenada, Gran Poder",
+      "author": "Carlillasa",
+      "dateCreated": "2014-05-30",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bailar%C3%ADn_de_morenada,_Gran_Poder.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "localFiles": [
+        "assets/images/gran-poder/bailarin-morenada-gran-poder-2014-480.webp",
+        "assets/images/gran-poder/bailarin-morenada-gran-poder-2014-960.webp",
+        "assets/images/gran-poder/bailarin-morenada-gran-poder-2014-1920.webp"
+      ],
+      "placements": [
+        "Inicio: Patrimonio vivo",
+        "Vestimenta y Bordado: galería",
+        "Memoria: archivo fotográfico"
+      ]
+    },
+    {
+      "id": "cholas-gran-poder-2014",
+      "title": "Cholas en el Gran Poder",
+      "author": "Carlillasa",
+      "dateCreated": "2014-05-30",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cholas_en_el_Gran_Poder.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "localFiles": [
+        "assets/images/gran-poder/cholas-gran-poder-2014-480.webp",
+        "assets/images/gran-poder/cholas-gran-poder-2014-960.webp",
+        "assets/images/gran-poder/cholas-gran-poder-2014-1920.webp"
+      ],
+      "placements": [
+        "Conoce el Gran Poder: hero",
+        "Memoria: archivo fotográfico",
+        "Multimedia: galería fotográfica"
+      ]
+    },
+    {
+      "id": "gran-poder-2011",
+      "title": "La Paz Gran Poder 2011",
+      "author": "Senorhorst Jahnsen",
+      "dateCreated": "2011-06-18",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Paz_Gran_Poder_2011.jpg",
+      "originalSource": "https://www.flickr.com/photos/rabanito/5854839854/",
+      "licenseReview": "Aprobada en Wikimedia Commons el 2022-07-20",
+      "status": "verified-and-integrated",
+      "localFiles": [
+        "assets/images/gran-poder/gran-poder-2011-480.webp",
+        "assets/images/gran-poder/gran-poder-2011-960.webp",
+        "assets/images/gran-poder/gran-poder-2011-1920.webp"
+      ],
+      "placements": [
+        "Inicio: tarjeta Historia",
+        "Conoce el Gran Poder: Historia",
+        "Conoce el Gran Poder: fotografía contextual en Santuario",
+        "Memoria: hero",
+        "Memoria: archivo fotográfico"
+      ]
+    },
+    {
+      "id": "caporales-gran-poder-2017",
+      "title": "Danza Caporales 2 en Gran Poder La Paz 2017",
+      "author": "Cahuana Ordoño Ruddy",
+      "dateCreated": "2017-06-10",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danza_Caporales_2_en_Gran_Poder_La_Paz_2017.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "localFiles": [
+        "assets/images/gran-poder/caporales-gran-poder-2017-480.webp",
+        "assets/images/gran-poder/caporales-gran-poder-2017-960.webp",
+        "assets/images/gran-poder/caporales-gran-poder-2017-1920.webp"
+      ],
+      "placements": [
+        "Inicio: tarjeta Danzas",
+        "Danzas: hero",
+        "Danzas: ficha Caporales",
+        "Fraternidades: registro visual pendiente",
+        "Memoria: archivo fotográfico",
+        "Multimedia: galería fotográfica"
+      ]
+    },
+    {
+      "id": "mujeres-percusionistas-gran-poder-2023",
+      "title": "Mujeres percusionistas en Gran Poder",
+      "author": "Carlillasa",
+      "dateCreated": "2023-06-03",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mujeres_percusionistas_en_Gran_Poder.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "localFiles": [
+        "assets/images/gran-poder/mujeres-percusionistas-gran-poder-2023-480.webp",
+        "assets/images/gran-poder/mujeres-percusionistas-gran-poder-2023-960.webp",
+        "assets/images/gran-poder/mujeres-percusionistas-gran-poder-2023-1920.webp"
+      ],
+      "placements": [
+        "Inicio: tarjeta Fraternidades",
+        "Memoria: archivo fotográfico",
+        "Multimedia: galería fotográfica"
+      ]
+    },
+    {
+      "id": "platilleros-gran-poder-2023",
+      "title": "Platilleros en Gran Poder",
+      "author": "Carlillasa",
+      "dateCreated": "2023-06-03",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platilleros_en_Gran_Poder.jpg",
+      "modifications": "Redimensionamiento y conversión WebP. Variante de 768 px para el hero móvil de Recorrido y Agenda.",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "localFiles": [
+        "assets/images/gran-poder/platilleros-gran-poder-2023-480.webp",
+        "assets/images/gran-poder/platilleros-gran-poder-2023-768.webp",
+        "assets/images/gran-poder/platilleros-gran-poder-2023-960.webp",
+        "assets/images/gran-poder/platilleros-gran-poder-2023-1920.webp"
+      ],
+      "placements": [
+        "Inicio: tarjeta Recorrido y Agenda",
+        "Recorrido y Agenda: hero",
+        "Memoria: archivo fotográfico",
+        "Multimedia: galería fotográfica"
+      ]
+    },
+    {
+      "id": "trajes-caporal-gran-poder-2023",
+      "title": "Trajes de caporal brillantes",
+      "author": "Carlillasa",
+      "dateCreated": "2023-06-03",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trajes_de_caporal_brillantes.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "localFiles": [
+        "assets/images/gran-poder/trajes-caporal-gran-poder-2023-480.webp",
+        "assets/images/gran-poder/trajes-caporal-gran-poder-2023-960.webp",
+        "assets/images/gran-poder/trajes-caporal-gran-poder-2023-1920.webp"
+      ],
+      "placements": [
+        "Inicio: tarjeta Vestimenta y Bordado",
+        "Vestimenta y Bordado: hero",
+        "Vestimenta y Bordado: galería",
+        "Memoria: archivo fotográfico"
+      ]
+    },
+    {
+      "id": "imagen-senor-gran-poder-2010",
+      "title": "Imagen del Señor del Gran Poder La Paz, Bolivia",
+      "author": "Mrduranch",
+      "dateCreated": "2010-05-28",
+      "license": null,
+      "licenseUrl": null,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Imagen_del_Se%C3%B1or_del_Gran_Poder_La_Paz,_Bolivia.JPG",
+      "originalSource": "http://picasaweb.google.com/mrduranch/GranPoder2010#5476835822613257842",
+      "status": "excluded-license-ambiguity",
+      "rightsReview": {
+        "status": "blocked",
+        "reason": "La página de Commons muestra CC BY 3.0 en el resumen y CC BY-SA 3.0 en el bloque de licencias. No se determinó una condición inequívoca.",
+        "reviewedAt": "2026-11-24"
+      },
+      "localFiles": [
+        "assets/images/gran-poder/imagen-senor-gran-poder-2010-480.webp",
+        "assets/images/gran-poder/imagen-senor-gran-poder-2010-960.webp",
+        "assets/images/gran-poder/imagen-senor-gran-poder-2010-1920.webp"
+      ],
+      "placements": []
+    },
+    {
+      "id": "banda-gran-poder-2017",
+      "title": "Banda Señorial Intocables en Gran Poder La Paz 2017",
+      "author": "Cahuana Ordoño Ruddy",
+      "dateCreated": "2017-06-10",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banda_Se%C3%B1orial_Intocables_en_Gran_Poder_La_Paz_2017.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-local-reserve",
+      "localFiles": [
+        "assets/images/gran-poder/banda-gran-poder-2017-480.webp",
+        "assets/images/gran-poder/banda-gran-poder-2017-960.webp",
+        "assets/images/gran-poder/banda-gran-poder-2017-1920.webp"
+      ],
+      "placements": [
+        "Multimedia: hero",
+        "Multimedia: portada del video"
+      ]
+    },
+    {
+      "id": "mercado-fiesta-gran-poder-2011",
+      "title": "Mercado y fiesta La Paz-Bolivia",
+      "author": "Yurizzama",
+      "dateCreated": "2011-06-11",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercado_y_fiesta_La_Paz-Bolivia.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "derivativeNotes": "Conversión a WebP y reducción de tamaño",
+      "localFiles": [
+        "assets/images/gran-poder/mercado-fiesta-gran-poder-2011-480.webp",
+        "assets/images/gran-poder/mercado-fiesta-gran-poder-2011-960.webp",
+        "assets/images/gran-poder/mercado-fiesta-gran-poder-2011-1920.webp"
+      ],
+      "placements": [
+        "Inicio: tarjeta Memoria",
+        "Memoria: archivo fotográfico"
+      ]
+    },
+    {
+      "id": "tinku-gran-poder-2024",
+      "title": "Vestimenta de bailarina de Tinku en la entrada del Gran Poder",
+      "author": "Manny Pardo",
+      "dateCreated": "2024-05-25",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vestimenta_de_bailarina_de_Tinku_en_la_entrada_del_Gran_Poder.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "localFiles": [
+        "assets/images/danzas/tinku-gran-poder-2024-480.webp",
+        "assets/images/danzas/tinku-gran-poder-2024-960.webp",
+        "assets/images/danzas/tinku-gran-poder-2024-1920.webp"
+      ],
+      "placements": [
+        "Danzas: ficha Tinku",
+        "Vestimenta y Bordado: galería",
+        "Memoria: archivo fotográfico",
+        "Multimedia: galería fotográfica"
+      ]
+    },
+    {
+      "id": "kullawada-gran-poder-2017",
+      "title": "Danza Kullawada en Gran Poder La Paz 2017",
+      "author": "Cahuana Ordoño Ruddy",
+      "dateCreated": "2017-06-10",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danza_Kullawada_en_Gran_Poder_La_Paz_2017.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "localFiles": [
+        "assets/images/danzas/kullawada-gran-poder-2017-480.webp",
+        "assets/images/danzas/kullawada-gran-poder-2017-960.webp",
+        "assets/images/danzas/kullawada-gran-poder-2017-1920.webp"
+      ],
+      "placements": [
+        "Danzas: ficha Kullawada",
+        "Memoria: archivo fotográfico"
+      ]
+    },
+    {
+      "id": "llamerada-gran-poder-2017",
+      "title": "Danza Llamerada en Gran Poder La Paz 2017",
+      "author": "Cahuana Ordoño Ruddy",
+      "dateCreated": "2017-06-10",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danza_Llamerada_en_Gran_Poder_La_Paz_2017.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "localFiles": [
+        "assets/images/danzas/llamerada-gran-poder-2017-480.webp",
+        "assets/images/danzas/llamerada-gran-poder-2017-960.webp",
+        "assets/images/danzas/llamerada-gran-poder-2017-1920.webp"
+      ],
+      "placements": [
+        "Danzas: ficha Llamerada",
+        "Memoria: archivo fotográfico"
+      ]
+    },
+    {
+      "id": "diablada-eucaliptus-gran-poder-2015",
+      "title": "Fraternidad Diablada Eucaliptus La Paz del Gran Poder",
+      "author": "Eucas",
+      "dateCreated": "2015-05-30",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fraternidad_Diablada_Eucaliptus_La_Paz_del_Gran_Poder.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "localFiles": [
+        "assets/images/danzas/diablada-eucaliptus-gran-poder-2015-480.webp",
+        "assets/images/danzas/diablada-eucaliptus-gran-poder-2015-960.webp",
+        "assets/images/danzas/diablada-eucaliptus-gran-poder-2015-1920.webp"
+      ],
+      "placements": [
+        "Danzas: ficha Diablada",
+        "Fraternidades: hero",
+        "Fraternidades: ficha identificada",
+        "Memoria: archivo fotográfico",
+        "Multimedia: galería fotográfica"
+      ]
+    },
+    {
+      "id": "detalle-bordado-moreno-gran-poder-2023",
+      "title": "Detalle de bordado en traje de moreno",
+      "author": "Carlillasa",
+      "dateCreated": "2023-06-03",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Detalle_de_bordado_en_traje_de_moreno.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "localFiles": [
+        "assets/images/vestimenta/detalle-bordado-moreno-gran-poder-2023-480.webp",
+        "assets/images/vestimenta/detalle-bordado-moreno-gran-poder-2023-960.webp",
+        "assets/images/vestimenta/detalle-bordado-moreno-gran-poder-2023-1920.webp"
+      ],
+      "placements": [
+        "Vestimenta y Bordado: bloque editorial",
+        "Vestimenta y Bordado: galería"
+      ]
+    },
+    {
+      "id": "perlas-traje-moreno-gran-poder-2023",
+      "title": "Detalles con perlas de traje de moreno",
+      "author": "Carlillasa",
+      "dateCreated": "2023-06-03",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Detalles_con_perlas_de_traje_de_moreno.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "localFiles": [
+        "assets/images/vestimenta/perlas-traje-moreno-gran-poder-2023-480.webp",
+        "assets/images/vestimenta/perlas-traje-moreno-gran-poder-2023-960.webp",
+        "assets/images/vestimenta/perlas-traje-moreno-gran-poder-2023-1920.webp"
+      ],
+      "placements": [
+        "Vestimenta y Bordado: galería"
+      ]
+    },
+    {
+      "id": "mascara-verde-gran-poder-2014",
+      "title": "Green mask at Gran Poder",
+      "author": "François Bianco",
+      "dateCreated": "2014-06-14",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Green_mask_at_Gran_Poder_(14246548570).jpg",
+      "originalSource": "Flickr; transferida a Wikimedia Commons y verificada por FlickreviewR",
+      "status": "verified-and-integrated",
+      "localFiles": [
+        "assets/images/vestimenta/mascara-verde-gran-poder-2014-480.webp",
+        "assets/images/vestimenta/mascara-verde-gran-poder-2014-960.webp",
+        "assets/images/vestimenta/mascara-verde-gran-poder-2014-1920.webp"
+      ],
+      "placements": [
+        "Vestimenta y Bordado: galería"
+      ]
+    },
+    {
+      "id": "capa-inca-gran-poder-2023",
+      "title": "Detalle de la capa de un inca, Gran Poder",
+      "author": "Carlillasa",
+      "dateCreated": "2023-06-03",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Detalle_de_la_capa_de_un_inca,_Gran_Poder.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "localFiles": [
+        "assets/images/vestimenta/capa-inca-gran-poder-2023-480.webp",
+        "assets/images/vestimenta/capa-inca-gran-poder-2023-960.webp",
+        "assets/images/vestimenta/capa-inca-gran-poder-2023-1920.webp"
+      ],
+      "placements": [
+        "Vestimenta y Bordado: galería",
+        "Danzas: inventario",
+        "Memoria: archivo",
+        "Multimedia: galería"
+      ]
+    },
+    {
+      "id": "bailarinas-pujllay-2023",
+      "title": "Bailarinas de pujllay en la Entrada",
+      "author": "Carlillasa",
+      "dateCreated": "2023-06-03",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bailarinas_de_pujllay.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "consultedAt": "2026-11-25",
+      "modifications": "Redimensionamiento y conversión a WebP",
+      "alt": "Bailarinas de pujllay durante la Entrada del Gran Poder de 2023 en la avenida Max Paredes",
+      "localFiles": [
+        "assets/images/gran-poder/bailarinas-pujllay-2023-480.webp",
+        "assets/images/gran-poder/bailarinas-pujllay-2023-960.webp",
+        "assets/images/gran-poder/bailarinas-pujllay-2023-1920.webp"
+      ],
+      "placements": [
+        "Danzas",
+        "Memoria",
+        "Multimedia"
+      ]
+    },
+    {
+      "id": "saya-gran-poder-2023",
+      "title": "Bailarinas de saya",
+      "author": "Carlillasa",
+      "dateCreated": "2023-06-03",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bailarinas_de_saya.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "consultedAt": "2026-11-29",
+      "modifications": "Redimensionamiento y conversión a WebP",
+      "alt": "Bailarinas de saya en la Entrada del Gran Poder de 2023, en la avenida Max Paredes.",
+      "localFiles": [
+        "assets/images/danzas/saya-gran-poder-2023-480.webp",
+        "assets/images/danzas/saya-gran-poder-2023-960.webp",
+        "assets/images/danzas/saya-gran-poder-2023-1440.webp"
+      ],
+      "placements": [
+        "Danzas",
+        "Fraternidades"
+      ]
+    },
+    {
+      "id": "waka-waka-jiska-anata-2024",
+      "title": "Bailarines de waca waca en el Jisk'a Anata 2",
+      "author": "Carlillasa",
+      "dateCreated": "2024-02-11",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bailarines_de_waca_waca_en_el_Jisk%27a_Anata_2.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "consultedAt": "2026-11-29",
+      "modifications": "Redimensionamiento y conversión a WebP",
+      "alt": "Waka waka en el Jisk’a Anata de La Paz, 2024.",
+      "localFiles": [
+        "assets/images/danzas/waka-waka-jiska-anata-2024-480.webp",
+        "assets/images/danzas/waka-waka-jiska-anata-2024-960.webp",
+        "assets/images/danzas/waka-waka-jiska-anata-2024-1440.webp"
+      ],
+      "placements": [
+        "Danzas",
+        "Fraternidades"
+      ]
+    },
+    {
+      "id": "suri-sicuris-corso-2024",
+      "title": "Corso de corsos baile Suri sikuri",
+      "author": "Búho Turquesa",
+      "dateCreated": "2024-03-10",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Corso_de_corsos_baile_Suri_sikuri.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "consultedAt": "2026-11-29",
+      "modifications": "Redimensionamiento y conversión a WebP",
+      "alt": "Suri sicuris en el Corso de Corsos.",
+      "localFiles": [
+        "assets/images/danzas/suri-sicuris-corso-2024-480.webp",
+        "assets/images/danzas/suri-sicuris-corso-2024-576.webp"
+      ],
+      "placements": [
+        "Danzas",
+        "Fraternidades"
+      ]
+    },
+    {
+      "id": "potolos-corso-2024",
+      "title": "Potolos",
+      "author": "Jn6662",
+      "dateCreated": "2024-03-14",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Potolos.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "consultedAt": "2026-11-29",
+      "modifications": "Redimensionamiento y conversión a WebP",
+      "alt": "Intérpretes con zampoñas en una presentación de Potolos en el Corso.",
+      "localFiles": [
+        "assets/images/danzas/potolos-corso-2024-480.webp",
+        "assets/images/danzas/potolos-corso-2024-960.webp",
+        "assets/images/danzas/potolos-corso-2024-1440.webp"
+      ],
+      "placements": [
+        "Danzas",
+        "Fraternidades"
+      ]
+    },
+    {
+      "id": "tobas-sucre-2008",
+      "title": "Danseur dans une Tobas, danse traditionnelle aymara de Bolivie",
+      "author": "Pierre André Leclercq",
+      "dateCreated": "2008-08-01",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danseur_dans_une_Tobas%2C_danse_traditionnelle_aymara_de_Bolivie.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "consultedAt": "2026-11-29",
+      "modifications": "Redimensionamiento y conversión a WebP",
+      "alt": "Bailarín de Tobas en el espectáculo Orígenes, en Sucre.",
+      "localFiles": [
+        "assets/images/danzas/tobas-sucre-2008-480.webp",
+        "assets/images/danzas/tobas-sucre-2008-960.webp",
+        "assets/images/danzas/tobas-sucre-2008-1440.webp"
+      ],
+      "placements": [
+        "Danzas",
+        "Fraternidades"
+      ]
+    },
+    {
+      "id": "salay-cochabamba-2026",
+      "title": "Cochabamba - Bolivia - Salay dancer and street vendor",
+      "author": "Guillotinado",
+      "dateCreated": "2026-02-21",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cochabamba_-_Bolivia_-_Salay_dancer_and_street_vendor.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "consultedAt": "2026-11-29",
+      "modifications": "Redimensionamiento y conversión a WebP",
+      "alt": "Danzarín de salay junto a un vendedor en el Corso de Corsos de Cochabamba en 2026.",
+      "localFiles": [
+        "assets/images/danzas/salay-cochabamba-2026-480.webp",
+        "assets/images/danzas/salay-cochabamba-2026-865.webp"
+      ],
+      "placements": [
+        "Danzas",
+        "Fraternidades"
+      ]
+    },
+    {
+      "id": "mosenada-cochabamba-2024",
+      "title": "Moseñada Cochabamba",
+      "author": "Jhumeluvi",
+      "dateCreated": "2024-02-29",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mose%C3%B1ada_Cochabamba.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "consultedAt": "2026-11-29",
+      "modifications": "Redimensionamiento y conversión a WebP",
+      "alt": "Moseñada del cantón Leque, provincia Tapacarí, Cochabamba.",
+      "localFiles": [
+        "assets/images/danzas/mosenada-cochabamba-2024-480.webp",
+        "assets/images/danzas/mosenada-cochabamba-2024-960.webp",
+        "assets/images/danzas/mosenada-cochabamba-2024-1440.webp"
+      ],
+      "placements": [
+        "Danzas",
+        "Fraternidades"
+      ]
+    },
+    {
+      "id": "jalkas-el-alto-2025",
+      "title": "Intérprete danza Jalkas",
+      "author": "MeyvisMLM",
+      "dateCreated": "2025-07-15",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Int%C3%A9rprete_danza_Jalkas.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "consultedAt": "2026-11-29",
+      "modifications": "Redimensionamiento y conversión a WebP",
+      "alt": "Intérprete de Jalkas en la Entrada 16 de Julio de El Alto en 2025.",
+      "localFiles": [
+        "assets/images/danzas/jalkas-el-alto-2025-480.webp",
+        "assets/images/danzas/jalkas-el-alto-2025-752.webp"
+      ],
+      "placements": [
+        "Danzas",
+        "Fraternidades"
+      ]
+    },
+    {
+      "id": "khantus-carnaval-2023",
+      "title": "Bailarines de Kantus",
+      "author": "Saidalefotografia",
+      "dateCreated": "2023-02-20",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bailarines_de_Kantus.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "consultedAt": "2026-11-29",
+      "modifications": "Redimensionamiento y conversión a WebP",
+      "alt": "Bailarines de Kantus durante el Carnaval de 2023.",
+      "localFiles": [
+        "assets/images/danzas/khantus-carnaval-2023-480.webp",
+        "assets/images/danzas/khantus-carnaval-2023-960.webp",
+        "assets/images/danzas/khantus-carnaval-2023-1440.webp"
+      ],
+      "placements": [
+        "Danzas",
+        "Fraternidades"
+      ]
+    }
+  ],
+  "responsiveRenditions": {
+    "widths": [
+      480,
+      768,
+      960,
+      1920
+    ],
+    "format": "WebP",
+    "generatedFromAuthorizedLocalFiles": true
+  }
+}

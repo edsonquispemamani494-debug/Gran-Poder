@@ -1,0 +1,98 @@
+{
+  "inicio": {
+    "performance": 79,
+    "accessibility": 100,
+    "bestPractices": 96,
+    "seo": 63,
+    "fcp": 1593,
+    "lcp": 3680,
+    "cls": 0,
+    "tbt": 0,
+    "totalBytes": 461144,
+    "responsiveImageSavings": 269379
+  },
+  "gran-poder": {
+    "performance": 89,
+    "accessibility": 100,
+    "bestPractices": 96,
+    "seo": 63,
+    "fcp": 1532,
+    "lcp": 1806,
+    "cls": 0,
+    "tbt": 0,
+    "totalBytes": 181142,
+    "responsiveImageSavings": 14906
+  },
+  "danzas": {
+    "performance": 88,
+    "accessibility": 100,
+    "bestPractices": 96,
+    "seo": 63,
+    "fcp": 1439,
+    "lcp": 2330,
+    "cls": 0,
+    "tbt": 35,
+    "totalBytes": 353698,
+    "responsiveImageSavings": 122910
+  },
+  "fraternidades": {
+    "performance": 89,
+    "accessibility": 100,
+    "bestPractices": 96,
+    "seo": 63,
+    "fcp": 1596,
+    "lcp": 1954,
+    "cls": 0,
+    "tbt": 0,
+    "totalBytes": 234829,
+    "responsiveImageSavings": 66465
+  },
+  "vestimenta": {
+    "performance": 89,
+    "accessibility": 100,
+    "bestPractices": 96,
+    "seo": 63,
+    "fcp": 1521,
+    "lcp": 1964,
+    "cls": 0,
+    "tbt": 0,
+    "totalBytes": 506346,
+    "responsiveImageSavings": 209834
+  },
+  "recorrido": {
+    "performance": 85,
+    "accessibility": 100,
+    "bestPractices": 96,
+    "seo": 63,
+    "fcp": 1514,
+    "lcp": 2871,
+    "cls": 0,
+    "tbt": 0,
+    "totalBytes": 310554,
+    "responsiveImageSavings": 23992
+  },
+  "memoria": {
+    "performance": 89,
+    "accessibility": 100,
+    "bestPractices": 96,
+    "seo": 63,
+    "fcp": 1592,
+    "lcp": 1894,
+    "cls": 0,
+    "tbt": 38,
+    "totalBytes": 388732,
+    "responsiveImageSavings": 99835
+  },
+  "multimedia": {
+    "performance": 89,
+    "accessibility": 100,
+    "bestPractices": 96,
+    "seo": 63,
+    "fcp": 1514,
+    "lcp": 1815,
+    "cls": 0,
+    "tbt": 0,
+    "totalBytes": 424683,
+    "responsiveImageSavings": 59559
+  }
+}

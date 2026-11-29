@@ -1,0 +1,536 @@
+{
+  "version": "157.0.4341.60",
+  "executablePath": "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
+  "widths": [
+    1920,
+    1440,
+    1024,
+    768,
+    390,
+    360
+  ],
+  "cases": [
+    {
+      "page": "inicio",
+      "width": 1920,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "inicio",
+      "width": 1440,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "inicio",
+      "width": 1024,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "inicio",
+      "width": 768,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "inicio",
+      "width": 390,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "inicio",
+      "width": 360,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "gran-poder",
+      "width": 1920,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "gran-poder",
+      "width": 1440,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "gran-poder",
+      "width": 1024,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "gran-poder",
+      "width": 768,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "gran-poder",
+      "width": 390,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "gran-poder",
+      "width": 360,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "danzas",
+      "width": 1920,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "danzas",
+      "width": 1440,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "danzas",
+      "width": 1024,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "danzas",
+      "width": 768,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "danzas",
+      "width": 390,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "danzas",
+      "width": 360,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "fraternidades",
+      "width": 1920,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "fraternidades",
+      "width": 1440,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "fraternidades",
+      "width": 1024,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "fraternidades",
+      "width": 768,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "fraternidades",
+      "width": 390,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "fraternidades",
+      "width": 360,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "vestimenta",
+      "width": 1920,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "vestimenta",
+      "width": 1440,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "vestimenta",
+      "width": 1024,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "vestimenta",
+      "width": 768,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "vestimenta",
+      "width": 390,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "vestimenta",
+      "width": 360,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "recorrido",
+      "width": 1920,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "recorrido",
+      "width": 1440,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "recorrido",
+      "width": 1024,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "recorrido",
+      "width": 768,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "recorrido",
+      "width": 390,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "recorrido",
+      "width": 360,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "memoria",
+      "width": 1920,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "memoria",
+      "width": 1440,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "memoria",
+      "width": 1024,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "memoria",
+      "width": 768,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "memoria",
+      "width": 390,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "memoria",
+      "width": 360,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "multimedia",
+      "width": 1920,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "multimedia",
+      "width": 1440,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "multimedia",
+      "width": 1024,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "multimedia",
+      "width": 768,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "multimedia",
+      "width": 390,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "page": "multimedia",
+      "width": 360,
+      "http": 200,
+      "overflow": 0,
+      "brokenImages": [],
+      "noindex": true,
+      "axe": [],
+      "errors": []
+    }
+  ],
+  "flows": {
+    "404": {
+      "noindex": true
+    },
+    "inicio": true,
+    "contador-con-hora-aislado": true,
+    "visor-danzas": true,
+    "visor-fraternidades": true,
+    "visor-vestimenta": true,
+    "visor-memoria": true,
+    "visor-multimedia": true,
+    "filtros": true,
+    "recorrido": {
+      "map": "● Mapa base conectado. Referencias del archivo histórico.",
+      "tiles": 6
+    },
+    "youtube": [
+      {
+        "id": "unesco-gran-poder-2019",
+        "embed": "https://www.youtube-nocookie.com/embed/vbssZ9hAjQE?rel=0&autoplay=1",
+        "plays": true,
+        "message": ""
+      },
+      {
+        "id": "gamlp-gran-poder-2026",
+        "embed": "https://www.youtube-nocookie.com/embed/2HixwqCow7I?rel=0&autoplay=1",
+        "plays": true,
+        "message": ""
+      },
+      {
+        "id": "btv-anuncio-gran-poder-2026",
+        "embed": "https://www.youtube-nocookie.com/embed/3LYlpZUgzpA?rel=0&autoplay=1",
+        "plays": true,
+        "message": ""
+      }
+    ]
+  },
+  "links": {
+    "checked": 178,
+    "broken": []
+  },
+  "interactionErrors": []
+}

@@ -1,0 +1,477 @@
+{
+  "browser": "157.0.4341.60",
+  "views": {
+    "/": {
+      "headings": [
+        [
+          "H1",
+          "Gran Poder"
+        ],
+        [
+          "H2",
+          "Accesos rápidos"
+        ],
+        [
+          "H2",
+          "Un patrimonio vivo de La Paz"
+        ],
+        [
+          "H2",
+          "Agenda de la Festividad"
+        ],
+        [
+          "H3",
+          "Agenda oficial pendiente de verificación"
+        ],
+        [
+          "H3",
+          "Espacio reservado para actividad verificada"
+        ],
+        [
+          "H2",
+          "Recorrido de la Entrada"
+        ],
+        [
+          "H2",
+          "Próxima edición"
+        ]
+      ],
+      "missingAlternatives": 0,
+      "firstTab": {
+        "skip": true,
+        "outline": "solid"
+      },
+      "fonts": [
+        true,
+        true
+      ],
+      "reducedMotion": true,
+      "hiddenReveals": 0,
+      "excludedPhotoVisible": false
+    },
+    "/pages/gran-poder.html": {
+      "headings": [
+        [
+          "H1",
+          "El Gran Poder"
+        ],
+        [
+          "H2",
+          "Origen y evolución"
+        ],
+        [
+          "H3",
+          "Línea de tiempo"
+        ],
+        [
+          "H2",
+          "Una expresión cultural viva"
+        ],
+        [
+          "H2",
+          "La dimensión devocional"
+        ],
+        [
+          "H3",
+          "Fe"
+        ],
+        [
+          "H3",
+          "Devoción"
+        ],
+        [
+          "H2",
+          "Memoria, compromiso y celebración"
+        ],
+        [
+          "H2",
+          "Santuario del Señor Jesús del Gran Poder"
+        ]
+      ],
+      "missingAlternatives": 0,
+      "firstTab": {
+        "skip": true,
+        "outline": "solid"
+      },
+      "fonts": [
+        true,
+        true
+      ],
+      "reducedMotion": true,
+      "hiddenReveals": 0,
+      "excludedPhotoVisible": false
+    },
+    "/pages/danzas.html": {
+      "headings": [
+        [
+          "H1",
+          "Danzas"
+        ],
+        [
+          "H2",
+          "Explora las danzas documentadas"
+        ],
+        [
+          "H3",
+          "Morenada"
+        ],
+        [
+          "H3",
+          "Caporales"
+        ],
+        [
+          "H3",
+          "Tinku"
+        ],
+        [
+          "H3",
+          "Kullawada"
+        ],
+        [
+          "H3",
+          "Llamerada"
+        ],
+        [
+          "H3",
+          "Diablada"
+        ],
+        [
+          "H3",
+          "No se encontraron coincidencias"
+        ],
+        [
+          "H2",
+          "Lo verificado y lo que aún falta"
+        ]
+      ],
+      "missingAlternatives": 0,
+      "firstTab": {
+        "skip": true,
+        "outline": "solid"
+      },
+      "fonts": [
+        true,
+        true
+      ],
+      "reducedMotion": true,
+      "hiddenReveals": 0,
+      "excludedPhotoVisible": false
+    },
+    "/pages/fraternidades.html": {
+      "headings": [
+        [
+          "H1",
+          "Fraternidades"
+        ],
+        [
+          "H2",
+          "Registros fotográficos disponibles"
+        ],
+        [
+          "H3",
+          "No se encontraron coincidencias"
+        ],
+        [
+          "H2",
+          "Inventario histórico de 69 colectividades"
+        ],
+        [
+          "H2",
+          "Lo identificado y lo pendiente"
+        ],
+        [
+          "H3",
+          "Identificada"
+        ],
+        [
+          "H3",
+          "Pendiente"
+        ]
+      ],
+      "missingAlternatives": 0,
+      "firstTab": {
+        "skip": true,
+        "outline": "solid"
+      },
+      "fonts": [
+        true,
+        true
+      ],
+      "reducedMotion": true,
+      "hiddenReveals": 0,
+      "excludedPhotoVisible": false
+    },
+    "/pages/vestimenta.html": {
+      "headings": [
+        [
+          "H1",
+          "Vestimentay Bordado"
+        ],
+        [
+          "H2",
+          "La vestimenta"
+        ],
+        [
+          "H2",
+          "Galería de detalles"
+        ],
+        [
+          "H3",
+          "Trajes de caporal brillantes"
+        ],
+        [
+          "H3",
+          "Detalle de bordado en traje de moreno"
+        ],
+        [
+          "H3",
+          "Detalles con perlas de traje de moreno"
+        ],
+        [
+          "H3",
+          "Máscara verde en el Gran Poder"
+        ],
+        [
+          "H3",
+          "Detalle de la capa de un inca"
+        ],
+        [
+          "H3",
+          "Bailarín de morenada con máscara"
+        ],
+        [
+          "H3",
+          "Vestimenta de bailarina de Tinku"
+        ],
+        [
+          "H2",
+          "Bordado y proceso artesanal"
+        ],
+        [
+          "H3",
+          "Bordado festivo"
+        ],
+        [
+          "H3",
+          "Trabajo en bastidor"
+        ],
+        [
+          "H3",
+          "Sujeción de los hilos"
+        ],
+        [
+          "H3",
+          "Máscaras de yeso"
+        ],
+        [
+          "H3",
+          "Tiempo de elaboración"
+        ],
+        [
+          "H3",
+          "Continuidad y cambio"
+        ]
+      ],
+      "missingAlternatives": 0,
+      "firstTab": {
+        "skip": true,
+        "outline": "solid"
+      },
+      "fonts": [
+        true,
+        true
+      ],
+      "reducedMotion": true,
+      "hiddenReveals": 0,
+      "excludedPhotoVisible": false
+    },
+    "/pages/recorrido.html": {
+      "headings": [
+        [
+          "H1",
+          "Recorridoy Agenda"
+        ],
+        [
+          "H2",
+          "Recorrido oficial"
+        ],
+        [
+          "H3",
+          "Próximo recorrido oficial"
+        ],
+        [
+          "H3",
+          "Estado y referencias históricas"
+        ],
+        [
+          "H2",
+          "Agenda oficial"
+        ],
+        [
+          "H3",
+          "Programación oficial pendiente"
+        ],
+        [
+          "H3",
+          "Entrada del 3 de junio de 2023"
+        ],
+        [
+          "H3",
+          "Mapa municipal de 2023"
+        ]
+      ],
+      "missingAlternatives": 0,
+      "firstTab": {
+        "skip": true,
+        "outline": "solid"
+      },
+      "fonts": [
+        true,
+        true
+      ],
+      "reducedMotion": true,
+      "hiddenReveals": 0,
+      "excludedPhotoVisible": false
+    },
+    "/pages/memoria.html": {
+      "headings": [
+        [
+          "H1",
+          "Memoria"
+        ],
+        [
+          "H2",
+          "Una memoria en imágenes"
+        ],
+        [
+          "H3",
+          "No encontramos registros"
+        ],
+        [
+          "H2",
+          "Antes y ahora"
+        ],
+        [
+          "H2",
+          "Voces de la festividad"
+        ],
+        [
+          "H3",
+          "Testimonios pendientes"
+        ]
+      ],
+      "missingAlternatives": 0,
+      "firstTab": {
+        "skip": true,
+        "outline": "solid"
+      },
+      "fonts": [
+        true,
+        true
+      ],
+      "reducedMotion": true,
+      "hiddenReveals": 0,
+      "excludedPhotoVisible": false
+    },
+    "/pages/multimedia.html": {
+      "headings": [
+        [
+          "H1",
+          "Multimedia"
+        ],
+        [
+          "H2",
+          "La festividad en movimiento"
+        ],
+        [
+          "H3",
+          "Documentales"
+        ],
+        [
+          "H3",
+          "La festividad de la Santísima Trinidad del Señor Jesús del Gran Poder"
+        ],
+        [
+          "H2",
+          "Ritmo, color y encuentro"
+        ],
+        [
+          "H2",
+          "Entrevistas documentales"
+        ],
+        [
+          "H3",
+          "Material autorizado pendiente"
+        ]
+      ],
+      "missingAlternatives": 0,
+      "firstTab": {
+        "skip": true,
+        "outline": "solid"
+      },
+      "fonts": [
+        true,
+        true
+      ],
+      "reducedMotion": true,
+      "hiddenReveals": 0,
+      "excludedPhotoVisible": false
+    }
+  },
+  "failures": {
+    "danzas": true,
+    "fraternidades": true,
+    "vestimenta": true,
+    "recorrido": true,
+    "memoria": true,
+    "multimedia": true
+  },
+  "interactions": {
+    "searchKeyboard": true,
+    "searchAxe": [],
+    "searchFocus": true,
+    "danzas": {
+      "violations": [],
+      "focus": true
+    },
+    "fraternidades": {
+      "violations": [],
+      "focus": true
+    },
+    "vestimenta": {
+      "violations": [],
+      "focus": true
+    },
+    "memoria": {
+      "violations": [],
+      "focus": true
+    },
+    "multimedia": {
+      "violations": [],
+      "focus": true
+    }
+  },
+  "external": {
+    "osmTilesLoaded": 0,
+    "osmFallback": true,
+    "youtubeIframe": "https://www.youtube-nocookie.com/embed/vbssZ9hAjQE?rel=0",
+    "youtubePlayback": false,
+    "youtubeOriginalLink": true,
+    "uiLinkCount": 14,
+    "checkedLinks": {
+      "https://ich.unesco.org/doc/src/38112.pdf": "sin respuesta en el entorno",
+      "https://ich.unesco.org/es/RL/la-fiesta-de-la-santisima-trinidad-del-senor-jesus-del-gran-poder-en-la-ciudad-de-la-paz-01389": "sin respuesta en el entorno",
+      "https://ich.unesco.org/doc/src/41790.pdf": "sin respuesta en el entorno",
+      "https://www.fundacionculturalbcb.gob.bo/documentos/fiesta-y-poder/fiesta-y-poder.pdf": "sin respuesta en el entorno",
+      "https://lapaz.bo/alcaldia-pondra-a-punto-recorrido-para-que-entrada-del-gran-poder-sea-una-fiesta-sensacional-reactive-la-economia-y-el-animo-de-los-pacenos/": "sin respuesta en el entorno",
+      "https://lapaz.bo/agendajiwaki/gran-poder-2025-fe-cultura-y-devocion-rumbo-al-bicentenario/": "sin respuesta en el entorno",
+      "https://amun.bo/atencion-esta-es-la-ruta-del-gran-poder-para-este-sabado/": "sin respuesta en el entorno",
+      "https://lapaz.bo/con-la-imagen-del-gran-poder-por-delante-alcalde-inicia-entrada-y-activa-ejercito-de-drones/": "sin respuesta en el entorno",
+      "https://lapaz.bo/mapa-gran-poder-2023/": "sin respuesta en el entorno",
+      "https://lapaz.bo/documental-del-gran-poder-muestra-historia-la-fe-y-devocion-que-moviliza-a-bailarines/": "sin respuesta en el entorno",
+      "https://ich.unesco.org/es/video/50600": "sin respuesta en el entorno"
+    }
+  },
+  "brokenInternal": [],
+  "internalCount": 55
+}

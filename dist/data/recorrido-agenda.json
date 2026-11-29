@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "consultedAt": "2026-11-29",
+  "publication": {
+    "allowed": false,
+    "reason": "La ruta y la programación de una próxima edición todavía no cuentan con publicación oficial verificada."
+  },
+  "map": {
+    "provider": "OpenStreetMap",
+    "tileUrl": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+    "attribution": "© OpenStreetMap contributors",
+    "attributionUrl": "https://www.openstreetmap.org/copyright",
+    "viewport": {
+      "label": "Municipio Nuestra Señora de La Paz",
+      "latitude": -16.4955455,
+      "longitude": -68.1336229,
+      "zoom": 13,
+      "purpose": "Encuadre cartográfico general; no representa un inicio, final ni punto del recorrido.",
+      "sourceId": "osm-nominatim-la-paz"
+    }
+  },
+  "nextEdition": {
+    "edition": 2027,
+    "status": "announced-date",
+    "date": "2027-05-22",
+    "startsAt": null,
+    "sourceId": "radio-splendid-lanzamiento-2027"
+  },
+  "currentRoute": {
+    "edition": null,
+    "status": "pending-official-publication",
+    "label": "Próximo recorrido oficial",
+    "date": null,
+    "startTime": null,
+    "start": null,
+    "finish": null,
+    "geometry": null,
+    "points": [],
+    "sourceIds": []
+  },
+  "historicalRoutes": [
+    {
+      "edition": 2026,
+      "status": "verified-historical-text",
+      "date": "2026-08-01",
+      "start": "Avenida Mariano Baptista, a la altura del Cementerio General",
+      "finish": "Avenida Simón Bolívar, cerca de la calle Wenceslao Argandoña",
+      "itinerary": ["Plaza Garita de Lima", "Max Paredes", "Avenida Buenos Aires", "Pedro de la Gasca", "Los Andes", "Calle Antonio Gallardo y Santuario del Gran Poder", "Plaza Gran Poder", "Sagárnaga", "Illampu", "Plaza Eguino", "Pando", "Avenida Ismael Montes", "Pérez Velasco", "Avenida Mariscal Santa Cruz", "Avenida Camacho", "Avenida Simón Bolívar"],
+      "geometry": null,
+      "note": "Itinerario del anuncio de vísperas reproducido por ABI. La línea del mapa reconstruye únicamente el tramo entre el Cementerio General y la Garita de Lima a partir de OpenStreetMap. Para los demás tramos se ofrece el itinerario textual.",
+      "mappedSegments": [
+        {"label":"Avenida Mariano Baptista · Cementerio General a Garita de Lima","status":"orientative-verified-segment","sourceUrls":["https://www.openstreetmap.org/way/29410777","https://www.openstreetmap.org/way/741741941","https://www.openstreetmap.org/way/742321642","https://www.openstreetmap.org/way/867181650","https://www.openstreetmap.org/way/1528915895"],"coordinates":[[-16.4956063,-68.1512094],[-16.4956266,-68.1509395],[-16.495645,-68.1506269],[-16.4957296,-68.1502114],[-16.4957658,-68.150009],[-16.495905,-68.1494288],[-16.4959166,-68.1493427],[-16.4959161,-68.1492694],[-16.4958697,-68.1489895],[-16.4958355,-68.1487903],[-16.4957105,-68.1480739],[-16.4956478,-68.1476853],[-16.4956519,-68.1474953],[-16.4956208,-68.1468596],[-16.4956707,-68.146439],[-16.4957087,-68.1463194],[-16.4957556,-68.1462032],[-16.495808,-68.1460882]]}
+      ],
+      "points": [
+        {"label":"Cementerio General · zona de partida","coordinates":[-16.4956063,-68.1512094],"source":"https://www.openstreetmap.org/way/865230080","note":"Referencia de la portada en la avenida Mariano Baptista."},
+        {"label":"Garita de Lima","coordinates":[-16.495808,-68.1460882],"source":"https://www.openstreetmap.org/node/324100098","note":"Intersección de la avenida Mariano Baptista con la rotonda."},
+        {"label":"Santuario del Gran Poder","coordinates":[-16.4999,-68.14259],"source":"https://www.openstreetmap.org/node/4470883884","note":"Lugar de culto en la calle Antonio Gallardo, en el itinerario anunciado."},
+        {"label":"Avenida Simón Bolívar · zona de finalización","coordinates":[-16.5002896,-68.1292906],"source":"https://www.openstreetmap.org/node/8982846579","note":"Cruce cartográfico con la calle Wenceslao Argandoña. Referencia del sector indicado en el programa."}
+      ],
+      "sourceIds": ["abi-itinerario-2026", "abi-guia-2026", "gamlp-route-2026"]
+    },
+    {
+      "edition": 2025,
+      "status": "verified-historical-summary",
+      "date": null,
+      "start": "Cementerio General",
+      "finish": "parque de los Monos",
+      "itinerary": [],
+      "geometry": null,
+      "note": "Referencia histórica resumida por la fuente municipal del 5 de mayo de 2025; no se presenta como recorrido vigente.",
+      "sourceIds": ["gamlp-route-2025"]
+    },
+    {
+      "edition": 2024,
+      "status": "verified-historical-text",
+      "date": "2024-05-25",
+      "start": "avenida Mariano Baptista",
+      "finish": "avenida Wenceslao Argandoña, entre las avenidas Simón Bolívar y Del Ejército",
+      "itinerary": [
+        "plaza Garita de Lima",
+        "avenida Buenos Aires",
+        "calle Vicente Ochoa",
+        "calle Sebastián Segurola",
+        "calle Antonio Gallardo",
+        "plazuela Gran Poder",
+        "calle Sagárnaga",
+        "calle Illampu",
+        "plaza Vicenta Juaristi Eguino",
+        "calle José Manuel Pando",
+        "avenida Ismael Montes",
+        "avenida Mariscal Santa Cruz",
+        "avenida Camacho",
+        "avenida Simón Bolívar"
+      ],
+      "geometry": null,
+      "note": "Itinerario textual archivado. Sin coordenadas oficiales verificadas, por lo que no se convierte en polilínea.",
+      "sourceIds": ["amun-route-2024"]
+    }
+  ],
+  "verifiedActivities": [],
+  "historicalActivities": [
+    {"id":"lanzamiento-2026","edition":2026,"date":"2025-12-13","name":"Lanzamiento de la edición 2026","type":"Lanzamiento","time":null,"place":"Avenida Entre Ríos y calle Los Andes","description":"Una entrada simbólica dio inicio a las actividades de la edición 2026. El lanzamiento se realizó en diciembre de 2025.","status":"verified-historical","sourceIds":["gamlp-lanzamiento-2026"]},
+    {"id":"cambio-manto-2026","edition":2026,"date":"2026-05-28","name":"Cambio de manto de la imagen venerada","type":"Devoción","time":null,"place":"Santuario del Señor Jesús del Gran Poder","description":"La cobertura de Revista Qamasa documenta la ceremonia celebrada por el Preste Mayor en el santuario de la calle Antonio Gallardo.","status":"verified-historical","sourceIds":["qamasa-manto-2026"]},
+    {"id":"procesion-preste-2026","edition":2026,"date":"2026-06-07","name":"Misa y procesión del Preste Mayor","type":"Devoción","time":null,"place":"Santuario del Señor Jesús del Gran Poder","description":"Registro local de la misa y procesión celebradas en junio, antes de la Promesa y de la Entrada de la edición reprogramada.","status":"verified-historical","sourceIds":["qamasa-procesion-2026"]},
+    {"id":"promesa-2026","edition":2026,"date":"2026-07-26","name":"Promesa al Señor Jesús del Gran Poder","type":"Devoción","time":"07:45","place":"Avenida Baptista a plaza Eguino","description":"Hora programada para la comitiva. El ingreso de las fraternidades se anunció para las 08:00.","status":"verified-historical","rosterId":"promesa-2026","sourceIds":["abi-promesa-2026"]},
+    {"id":"entrada-2026","edition":2026,"date":"2026-08-01","name":"Entrada principal del Gran Poder","type":"Entrada","time":"08:00","place":"Cementerio General a avenida Simón Bolívar","description":"Hora prevista de inicio de las fraternidades. La concentración se anunció para las 07:00.","status":"verified-historical","rosterId":"entrada-2026","sourceIds":["abi-guia-2026","abi-itinerario-2026","conocebolivia-entrada-2026"]},
+    {"id":"diana-2026","edition":2026,"date":"2026-08-02","name":"Diana del Gran Poder","type":"Celebración","time":null,"place":"La Paz","description":"Celebración del domingo posterior a la Entrada. ABI documentó los preparativos de las fraternidades y sus presentaciones musicales.","status":"verified-historical","sourceIds":["abi-diana-2026"]},
+    {"id":"traspaso-preste-2026","edition":2026,"date":"2026-08-30","name":"Misa de traspaso del Preste Mayor","type":"Devoción","time":"10:00","place":"Santuario del Señor Jesús del Gran Poder","description":"Fecha y hora anunciadas en la cobertura previa de Revista Qamasa.","status":"verified-historical-announcement","sourceIds":["qamasa-traspaso-2026"]},
+    {"id":"entrada-2023","edition":2023,"date":"2023-06-03","name":"Entrada del Señor Jesús del Gran Poder","type":"Entrada","time":"07:03","place":"La Paz","description":"La comitiva abrió la Entrada con la imagen venerada y el acompañamiento de la Banda Municipal Eduardo Caba.","status":"verified-historical","sourceIds":["gamlp-entrada-2023"]}
+  ],
+  "historicalMapDocuments": [
+    {"edition":2023,"format":"municipal-download","geometry":null,"sourceIds":["gamlp-mapa-2023"]}
+  ],
+  "pendingActivities": [
+    {
+      "id": "next-official-program",
+      "status": "pending-official-source",
+      "date": null,
+      "name": null,
+      "time": null,
+      "place": null,
+      "description": null,
+      "sourceIds": [],
+      "note": "Registro reservado para la próxima programación oficial. No se muestra como evento confirmado."
+    }
+  ],
+  "agendaSchema": ["date", "name", "time", "place", "description", "sourceIds"],
+  "sources": [
+    {"id":"radio-splendid-lanzamiento-2027","institution":"Radio Splendid","title":"Gran Poder 2027 se realizará el 22 de mayo y estrenará palco principal","url":"https://radiosplendid.bo/gran-poder-2027-se-realizara-el-22-de-mayo-y-estrenara-palco-principal/","publishedAt":"2026-11-25","scope":"Cobertura del acto de lanzamiento con participación de la Alcaldía y la Asociación. Reporta el día anunciado; no acredita hora ni trazado completo."},
+    {"id":"qamasa-manto-2026","institution":"Revista Qamasa","title":"Cobertura del cambio de manto en el Santuario","url":"https://qamasa.com/con-fe-para-resolver-la-crisis-del-pais-se-realiza-el-cambio-de-manto-a-senor-jesus-del-gran-poder.html","consultedAt":"2026-11-25"},
+    {"id":"qamasa-procesion-2026","institution":"Revista Qamasa","title":"Cobertura de la misa y la procesión del Preste Mayor","url":"https://qamasa.com/devotos-oran-por-la-paz-del-pais-en-la-procesion-del-preste-mayor-2026-en-el-gran-poder.html","consultedAt":"2026-11-25"},
+    {"id":"qamasa-traspaso-2026","institution":"Revista Qamasa","title":"Anuncio del traspaso del Preste Mayor","url":"https://qamasa.com/el-preste-mayor-2026-del-gran-poder-traspasa-el-mando-y-culmina-su-gestion-de-fe-inquebrantable-venciendo-las-reprogramaciones.html","consultedAt":"2026-11-25"},
+    {"id":"abi-diana-2026","institution":"ABI","title":"Cartelera y preparativos para la Diana","url":"https://abi.bo/conozca-la-cartelera-de-artistas-nacionales-e-internacionales-que-animaran-a-las-fraternidades-del-gran-poder/","publishedAt":"2026-07-31","consultedAt":"2026-11-25"},
+    {"id":"abi-guia-2026","institution":"ABI","title":"Guía del Gran Poder 2026","url":"https://abi.bo/guia-del-gran-poder-2026-todo-lo-que-debe-saber-sobre-la-fiesta-mayor-de-los-andes/","publishedAt":"2026-07-31","consultedAt":"2026-11-25"},
+    {"id":"abi-itinerario-2026","institution":"ABI","title":"Cierre de vías por los preparativos para la Entrada","url":"https://abi.bo/tome-sus-previsiones-anuncian-el-cierre-de-vias-por-los-preparativos-para-la-entrada-del-gran-poder/","publishedAt":"2026-07-30","consultedAt":"2026-11-25"},
+    {"id":"abi-promesa-2026","institution":"ABI","title":"Unas 74 fraternidades participarán en la Promesa","url":"https://abi.bo/unas-74-fraternidades-participaran-este-domingo-en-la-promesa-al-senor-jesus-del-gran-poder/","publishedAt":"2026-07-24","consultedAt":"2026-11-25"},
+    {"id":"gamlp-lanzamiento-2026","institution":"GAMLP / AMUN","title":"Lanzamiento de la Entrada del Gran Poder 2026","url":"https://lapaz.bo/agendajiwaki/con-danza-fe-y-color-se-lanza-la-entrada-del-gran-poder-2026-en-la-avenida-entre-rios/","publishedAt":"2025-12-13","consultedAt":"2026-11-25"},
+    {"id":"conocebolivia-entrada-2026","institution":"Conoce Bolivia","title":"Balance de la Entrada del Gran Poder 2026","url":"https://conocebolivia.turismoyculturas.gob.bo/nota_prensa/gran-poder-2026/","publishedAt":"2026-08-06","consultedAt":"2026-11-25"},
+    {"id":"gamlp-entrada-2023","institution":"GAMLP / AMUN","title":"Con la imagen del Gran Poder por delante, Alcalde inicia entrada y activa ‘ejército de drones’","url":"https://lapaz.bo/con-la-imagen-del-gran-poder-por-delante-alcalde-inicia-entrada-y-activa-ejercito-de-drones/","publishedAt":"2023-06-03","consultedAt":"2026-11-25"},
+    {"id":"gamlp-mapa-2023","institution":"GAMLP","title":"Mapa Gran Poder 2023","url":"https://lapaz.bo/mapa-gran-poder-2023/","publishedAt":"2023-05-31","consultedAt":"2026-11-25"},
+    {
+      "id": "gamlp-route-2026",
+      "institution": "Gobierno Autónomo Municipal de La Paz",
+      "title": "Alcaldía pondrá a punto recorrido para que entrada del Gran Poder sea una fiesta sensacional, reactive la economía y el ánimo de los paceños",
+      "url": "https://lapaz.bo/alcaldia-pondra-a-punto-recorrido-para-que-entrada-del-gran-poder-sea-una-fiesta-sensacional-reactive-la-economia-y-el-animo-de-los-pacenos/",
+      "publishedAt": "2026-07-15",
+      "consultedAt": "2026-11-24",
+      "supports": ["historicalRoutes.2026.start", "contexto preliminar del recorrido"]
+    },
+    {
+      "id": "gamlp-route-2025",
+      "institution": "Gobierno Autónomo Municipal de La Paz / AMUN",
+      "title": "¡Gran Poder 2025: Fe, cultura y devoción rumbo al Bicentenario!",
+      "url": "https://lapaz.bo/agendajiwaki/gran-poder-2025-fe-cultura-y-devocion-rumbo-al-bicentenario/",
+      "publishedAt": "2025-05-05",
+      "consultedAt": "2026-11-24",
+      "supports": ["historicalRoutes.2025.start", "historicalRoutes.2025.finish"]
+    },
+    {
+      "id": "amun-route-2024",
+      "institution": "Agencia Municipal de Noticias",
+      "title": "¡Atención! Esta es la ruta del Gran Poder para este sábado",
+      "url": "https://amun.bo/atencion-esta-es-la-ruta-del-gran-poder-para-este-sabado/",
+      "publishedAt": "2024-05-22",
+      "consultedAt": "2026-11-24",
+      "supports": ["historicalRoutes.2024"]
+    },
+    {
+      "id": "osm-nominatim-la-paz",
+      "institution": "OpenStreetMap contributors / Nominatim",
+      "title": "Municipio Nuestra Señora de La Paz",
+      "url": "https://nominatim.openstreetmap.org/ui/search.html?q=La+Paz%2C+Bolivia",
+      "consultedAt": "2026-11-24",
+      "license": "ODbL 1.0",
+      "supports": ["map.viewport"]
+    }
+  ]
+}

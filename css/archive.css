@@ -1,0 +1,29 @@
+.archive-block { margin-block: var(--space-6); }
+.archive-tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: var(--space-3); margin-bottom: var(--space-4); }
+.archive-tools label, .route-status-card label { display: block; font-weight: 600; }
+.archive-control { display: block; width: 100%; margin-top: .35rem; padding: .5rem .75rem; min-height: 44px; border: 1px solid var(--color-granate); border-radius: var(--radius-sm); color: var(--color-carbon); background: var(--color-surface-raised); font: inherit; }
+.archive-results { display: grid; gap: var(--space-3); padding: 0; list-style: none; }
+.archive-results > li { padding: var(--space-4); border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-surface-raised); color: var(--color-carbon); scroll-margin-top: 7rem; }
+.archive-results h4 { margin: .25rem 0; }
+.archive-results p { margin-bottom: .4rem; }
+.archive-results a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+.archive-results--details { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); align-items: start; }
+.archive-results--details > li { padding: 0 var(--space-4); }
+.archive-results details[open] { padding-bottom: var(--space-3); }
+.archive-results summary { padding-block: .65rem; min-height: 44px; font-weight: 700; cursor: pointer; }
+.archive-results .archive-summary--photo {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .75rem;
+}
+.archive-summary--photo::after { content: "›"; color: var(--color-violeta-intenso); }
+.archive-summary--photo small { display: block; color: var(--color-text-muted); font-weight: 600; }
+.archive-photo-thumb { width: 3.5rem; height: 3.5rem; border-radius: .45rem; object-fit: cover; }
+.archive-results summary:hover { color: var(--color-violeta-intenso); }
+.archive-results :target, .archive-results > li:target { outline: 2px solid var(--color-granate); outline-offset: 3px; }
+.archive-results--details a { max-width: 100%; overflow-wrap: anywhere; }
+.archive-legend-line { display: inline-block; width: 1.5rem; border-top: 3px dashed var(--color-violeta-intenso); }
+.archive-results figure { margin: 0 0 var(--space-3); }
+.archive-results figure img { width: 100%; height: auto; max-height: 22rem; object-fit: cover; }
+.archive-results figcaption { font-size: var(--font-size-sm, .875rem); }

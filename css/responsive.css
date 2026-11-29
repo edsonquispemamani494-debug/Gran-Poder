@@ -1,0 +1,149 @@
+/* Móvil base: referencia 390 px. */
+
+@media (min-width: 431px) {
+  :root {
+    --container-gutter: 1.5rem;
+  }
+
+  .swatch-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .card-grid,
+  .type-specimens {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Tablet: la guía define 768-1024 px; se conserva hasta 1199 px. */
+@media (min-width: 768px) {
+  .site-header {
+    min-height: 5.5rem;
+  }
+
+  .section-heading--split {
+    grid-template-columns: minmax(0, 1fr) minmax(18rem, 0.8fr);
+    align-items: end;
+  }
+
+  .type-specimens,
+  .card-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .site-footer__inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Desktop: 1200 px en adelante; referencia de control 1440 px. */
+@media (min-width: 1200px) {
+  :root {
+    --container-gutter: 3rem;
+  }
+
+  .site-header {
+    min-height: 6rem;
+  }
+
+  .desktop-nav {
+    display: block;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  .dev-intro {
+    padding-block: var(--space-10) var(--space-9);
+  }
+
+  .component-section {
+    padding-block: var(--space-9);
+  }
+
+  .swatch-grid {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+
+  .site-footer__inner {
+    grid-template-columns: 1.4fr repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 430px) {
+  h2 {
+    font-size: 2rem;
+  }
+
+  .brand__text small {
+    display: none;
+  }
+
+  .site-header__inner {
+    gap: var(--space-2);
+  }
+
+  .brand {
+    min-width: 0;
+    gap: var(--space-2);
+  }
+
+  .brand__mark {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  .brand__text strong {
+    font-size: 0.9rem;
+  }
+
+  .brand__status {
+    max-width: 7.6rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .header-actions {
+    flex: 0 0 auto;
+    gap: var(--space-1);
+  }
+
+  .header-actions .icon-button {
+    width: 2.5rem;
+    min-width: 2.5rem;
+    height: 2.5rem;
+  }
+
+  .dev-intro {
+    padding-block: var(--space-8) var(--space-7);
+  }
+
+  .component-section {
+    padding-block: var(--space-7);
+  }
+
+  .section-heading {
+    margin-bottom: var(--space-6);
+  }
+
+  .component-row {
+    align-items: stretch;
+  }
+
+  .component-row .button {
+    width: 100%;
+  }
+
+  .category-card__media {
+    aspect-ratio: 2 / 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button:hover:not(:disabled),
+  .category-card:hover {
+    transform: none;
+  }
+}

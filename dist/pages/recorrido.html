@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="description" content="Consulta el recorrido histórico del Gran Poder en La Paz, el mapa interactivo y la agenda documentada por edición.">
+    <title>Recorrido y Agenda - Festividad del Gran Poder</title>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Festividad del Señor Jesús del Gran Poder">
+    <meta property="og:locale" content="es_BO">
+    <meta property="og:title" content="Recorrido y Agenda - Festividad del Gran Poder">
+    <meta property="og:description" content="Consulta el recorrido histórico del Gran Poder en La Paz, el mapa interactivo y la agenda documentada por edición.">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Recorrido y Agenda - Festividad del Gran Poder","description":"Consulta el recorrido histórico del Gran Poder en La Paz, el mapa interactivo y la agenda documentada por edición.","inLanguage":"es-BO","about":{"@type":"Thing","name":"Festividad de la Santísima Trinidad del Señor Jesús del Gran Poder","sameAs":"https://ich.unesco.org/en/Decisions/14.COM/10.b.5"}}</script>
+    <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+    <link rel="preload" as="image" type="image/webp" media="(max-width: 767px)" imagesrcset="../assets/images/gran-poder/platilleros-gran-poder-2023-480.webp 480w, ../assets/images/gran-poder/platilleros-gran-poder-2023-768.webp 768w" imagesizes="100vw" fetchpriority="high">
+    <link rel="preload" as="image" type="image/webp" media="(min-width: 768px)" imagesrcset="../assets/images/gran-poder/platilleros-gran-poder-2023-480.webp 480w, ../assets/images/gran-poder/platilleros-gran-poder-2023-960.webp 960w, ../assets/images/gran-poder/platilleros-gran-poder-2023-1920.webp 1920w" imagesizes="100vw" fetchpriority="high">
+    <link rel="stylesheet" href="../assets/vendor/leaflet/leaflet.css">
+    <script src="../assets/vendor/leaflet/leaflet.js" defer></script>
+    <link rel="stylesheet" href="../css/recorrido.css">
+    <script type="module" src="../js/pages/recorrido.js"></script>
+  </head>
+  <body class="route-page">
+    <a class="skip-link" href="#main-content">Saltar al contenido</a>
+
+    <header class="site-header route-header" data-site-header>
+      <div class="site-header__inner container">
+        <a class="brand brand--temporary" href="../index.html">
+          <span class="brand__mark" aria-hidden="true">GP</span>
+          <span class="brand__text"><strong>Gran Poder</strong><small class="brand__location">La Paz - Bolivia</small><span class="brand__status">Identidad temporal</span></span>
+        </a>
+        <nav class="desktop-nav" aria-label="Navegación principal">
+          <ul class="nav-list">
+            <li><a href="../index.html">Inicio</a></li>
+            <li><a href="gran-poder.html">El Gran Poder</a></li>
+            <li><a href="danzas.html">Danzas</a></li>
+            <li><a href="fraternidades.html">Fraternidades</a></li>
+            <li><a href="vestimenta.html">Vestimenta</a></li>
+            <li><a aria-current="page" href="#recorrido">Recorrido</a></li>
+            <li><a href="memoria.html">Memoria</a></li>
+            <li><a href="multimedia.html">Multimedia</a></li>
+          </ul>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-button search-button" type="button" aria-label="Ir a la agenda" data-focus-agenda><span aria-hidden="true">⌕</span></button>
+          <button class="icon-button menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-open><span class="sr-only">Abrir menú</span><span aria-hidden="true">☰</span></button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu" hidden data-mobile-menu>
+      <div class="mobile-menu__panel" role="dialog" aria-modal="true" aria-labelledby="mobile-menu-title">
+        <div class="mobile-menu__header"><h2 id="mobile-menu-title">Navegación</h2><button class="icon-button" type="button" data-menu-close><span class="sr-only">Cerrar menú</span><span aria-hidden="true">×</span></button></div>
+        <nav aria-label="Navegación móvil">
+          <ul class="mobile-nav-list">
+            <li><a href="../index.html">Inicio</a></li><li><a href="gran-poder.html">El Gran Poder</a></li><li><a href="danzas.html">Danzas</a></li><li><a href="fraternidades.html">Fraternidades</a></li><li><a href="vestimenta.html">Vestimenta y Bordado</a></li><li><a aria-current="page" href="#recorrido">Recorrido y Agenda</a></li><li><a href="memoria.html">Memoria</a></li><li><a href="multimedia.html">Multimedia</a></li>
+          </ul>
+        </nav>
+        <p class="mobile-menu__note">Ocho vistas integradas. Prototipo documental - no publicar.</p>
+      </div>
+    </div>
+
+    <main id="main-content" tabindex="-1">
+      <section class="route-hero editorial-hero" id="top" aria-labelledby="page-title">
+        <div class="route-hero__inner editorial-hero__stage">
+          <div class="route-hero__copy editorial-hero__copy">
+            <p class="route-hero__eyebrow festival-hero__ribbon">Festividad del Señor Jesús del Gran Poder</p>
+            <h1 class="festival-hero__title" id="page-title">Recorrido <em>y Agenda</em></h1>
+            <p class="route-hero__lead editorial-hero__lead">Vive la festividad en La Paz</p>
+            <p class="route-hero__status">Explora el itinerario de 2026, la agenda documentada y el estado de la próxima edición.</p>
+            <a class="button button--primary" href="#recorrido">Explorar el recorrido <span aria-hidden="true">↓</span></a>
+          </div>
+          <figure class="route-hero__media editorial-hero__media" style="--media-position:50% 46%">
+            <picture>
+              <source media="(max-width: 767px)" srcset="../assets/images/gran-poder/platilleros-gran-poder-2023-480.webp 480w, ../assets/images/gran-poder/platilleros-gran-poder-2023-768.webp 768w" sizes="100vw" type="image/webp">
+              <source srcset="../assets/images/gran-poder/platilleros-gran-poder-2023-480.webp 480w, ../assets/images/gran-poder/platilleros-gran-poder-2023-960.webp 960w, ../assets/images/gran-poder/platilleros-gran-poder-2023-1920.webp 1920w" sizes="100vw" type="image/webp">
+              <img src="../assets/images/gran-poder/platilleros-gran-poder-2023-1920.webp" width="3024" height="1944" alt="Platilleros durante la Festividad del Gran Poder de 2023" fetchpriority="high">
+            </picture>
+            <figcaption>Foto: Carlillasa · CC BY-SA 4.0</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <nav class="route-topics container" aria-label="Temas de Recorrido y Agenda" data-topic-nav>
+        <a class="is-active" href="#recorrido" data-topic-link>Recorrido</a><a href="#agenda" data-topic-link>Agenda</a><a href="#ubicacion" data-topic-link>Ubicación</a>
+      </nav>
+
+      <section class="route-map-section" id="recorrido" aria-labelledby="route-title">
+        <div class="container">
+          <header class="route-section-heading" data-motion="reveal"><div><p class="eyebrow">Consulta cartográfica</p><h2 id="route-title">Recorridos por edición</h2></div><p>Elige una edición para consultar su itinerario, referencias y fuentes.</p></header>
+          <div class="route-map-layout">
+            <div class="route-map-shell" data-motion="reveal">
+              <div class="route-map" id="route-map" role="region" aria-label="Mapa interactivo de referencias históricas en La Paz" aria-describedby="map-description map-network-status" tabindex="0"></div>
+              <p class="route-map__badge" id="map-network-status" role="status" aria-live="polite"><span aria-hidden="true">●</span> Conectando mapa base…</p>
+              <div class="route-map__offline" hidden data-map-offline><strong>Mapa base sin conexión</strong><span>La alternativa textual permanece disponible debajo.</span></div>
+            </div>
+            <section class="route-status-card" data-motion="reveal" aria-labelledby="official-status-title">
+              <span class="route-status-card__flag" data-route-label>Archivo histórico</span>
+              <h3 id="official-status-title">Recorrido documentado</h3>
+              <label for="route-edition">Edición del recorrido</label>
+              <select id="route-edition" class="archive-control" data-route-edition></select>
+              <p data-route-selection role="status">Cargando referencias…</p>
+              <ol class="route-map-points" data-map-points aria-label="Puntos del mapa" hidden></ol>
+              <p class="route-map-notice" data-map-notice>El recorrido de la próxima Entrada está por confirmar.</p>
+              <button class="button button--secondary" type="button" data-reset-map>Recentrar mapa</button>
+            </section>
+          </div>
+
+          <div class="route-map-accessible" id="ubicacion" data-motion="reveal">
+            <div><p class="eyebrow">Alternativa textual</p><h3 id="map-description">Itinerarios y fuentes</h3><p>El archivo reúne las calles documentadas por edición. Los puntos espaciales identifican lugares de referencia.</p></div>
+            <div class="route-history" data-history-list aria-live="polite"><p>Cargando antecedentes documentales…</p></div>
+          </div>
+          <div class="route-legend" role="group" aria-label="Leyenda del mapa"><span><i class="route-legend__base" aria-hidden="true"></i> Calles de OpenStreetMap</span><span><i class="route-legend__pin" aria-hidden="true"></i> Puntos históricos</span><span><i class="archive-legend-line" aria-hidden="true"></i> Tramo orientativo</span></div>
+        </div>
+      </section>
+
+      <section class="route-agenda" id="agenda" aria-labelledby="agenda-title" tabindex="-1">
+        <div class="container">
+          <header class="route-agenda__heading" data-motion="reveal"><div><p class="eyebrow">Programación y archivo</p><h2 id="agenda-title">Agenda del Gran Poder</h2></div><p>Explora las actividades documentadas por edición.</p></header>
+          <div class="route-agenda__empty" data-motion="reveal" role="status">
+            <div class="route-agenda__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="48" height="48" focusable="false"><path d="M14 8v7M34 8v7M9 19h30M12 12h24a3 3 0 0 1 3 3v23a3 3 0 0 1-3 3H12a3 3 0 0 1-3-3V15a3 3 0 0 1 3-3Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/><path d="M16 26h6v6h-6z" fill="currentColor"/></svg>
+            </div>
+            <div class="route-agenda__copy"><span class="route-status-card__flag">Próxima edición</span><h3 data-next-program-title>Programación 2027 · por confirmar</h3><p data-next-program-note>El anuncio oficial de la Entrada determinará la fecha y la activación del contador.</p></div>
+          </div>
+          <section class="archive-block" data-verified-agenda hidden aria-labelledby="verified-agenda-title">
+            <h3 id="verified-agenda-title">Actividades confirmadas</h3>
+            <ul class="archive-results"></ul>
+          </section>
+          <section id="agenda-historica" class="archive-block" aria-labelledby="archive-agenda-title">
+            <h3 id="archive-agenda-title">Agenda histórica</h3>
+            <div class="archive-tools">
+              <label>Edición <select class="archive-control" data-agenda-year></select></label>
+              <label>Actividad <select class="archive-control" data-agenda-type></select></label>
+              <label>Buscar <input class="archive-control" data-agenda-search type="search"></label>
+            </div>
+            <p role="status" data-agenda-count>Cargando actividades…</p>
+            <ul class="archive-results" data-agenda-results></ul>
+          </section>
+          <div class="route-source-panel" data-motion="reveal"><div><p class="eyebrow">Cartografía de archivo</p><h3>Mapa municipal de 2023</h3><p>La Alcaldía conserva el mapa de esa edición como archivo descargable de 45 MB.</p></div><a class="button button--outline" href="https://lapaz.bo/mapa-gran-poder-2023/">Consultar mapa municipal <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer route-footer" id="footer">
+      <div class="site-footer__inner container">
+        <div class="footer-brand"><span class="brand__mark" aria-hidden="true">GP</span><div><strong>Gran Poder</strong><small>Identidad temporal - La Paz, Bolivia</small></div></div>
+        <div class="footer-group"><h2>El Gran Poder</h2><ul><li><a href="gran-poder.html#historia">Historia</a></li><li><a href="gran-poder.html#fe-devocion">Fe y devoción</a></li><li><a href="gran-poder.html#patrimonio">Patrimonio cultural</a></li></ul></div>
+        <div class="footer-group"><h2>La Festividad</h2><ul><li><a href="danzas.html">Danzas</a></li><li><a href="fraternidades.html">Fraternidades</a></li><li><a href="vestimenta.html">Vestimenta y Bordado</a></li><li><a href="#recorrido">Recorrido</a></li><li><a href="#agenda">Agenda</a></li><li><a href="memoria.html">Memoria</a></li><li><a href="multimedia.html">Multimedia</a></li></ul></div>
+        <div class="footer-group"><h2>Información</h2><ul><li><a href="../data/recorrido-agenda.json">Datos y fuentes</a></li><li><a href="../data/photo-credits.json">Créditos fotográficos</a></li><li><span>Publicación bloqueada</span></li></ul></div>
+      </div>
+      <div class="route-footer__meta container"><p>Ruta y agenda futura pendientes de confirmación oficial.</p></div>
+    </footer>
+  </body>
+</html>

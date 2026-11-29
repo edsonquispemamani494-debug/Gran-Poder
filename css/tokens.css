@@ -1,0 +1,98 @@
+:root {
+  /* Colores oficiales: valores definitivos de la Guía Maestra. */
+  --color-magenta-andino: #ec007c;
+  --color-violeta-intenso: #8d0caf;
+  --color-azul-noche: #160b59;
+  --color-celeste-brillante: #009de0;
+  --color-verde-lima: #c8f000;
+  --color-dorado-bordado: #f8b928;
+  --color-coral-festivo: #ff454f;
+  --color-blanco-hueso: #f8eddf;
+
+  /* Alias de compatibilidad para las vistas existentes. */
+  --color-granate: var(--color-azul-noche);
+  --color-carmin: var(--color-magenta-andino);
+  --color-oro: var(--color-dorado-bordado);
+  --color-azul-real: var(--color-violeta-intenso);
+  --color-turquesa: var(--color-celeste-brillante);
+  --color-magenta: var(--color-magenta-andino);
+  --color-marfil: var(--color-blanco-hueso);
+  --color-carbon: #21172f;
+
+  --color-surface: var(--color-marfil);
+  --color-surface-raised: #fffaf4;
+  --color-text: var(--color-carbon);
+  --color-text-muted: #5c5369;
+  --color-border: color-mix(in srgb, var(--color-violeta-intenso) 22%, transparent);
+  --color-focus: var(--color-celeste-brillante);
+
+  --font-editorial: "Playfair Display", Georgia, serif;
+  --font-ui: "Montserrat", Arial, sans-serif;
+  --font-hero-provisional: "Playfair Display", Georgia, serif;
+
+  /* PROVISIONAL: escala tipográfica pendiente de Figma. */
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-md: 1.125rem;
+  --font-size-lg: 1.375rem;
+  --font-size-xl: 1.75rem;
+  --font-size-2xl: 2.5rem;
+  --font-size-display: clamp(3rem, 6vw, 5.75rem);
+
+  --line-height-tight: 1.05;
+  --line-height-heading: 1.15;
+  --line-height-base: 1.55;
+
+  /* PROVISIONAL: escala espacial base de 4 px. */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 5rem;
+  --space-10: 6rem;
+
+  /* PROVISIONAL: radios pendientes de inspección en Figma. */
+  --radius-sm: 0.35rem;
+  --radius-md: 0.6rem;
+  --radius-lg: 0.85rem;
+  --radius-xl: 1.25rem;
+  --radius-pill: 999px;
+
+  /* PROVISIONAL: sombras discretas. */
+  --shadow-sm: 0 4px 0 rgb(22 11 89 / 10%);
+  --shadow-md: 0 18px 38px rgb(22 11 89 / 18%);
+  --shadow-focus: 0 0 0 4px rgb(0 157 224 / 28%);
+
+  /* PROVISIONAL: contenedores y gutters. */
+  --container-max: 84rem;
+  --container-gutter: 1rem;
+  --touch-target: 2.75rem;
+
+  /* Valores documentales; las media queries no aceptan variables CSS. */
+  --breakpoint-mobile-reference: 390px;
+  --breakpoint-mobile-max: 430px;
+  --breakpoint-tablet-start: 768px;
+  --breakpoint-desktop-start: 1200px;
+  --breakpoint-desktop-reference: 1440px;
+
+  /* Movimiento - Fase 2.4. */
+  --duration-fast: 160ms;
+  --duration-base: 260ms;
+  --duration-slow: 480ms;
+  --duration-reveal: 680ms;
+  --duration-hero: 820ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-emphasized: cubic-bezier(0.22, 1, 0.36, 1);
+  --ornament-pattern: linear-gradient(135deg, transparent 38%, currentColor 39% 46%, transparent 47%) 0 0 / 1.25rem 1.25rem;
+  --transition-interactive: color var(--duration-fast) var(--ease-standard),
+    background-color var(--duration-fast) var(--ease-standard),
+    border-color var(--duration-fast) var(--ease-standard),
+    box-shadow var(--duration-fast) var(--ease-standard),
+    transform var(--duration-fast) var(--ease-standard);
+}

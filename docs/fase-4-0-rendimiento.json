@@ -1,0 +1,66 @@
+[
+  {
+    "name": "inicio",
+    "lighthouse": "12.8.2",
+    "performance": 94,
+    "accessibility": 100,
+    "lcpSeconds": 2.944,
+    "cls": 0.0014
+  },
+  {
+    "name": "gran-poder",
+    "lighthouse": "12.8.2",
+    "performance": 94,
+    "accessibility": 100,
+    "lcpSeconds": 2.785,
+    "cls": 0.0028
+  },
+  {
+    "name": "danzas",
+    "lighthouse": "12.8.2",
+    "performance": 96,
+    "accessibility": 100,
+    "lcpSeconds": 2.559,
+    "cls": 0.0101
+  },
+  {
+    "name": "fraternidades",
+    "lighthouse": "12.8.2",
+    "performance": 92,
+    "accessibility": 100,
+    "lcpSeconds": 3.157,
+    "cls": 0.0072
+  },
+  {
+    "name": "vestimenta",
+    "lighthouse": "12.8.2",
+    "performance": 93,
+    "accessibility": 100,
+    "lcpSeconds": 3.082,
+    "cls": 0.0016
+  },
+  {
+    "name": "recorrido",
+    "lighthouse": "12.8.2",
+    "performance": 92,
+    "accessibility": 100,
+    "lcpSeconds": 3.008,
+    "cls": 0.0334
+  },
+  {
+    "name": "memoria",
+    "lighthouse": "12.8.2",
+    "performance": 97,
+    "accessibility": 100,
+    "lcpSeconds": 2.317,
+    "cls": 0.0022
+  },
+  {
+    "name": "multimedia",
+    "lighthouse": "12.8.2",
+    "performance": 98,
+    "accessibility": 100,
+    "lcpSeconds": 2.256,
+    "cls": 0.0028
+  }
+]

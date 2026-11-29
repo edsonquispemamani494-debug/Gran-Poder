@@ -1,0 +1,319 @@
+{
+  "version": 1,
+  "locale": "es-BO",
+  "status": "partial-verified-documentary-content",
+  "publication": {
+    "allowed": false,
+    "blockingReasons": [
+      "La investigación histórica necesita revisión cultural y editorial final",
+      "La cronología incorporada no pretende ser exhaustiva",
+      "Faltan testimonios y consentimientos informados",
+      "Faltan horarios, contacto y accesibilidad vigentes del Santuario"
+    ]
+  },
+  "photoRegistry": {
+    "path": "photo-credits.json",
+    "consultedAt": "2026-11-20",
+    "integratedPhotoIds": [
+      "morenada-gran-poder-2014",
+      "bailarin-morenada-gran-poder-2014",
+      "cholas-gran-poder-2014",
+      "gran-poder-2011",
+      "caporales-gran-poder-2017",
+      "mujeres-percusionistas-gran-poder-2023",
+      "platilleros-gran-poder-2023",
+      "trajes-caporal-gran-poder-2023",
+      "trajes-caporal-gran-poder-2023"
+    ]
+  },
+  "editorialPolicy": {
+    "requireSourcePerFactualClaim": true,
+    "requireTwoSourcesForDisputedOrHistoricalClaims": true,
+    "requireImagePermission": true,
+    "requireTestimonyConsent": true,
+    "allowAiGeneratedDocumentaryImages": false,
+    "allowUnverifiedPublication": false
+  },
+  "sourceRecordTemplate": {
+    "id": null,
+    "type": null,
+    "title": null,
+    "authorOrInstitution": null,
+    "publisher": null,
+    "publicationDate": null,
+    "url": null,
+    "archiveReference": null,
+    "accessedAt": null,
+    "pagesOrTimestamp": null,
+    "rightsNotes": null,
+    "verificationStatus": "pending"
+  },
+  "testimonyRecordTemplate": {
+    "id": null,
+    "section": null,
+    "speakerName": null,
+    "attributionPreference": null,
+    "speakerRole": null,
+    "quote": null,
+    "transcriptReference": null,
+    "interviewDate": null,
+    "interviewer": null,
+    "sourceId": null,
+    "consent": {
+      "status": "pending",
+      "permissionReference": null,
+      "approvedUses": [],
+      "approvedAt": null
+    },
+    "verificationStatus": "pending"
+  },
+  "page": {
+    "slug": "gran-poder",
+    "title": "El Gran Poder",
+    "subtitle": "Historia, fe y patrimonio de La Paz",
+    "summary": "Una celebración religiosa y cultural que transforma cada año la vida social de La Paz y reúne danza, música, devoción, trabajo artesanal y organización comunitaria.",
+    "summarySourceIds": ["unesco-element-01389", "unesco-decision-14-com-10-b-5"],
+    "heroMediaId": "hero-main"
+  },
+  "sections": {
+    "history": {
+      "anchor": "historia",
+      "status": "partial-verified",
+      "uiLabel": "Historia",
+      "title": "Origen y evolución",
+      "intro": "La festividad se consolidó en el barrio de Ch’ijini y amplió progresivamente su presencia hasta convertirse en una celebración de alcance urbano.",
+      "body": [
+        "La fuente municipal sitúa en 1964 la primera entrada folklórica masiva en la zona de Ch’ijini, con doce fraternidades.",
+        "La Asociación de Conjuntos Folklóricos del Gran Poder fue fundada el 12 de mayo de 1974. En 1975 la entrada cruzó la antigua frontera barrial y llegó al Prado, ampliando su presencia en la ciudad.",
+        "La cronología reúne únicamente hitos respaldados por registros institucionales; no sustituye una historia exhaustiva de la festividad ni de sus comunidades portadoras."
+      ],
+      "sourceIds": ["gamlp-gran-poder-unesco", "gamlp-documentary-2023", "unesco-consent-38112"],
+      "mediaIds": ["history-origin"],
+      "requiredEvidence": [
+        "Registros históricos primarios o documentos de archivo",
+        "Inventarios culturales institucionales",
+        "Investigación revisada por pares o con edición académica",
+        "Historia oral con consentimiento registrado y corroboración"
+      ]
+    },
+    "timeline": {
+      "status": "partial-verified",
+      "uiLabel": "Línea de tiempo",
+      "editorialNote": "Selección de hitos institucionalmente documentados; la historia comunitaria completa requiere investigación adicional.",
+      "items": [
+        {
+          "id": "timeline-01",
+          "dateLabel": "1964",
+          "dateStart": "1964",
+          "dateEnd": null,
+          "title": "Primera entrada folklórica masiva en Ch’ijini",
+          "summary": "La fuente municipal registra una entrada por las calles de la zona con doce fraternidades.",
+          "sourceIds": ["gamlp-gran-poder-unesco"],
+          "mediaId": "timeline-01",
+          "verificationStatus": "verified-institutional"
+        },
+        {
+          "id": "timeline-02",
+          "dateLabel": "1974",
+          "dateStart": "1974-05-12",
+          "dateEnd": null,
+          "title": "Fundación de la ACFGP",
+          "summary": "Se funda la Asociación de Conjuntos Folklóricos del Gran Poder para articular a los conjuntos participantes.",
+          "sourceIds": ["unesco-consent-38112"],
+          "mediaId": "timeline-02",
+          "verificationStatus": "verified-primary"
+        },
+        {
+          "id": "timeline-03",
+          "dateLabel": "1975",
+          "dateStart": "1975",
+          "dateEnd": null,
+          "title": "La entrada se extiende hasta el Prado",
+          "summary": "La festividad rompe su frontera barrial, cruza el Choqueyapu y llega al centro de La Paz.",
+          "sourceIds": ["gamlp-documentary-2023", "gamlp-gran-poder-unesco"],
+          "mediaId": "timeline-03",
+          "verificationStatus": "verified-institutional"
+        },
+        {
+          "id": "timeline-04",
+          "dateLabel": "1995 · 2002 · 2019",
+          "dateStart": "1995-06-05",
+          "dateEnd": null,
+          "title": "Reconocimientos patrimoniales",
+          "summary": "La festividad recibió reconocimiento municipal en 1995, nacional mediante la Ley 2371 de 2002 y fue inscrita por la UNESCO en 2019.",
+          "sourceIds": ["unesco-consent-38112", "unesco-element-01389"],
+          "mediaId": "timeline-04",
+          "verificationStatus": "verified-primary"
+        }
+      ],
+      "requiredEvidence": [
+        "Fuente para cada fecha y acontecimiento",
+        "Referencia de archivo o URL institucional estable",
+        "Explicación de la incertidumbre cuando las fechas difieran",
+        "Corroboración independiente para acontecimientos controvertidos"
+      ]
+    },
+    "culturalHeritage": {
+      "anchor": "patrimonio",
+      "status": "verified-institutional-summary",
+      "uiLabel": "Patrimonio cultural",
+      "title": "Una expresión cultural viva",
+      "intro": "La UNESCO inscribió la festividad en 2019 en la Lista Representativa del Patrimonio Cultural Inmaterial de la Humanidad.",
+      "body": [
+        "La decisión reconoce un rito colectivo transmitido en las familias y mediante las fraternidades, con una función que refuerza cohesión social, respeto, unidad y orgullo patrimonial.",
+        "El elemento reúne música, danza, prácticas devocionales y conocimientos artesanales que se preparan y transmiten durante todo el año."
+      ],
+      "declarations": [
+        {"year": 1995, "scope": "municipal", "reference": "Ordenanza Municipal 054/95"},
+        {"year": 2002, "scope": "nacional", "reference": "Ley 2371"},
+        {"year": 2019, "scope": "internacional", "reference": "UNESCO 14.COM 10.b.5"}
+      ],
+      "sourceIds": ["unesco-element-01389", "unesco-decision-14-com-10-b-5", "unesco-consent-38112"],
+      "mediaIds": ["cultural-heritage-main"],
+      "requiredEvidence": [
+        "Declaratorias patrimoniales y expedientes oficiales",
+        "Normativa o inventarios culturales nacionales y municipales",
+        "Terminología institucional y alcance del reconocimiento",
+        "Interpretación contextual revisada con la comunidad"
+      ]
+    },
+    "faithDevotion": {
+      "anchor": "fe-devocion",
+      "status": "partial-verified",
+      "uiLabel": "Fe y devoción",
+      "title": "La dimensión devocional",
+      "intro": "La danza funciona también como ofrenda y promesa devocional. Las fuentes institucionales describen una práctica en la que pedir, agradecer y bailar se articulan durante el ciclo festivo.",
+      "topics": [
+        {
+          "id": "faith",
+          "title": "Fe",
+          "body": ["Los bailarines expresan su fe mediante la participación en danzas procesionales y actividades religiosas vinculadas al Santuario."],
+          "sourceIds": ["gamlp-documentary-2023", "unesco-element-01389"],
+          "testimonyIds": [],
+          "mediaId": "faith-main"
+        },
+        {
+          "id": "devotion",
+          "title": "Devoción",
+          "body": ["La devoción se transmite mediante ceremonias, veladas, procesiones y la preparación anual de las fraternidades."],
+          "sourceIds": ["unesco-element-01389", "gamlp-documentary-2023"],
+          "testimonyIds": [],
+          "mediaId": "devotion-main"
+        }
+      ],
+      "requiredEvidence": [
+        "Fuentes pastorales o institucionales cuando corresponda",
+        "Investigación etnográfica o académica contextual",
+        "Voces comunitarias identificadas y con consentimiento informado",
+        "Distinción clara entre hecho documentado y testimonio personal"
+      ]
+    },
+    "promisesCelebrations": {
+      "anchor": "promesas",
+      "status": "partial-verified",
+      "uiLabel": "Promesas y celebraciones",
+      "title": "Memoria, compromiso y celebración",
+      "intro": "La Promesa, antes denominada convite o preentrada, renueva el compromiso devocional mediante una procesión danzada previa a la entrada principal.",
+      "body": ["El registro municipal de 2023 explica que las fraternidades no realizan una procesión caminada: la convierten en danza procesional, priorizando la fe y la devoción."],
+      "sourceIds": ["gamlp-documentary-2023"],
+      "testimonyIds": [],
+      "mediaIds": ["promises-main"],
+      "requiredEvidence": [
+        "Descripción de términos y prácticas revisada con la comunidad",
+        "Contexto documentado de las celebraciones",
+        "Consentimiento y atribución aprobada para cada testimonio",
+        "Revisión editorial para no generalizar experiencias individuales"
+      ]
+    },
+    "church": {
+      "anchor": "iglesia",
+      "status": "partial-verified",
+      "uiLabel": "Iglesia",
+      "officialName": "Santuario del Señor Jesús del Gran Poder",
+      "history": "El expediente de candidatura identifica el templo de la calle Antonio Gallardo como lugar de veneración de la imagen del Señor Jesús del Gran Poder.",
+      "address": "calle Antonio Gallardo, zona Gran Poder, La Paz",
+      "coordinates": null,
+      "openingHours": null,
+      "contact": null,
+      "accessibilityInformation": null,
+      "lastOperationalCheck": null,
+      "sourceIds": ["unesco-consent-38112", "gamlp-documentary-2023"],
+      "mediaIds": ["church-main"],
+      "requiredEvidence": [
+        "Confirmación oficial parroquial, del santuario o arquidiocesana",
+        "Fuente archivística o institucional para la información histórica",
+        "Fuente oficial vigente para dirección, contacto y horarios",
+        "Verificación presencial u oficial de la información de accesibilidad"
+      ]
+    }
+  },
+  "testimonies": [],
+  "sources": [
+    {"id":"unesco-element-01389","title":"Festividad del Señor Jesús del Gran Poder","institution":"UNESCO","url":"https://ich.unesco.org/es/RL/la-fiesta-de-la-santisima-trinidad-del-senor-jesus-del-gran-poder-en-la-ciudad-de-la-paz-01389","accessedAt":"2026-11-24"},
+    {"id":"unesco-decision-14-com-10-b-5","title":"Decisión 14.COM 10.b.5","institution":"UNESCO","url":"https://ich.unesco.org/en/Decisions/14.COM/10.b.5","accessedAt":"2026-11-24"},
+    {"id":"unesco-consent-38112","title":"Consentimiento libre, previo e informado de la ACFGP","institution":"ACFGP / expediente UNESCO","url":"https://ich.unesco.org/doc/src/38112.pdf","accessedAt":"2026-11-24"},
+    {"id":"gamlp-gran-poder-unesco","title":"Gran Poder UNESCO","institution":"Gobierno Autónomo Municipal de La Paz","url":"https://lapaz.bo/agendajiwaki/gran-poder-unesco/","accessedAt":"2026-11-24"},
+    {"id":"gamlp-documentary-2023","title":"Documental del Gran Poder muestra historia, la fe y devoción","institution":"GAMLP / AMUN","url":"https://lapaz.bo/documental-del-gran-poder-muestra-historia-la-fe-y-devocion-que-moviliza-a-bailarines/","accessedAt":"2026-11-24"}
+  ],
+  "media": {
+    "hero-main": {
+      "section": "page",
+      "role": "hero",
+      "status": "verified-license",
+      "assetPath": "../assets/images/gran-poder/cholas-gran-poder-2014-1920.webp",
+      "responsiveSources": [
+        { "path": "../assets/images/gran-poder/cholas-gran-poder-2014-480.webp", "widthPx": 480, "format": "webp" },
+        { "path": "../assets/images/gran-poder/cholas-gran-poder-2014-960.webp", "widthPx": 960, "format": "webp" },
+        { "path": "../assets/images/gran-poder/cholas-gran-poder-2014-1920.webp", "widthPx": 1920, "format": "webp" }
+      ],
+      "author": "Carlillasa",
+      "source": "Wikimedia Commons",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cholas_en_el_Gran_Poder.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "permissionReference": "https://commons.wikimedia.org/wiki/File:Cholas_en_el_Gran_Poder.jpg",
+      "alt": "Detalle de mujeres con vestimenta de chola durante la festividad del Gran Poder en La Paz",
+      "caption": "Cholas en el Gran Poder",
+      "creditLine": "Carlillasa / Wikimedia Commons / CC BY-SA 4.0",
+      "dateCreated": "2014-05-30",
+      "location": "La Paz, Bolivia",
+      "consentStatus": "not-documented",
+      "focalPoint": { "desktop": "50% 47%", "tablet": "50% 47%", "mobile": "50% 42%" },
+      "recommended": { "aspectRatio": "3:2", "minWidthPx": 1800, "minHeightPx": 1200 }
+    },
+    "history-origin": {
+      "section": "history",
+      "role": "lead-image",
+      "status": "verified-license",
+      "assetPath": "../assets/images/gran-poder/gran-poder-2011-1920.webp",
+      "responsiveSources": [
+        { "path": "../assets/images/gran-poder/gran-poder-2011-480.webp", "widthPx": 480, "format": "webp" },
+        { "path": "../assets/images/gran-poder/gran-poder-2011-960.webp", "widthPx": 960, "format": "webp" },
+        { "path": "../assets/images/gran-poder/gran-poder-2011-1920.webp", "widthPx": 1920, "format": "webp" }
+      ],
+      "author": "Senorhorst Jahnsen",
+      "source": "Wikimedia Commons (origen: Flickr)",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Paz_Gran_Poder_2011.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "permissionReference": "https://commons.wikimedia.org/wiki/File:La_Paz_Gran_Poder_2011.jpg",
+      "alt": "Mujeres con vestimenta tradicional participan en la Fiesta del Gran Poder de 2011",
+      "caption": "La Paz Gran Poder 2011",
+      "creditLine": "Senorhorst Jahnsen / Wikimedia Commons / CC BY 2.0",
+      "dateCreated": "2011-06-18",
+      "location": "La Paz, Bolivia",
+      "consentStatus": "not-documented",
+      "focalPoint": { "desktop": "50% 38%", "tablet": "50% 38%", "mobile": "50% 38%" },
+      "recommended": { "aspectRatio": "4:3", "minWidthPx": 1600, "minHeightPx": 1200 }
+    },
+    "timeline-01": { "contextPhotoId": "mercado-fiesta-gran-poder-2011", "section": "timeline", "role": "event-image", "status": "pending", "assetPath": null, "responsiveSources": [], "author": null, "source": null, "sourceUrl": null, "license": null, "licenseUrl": null, "permissionReference": null, "alt": null, "caption": null, "creditLine": null, "dateCreated": null, "location": null, "consentStatus": "pending-review", "focalPoint": { "desktop": "50% 50%", "tablet": "50% 50%", "mobile": "50% 50%" }, "recommended": { "aspectRatio": "16:9", "minWidthPx": 1200, "minHeightPx": 675 } },
+    "timeline-02": { "contextPhotoId": "morenada-gran-poder-2014", "section": "timeline", "role": "event-image", "status": "pending", "assetPath": null, "responsiveSources": [], "author": null, "source": null, "sourceUrl": null, "license": null, "licenseUrl": null, "permissionReference": null, "alt": null, "caption": null, "creditLine": null, "dateCreated": null, "location": null, "consentStatus": "pending-review", "focalPoint": { "desktop": "50% 50%", "tablet": "50% 50%", "mobile": "50% 50%" }, "recommended": { "aspectRatio": "16:9", "minWidthPx": 1200, "minHeightPx": 675 } },
+    "timeline-03": { "contextPhotoId": "gran-poder-2011", "section": "timeline", "role": "event-image", "status": "pending", "assetPath": null, "responsiveSources": [], "author": null, "source": null, "sourceUrl": null, "license": null, "licenseUrl": null, "permissionReference": null, "alt": null, "caption": null, "creditLine": null, "dateCreated": null, "location": null, "consentStatus": "pending-review", "focalPoint": { "desktop": "50% 50%", "tablet": "50% 50%", "mobile": "50% 50%" }, "recommended": { "aspectRatio": "16:9", "minWidthPx": 1200, "minHeightPx": 675 } },
+    "timeline-04": { "contextPhotoId": "bailarinas-pujllay-2023", "section": "timeline", "role": "event-image", "status": "pending", "assetPath": null, "responsiveSources": [], "author": null, "source": null, "sourceUrl": null, "license": null, "licenseUrl": null, "permissionReference": null, "alt": null, "caption": null, "creditLine": null, "dateCreated": null, "location": null, "consentStatus": "pending-review", "focalPoint": { "desktop": "50% 50%", "tablet": "50% 50%", "mobile": "50% 50%" }, "recommended": { "aspectRatio": "16:9", "minWidthPx": 1200, "minHeightPx": 675 } },
+    "cultural-heritage-main": { "section": "culturalHeritage", "role": "lead-image", "status": "verified-license", "assetPath": "../assets/images/gran-poder/morenada-gran-poder-2014-1920.webp", "responsiveSources": [{ "path": "../assets/images/gran-poder/morenada-gran-poder-2014-960.webp", "widthPx": 960, "format": "webp" }, { "path": "../assets/images/gran-poder/morenada-gran-poder-2014-1920.webp", "widthPx": 1920, "format": "webp" }], "author": "Carlillasa", "source": "Wikimedia Commons", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morenada,_Gran_Poder.jpg", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "permissionReference": "https://commons.wikimedia.org/wiki/File:Morenada,_Gran_Poder.jpg", "alt": "Integrantes de una fraternidad de morenada bailando en la festividad del Gran Poder en La Paz", "caption": "Morenada, Gran Poder", "creditLine": "Carlillasa / Wikimedia Commons / CC BY-SA 4.0", "dateCreated": "2014-05-30", "location": "La Paz, Bolivia", "consentStatus": "not-documented", "focalPoint": { "desktop": "54% 48%", "tablet": "54% 48%", "mobile": "50% 45%" }, "recommended": { "aspectRatio": "4:3", "minWidthPx": 1600, "minHeightPx": 1200 } },
+    "faith-main": { "contextPhotoId": "bailarin-morenada-gran-poder-2014", "section": "faithDevotion", "role": "topic-image", "status": "pending", "assetPath": null, "responsiveSources": [], "author": null, "source": null, "sourceUrl": null, "license": null, "licenseUrl": null, "permissionReference": null, "alt": null, "caption": null, "creditLine": null, "dateCreated": null, "location": null, "consentStatus": "pending-review", "focalPoint": { "desktop": "50% 50%", "tablet": "50% 50%", "mobile": "50% 50%" }, "recommended": { "aspectRatio": "4:3", "minWidthPx": 1200, "minHeightPx": 900 } },
+    "devotion-main": { "contextPhotoId": "mujeres-percusionistas-gran-poder-2023", "section": "faithDevotion", "role": "topic-image", "status": "pending", "assetPath": null, "responsiveSources": [], "author": null, "source": null, "sourceUrl": null, "license": null, "licenseUrl": null, "permissionReference": null, "alt": null, "caption": null, "creditLine": null, "dateCreated": null, "location": null, "consentStatus": "pending-review", "focalPoint": { "desktop": "50% 50%", "tablet": "50% 50%", "mobile": "50% 50%" }, "recommended": { "aspectRatio": "4:3", "minWidthPx": 1200, "minHeightPx": 900 } },
+    "promises-main": { "contextPhotoId": "cholas-gran-poder-2014", "section": "promisesCelebrations", "role": "photo-series-lead", "status": "pending", "assetPath": null, "responsiveSources": [], "author": null, "source": null, "sourceUrl": null, "license": null, "licenseUrl": null, "permissionReference": null, "alt": null, "caption": null, "creditLine": null, "dateCreated": null, "location": null, "consentStatus": "pending-review", "focalPoint": { "desktop": "50% 50%", "tablet": "50% 50%", "mobile": "50% 50%" }, "recommended": { "aspectRatio": "20:7", "minWidthPx": 2000, "minHeightPx": 700 } },
+    "church-main": { "section": "church", "role": "context-image", "status": "verified-license", "assetPath": "../assets/images/gran-poder/gran-poder-2011-1920.webp", "responsiveSources": [{ "path": "../assets/images/gran-poder/gran-poder-2011-480.webp", "widthPx": 480, "format": "webp" }, { "path": "../assets/images/gran-poder/gran-poder-2011-960.webp", "widthPx": 960, "format": "webp" }, { "path": "../assets/images/gran-poder/gran-poder-2011-1920.webp", "widthPx": 1920, "format": "webp" }], "author": "Senorhorst Jahnsen", "source": "Wikimedia Commons (origen: Flickr)", "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Paz_Gran_Poder_2011.jpg", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0/", "permissionReference": "https://commons.wikimedia.org/wiki/File:La_Paz_Gran_Poder_2011.jpg", "alt": "Mujeres con vestimenta tradicional participan en la Festividad del Gran Poder de 2011", "caption": "Registro de la festividad en 2011; imagen contextual, no del Santuario", "creditLine": "Senorhorst Jahnsen / Wikimedia Commons / CC BY 2.0", "dateCreated": "2011-06-18", "location": "La Paz, Bolivia", "consentStatus": "not-documented", "focalPoint": { "desktop": "50% 38%", "tablet": "50% 38%", "mobile": "50% 38%" }, "recommended": { "aspectRatio": "4:3", "minWidthPx": 1600, "minHeightPx": 1200 } }
+  }
+}

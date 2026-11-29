@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Sistema de diseño - Gran Poder</title>
+    <link rel="stylesheet" href="../css/fonts.css">
+    <link rel="stylesheet" href="../css/tokens.css">
+    <link rel="stylesheet" href="../css/base.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <script type="module" src="../js/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Saltar al contenido</a>
+
+    <header class="site-header" data-site-header>
+      <div class="site-header__inner container">
+        <a class="brand" href="#top" aria-label="Sistema de diseño Gran Poder">
+          <span class="brand__mark" aria-hidden="true">GP</span>
+          <span class="brand__text">
+            <strong>Gran Poder</strong>
+            <small>Sistema de diseño</small>
+          </span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Navegación de la demostración">
+          <ul class="nav-list">
+            <li><a aria-current="page" href="#tipografia">Tipografía</a></li>
+            <li><a href="#colores">Colores</a></li>
+            <li><a href="#botones">Botones</a></li>
+            <li><a href="#tarjetas">Tarjetas</a></li>
+          </ul>
+        </nav>
+
+        <button class="icon-button menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-open>
+          <span class="sr-only">Abrir menú</span>
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobile-menu" hidden data-mobile-menu>
+      <div class="mobile-menu__panel" role="dialog" aria-modal="true" aria-labelledby="mobile-menu-title">
+        <div class="mobile-menu__header">
+          <h2 id="mobile-menu-title">Componentes</h2>
+          <button class="icon-button" type="button" data-menu-close>
+            <span class="sr-only">Cerrar menú</span>
+            <span aria-hidden="true">×</span>
+          </button>
+        </div>
+        <nav aria-label="Navegación móvil de la demostración">
+          <ul class="mobile-nav-list">
+            <li><a href="#tipografia">Tipografía</a></li>
+            <li><a href="#colores">Colores</a></li>
+            <li><a href="#botones">Botones</a></li>
+            <li><a href="#tarjetas">Tarjetas</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+
+    <main id="main-content" tabindex="-1">
+      <section class="dev-intro" id="top" aria-labelledby="page-title">
+        <div class="container">
+          <p class="eyebrow">Vista interna de desarrollo</p>
+          <h1 id="page-title">Sistema base de diseño</h1>
+          <p class="lead">Componentes reutilizables, accesibles y responsive. Esta página no contiene información documental de la festividad.</p>
+          <div class="status-note" role="note">
+            <strong>Baseline provisional:</strong> las medidas estimadas se ajustarán cuando estén disponibles los archivos originales de Figma.
+          </div>
+        </div>
+      </section>
+
+      <section class="component-section" id="tipografia" aria-labelledby="typography-title">
+        <div class="container">
+          <header class="section-heading">
+            <p class="eyebrow">Fundamentos</p>
+            <h2 id="typography-title">Tipografía</h2>
+            <p>Playfair Display para énfasis editorial y Montserrat para navegación, textos y UI.</p>
+          </header>
+          <div class="type-specimens">
+            <article class="specimen-card">
+              <span class="specimen-card__label">Editorial</span>
+              <p class="display-sample">Más allá de la entrada</p>
+              <p>Playfair Display Semibold.</p>
+            </article>
+            <article class="specimen-card">
+              <span class="specimen-card__label">Aproximación provisional</span>
+              <p class="script-sample">Más allá de la entrada</p>
+              <p>Playfair Display Italic hasta validar la familia manuscrita.</p>
+            </article>
+            <article class="specimen-card">
+              <span class="specimen-card__label">Interfaz</span>
+              <p class="ui-sample">Montserrat para lectura y componentes</p>
+              <p>Pesos 400, 600 y 800.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="component-section component-section--tinted" id="colores" aria-labelledby="colors-title">
+        <div class="container">
+          <header class="section-heading">
+            <p class="eyebrow">Tokens oficiales</p>
+            <h2 id="colors-title">Paleta de colores</h2>
+          </header>
+          <ul class="swatch-grid" aria-label="Colores oficiales">
+            <li class="swatch" style="--swatch: var(--color-granate)"><span>Granate</span><code>#72142A</code></li>
+            <li class="swatch" style="--swatch: var(--color-carmin)"><span>Carmín</span><code>#C51F3A</code></li>
+            <li class="swatch swatch--dark-text" style="--swatch: var(--color-oro)"><span>Oro</span><code>#E7A928</code></li>
+            <li class="swatch" style="--swatch: var(--color-azul-real)"><span>Azul real</span><code>#174D9B</code></li>
+            <li class="swatch swatch--dark-text" style="--swatch: var(--color-turquesa)"><span>Turquesa</span><code>#009C9A</code></li>
+            <li class="swatch" style="--swatch: var(--color-magenta)"><span>Magenta</span><code>#C52C78</code></li>
+            <li class="swatch swatch--light" style="--swatch: var(--color-marfil)"><span>Marfil</span><code>#FFF5E5</code></li>
+            <li class="swatch" style="--swatch: var(--color-carbon)"><span>Carbón</span><code>#212121</code></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="component-section" id="botones" aria-labelledby="buttons-title">
+        <div class="container">
+          <header class="section-heading">
+            <p class="eyebrow">Acciones</p>
+            <h2 id="buttons-title">Botones y controles</h2>
+          </header>
+          <div class="component-row">
+            <a class="button button--primary" href="#tarjetas">Acción principal <span aria-hidden="true">→</span></a>
+            <button class="button button--secondary" type="button">Acción secundaria</button>
+            <button class="button button--outline" type="button">Acción terciaria</button>
+            <button class="button button--primary" type="button" disabled>Deshabilitado</button>
+            <button class="icon-button" type="button"><span class="sr-only">Ejemplo de control por icono</span><span aria-hidden="true">⌕</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="component-section component-section--tinted" id="tarjetas" aria-labelledby="cards-title">
+        <div class="container">
+          <header class="section-heading section-heading--split">
+            <div>
+              <p class="eyebrow">Componentes</p>
+              <h2 id="cards-title">Tarjetas reutilizables</h2>
+            </div>
+            <p>Los bloques visuales son placeholders técnicos y no representan contenido documental.</p>
+          </header>
+          <div class="card-grid">
+            <article class="category-card category-card--granate">
+              <div class="category-card__media" role="img" aria-label="Placeholder de imagen documental pendiente">Imagen pendiente</div>
+              <div class="category-card__body"><h3>Categoría de muestra</h3><span aria-hidden="true">→</span></div>
+            </article>
+            <article class="category-card category-card--blue">
+              <div class="category-card__media" role="img" aria-label="Placeholder de imagen documental pendiente">Imagen pendiente</div>
+              <div class="category-card__body"><h3>Categoría de muestra</h3><span aria-hidden="true">→</span></div>
+            </article>
+            <article class="category-card category-card--turquoise">
+              <div class="category-card__media" role="img" aria-label="Placeholder de imagen documental pendiente">Imagen pendiente</div>
+              <div class="category-card__body"><h3>Categoría de muestra</h3><span aria-hidden="true">→</span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="component-section" aria-labelledby="heading-example">
+        <div class="container">
+          <header class="section-heading section-heading--split">
+            <div>
+              <p class="eyebrow">Encabezado reutilizable</p>
+              <h2 id="heading-example">Título de sección</h2>
+            </div>
+            <p>Este bloque demuestra alineación, ancho de lectura y adaptación entre resoluciones.</p>
+          </header>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner container">
+        <div class="footer-brand">
+          <span class="brand__mark" aria-hidden="true">GP</span>
+          <div><strong>Gran Poder</strong><small>Base de componentes</small></div>
+        </div>
+        <div class="footer-group">
+          <h2>Proyecto</h2>
+          <ul><li><a href="#top">Vista interna</a></li><li><span>Contenido pendiente</span></li></ul>
+        </div>
+        <div class="footer-group">
+          <h2>Recursos</h2>
+          <ul><li><span>Créditos pendientes</span></li><li><span>Licencias pendientes</span></li></ul>
+        </div>
+        <div class="footer-group">
+          <h2>Estado</h2>
+          <p>No publicar.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

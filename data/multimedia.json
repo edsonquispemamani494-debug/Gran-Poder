@@ -1,0 +1,317 @@
+{
+  "version": 1,
+  "consultedAt": "2026-11-24",
+  "publication": {
+    "allowed": false,
+    "reason": "Prototipo documental sujeto a revisión cultural, editorial y de permisos antes de publicación."
+  },
+  "videos": {
+    "status": "verified-partial-selection",
+    "items": [
+      {
+        "id": "unesco-gran-poder-2019",
+        "title": "La festividad de la Santísima Trinidad del Señor Jesús del Gran Poder",
+        "author": "UNESCO",
+        "producer": "Bolivia. Ministerio de Culturas y Turismo",
+        "productionYear": 2018,
+        "platformPublishedAt": "2019-12-11",
+        "duration": "10:43",
+        "platform": "YouTube",
+        "platformChannel": "UNESCO",
+        "platformChannelVerified": true,
+        "originalUrl": "https://www.youtube.com/watch?v=vbssZ9hAjQE",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/vbssZ9hAjQE?rel=0",
+        "documentarySourceUrl": "https://ich.unesco.org/es/video/50600",
+        "archiveSourceUrl": "https://www.unesco.org/archives/multimedia/document-4954",
+        "rightsHolder": "UNESCO; Bolivia. Ministerio de Culturas y Turismo",
+        "embedConditions": "Reproducción mediante el reproductor oficial de YouTube. No se descarga, modifica ni redistribuye el archivo audiovisual.",
+        "embedStatus": "verified-official-player",
+        "description": "Documental asociado al expediente de inscripción de la festividad en la Lista Representativa del Patrimonio Cultural Inmaterial de la Humanidad.",
+        "poster": {
+          "src960": "../assets/images/gran-poder/banda-gran-poder-2017-960.webp",
+          "src1920": "../assets/images/gran-poder/banda-gran-poder-2017-1920.webp",
+          "width": 1920,
+          "height": 1290,
+          "focalPoint": "50% 48%",
+          "alt": "Músicos de la Banda Señorial Intocables participan en el Gran Poder de 2017",
+          "credit": "Cahuana Ordoño Ruddy / Wikimedia Commons / CC BY-SA 4.0"
+        }
+      },
+      {
+        "id": "gamlp-gran-poder-2026",
+        "title": "Gran Poder 2026 · registro municipal",
+        "author": "Alcaldía La Paz",
+        "producer": "Gobierno Autónomo Municipal de La Paz",
+        "productionYear": 2026,
+        "platformPublishedAt": "2026-08-03",
+        "platform": "YouTube",
+        "platformChannel": "Alcaldía La Paz",
+        "platformChannelVerified": true,
+        "category": "Registro de la Entrada",
+        "originalUrl": "https://www.youtube.com/watch?v=2HixwqCow7I",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/2HixwqCow7I?rel=0",
+        "documentarySourceUrl": "https://www.youtube.com/@AlcaldiaLPZ",
+        "documentarySourceLabel": "Canal municipal",
+        "rightsHolder": "Gobierno Autónomo Municipal de La Paz",
+        "embedConditions": "Inserción ofrecida por YouTube mediante oEmbed. Reproducción en el proveedor original, sin copia local.",
+        "embedStatus": "verified-official-player",
+        "embedCheckedAt": "2026-11-25",
+        "description": "Registro difundido por el canal de la Alcaldía después de la Entrada de 2026.",
+        "posterLabel": "Fotografía de archivo · 2023",
+        "poster": {
+          "src960": "../assets/images/gran-poder/bailarinas-pujllay-2023-960.webp",
+          "src1920": "../assets/images/gran-poder/bailarinas-pujllay-2023-1920.webp",
+          "width": 3592,
+          "height": 2600,
+          "focalPoint": "50% 50%",
+          "alt": "Bailarinas de pujllay en el Gran Poder de 2023",
+          "credit": "Carlillasa / Wikimedia Commons / CC BY-SA 4.0"
+        }
+      },
+      {
+        "id": "btv-anuncio-gran-poder-2026",
+        "title": "Entrada del Gran Poder 2026 · anuncio",
+        "author": "Bolivia TV Oficial",
+        "producer": "Bolivia TV",
+        "productionYear": 2026,
+        "platform": "YouTube",
+        "platformChannel": "Bolivia TV Oficial",
+        "platformChannelVerified": true,
+        "category": "Anuncio de cobertura",
+        "originalUrl": "https://www.youtube.com/watch?v=3LYlpZUgzpA",
+        "embedUrl": "https://www.youtube-nocookie.com/embed/3LYlpZUgzpA?rel=0",
+        "documentarySourceUrl": "https://www.youtube.com/@BoliviaTVOficial-Mltmd",
+        "documentarySourceLabel": "Canal de Bolivia TV",
+        "rightsHolder": "Bolivia TV",
+        "embedConditions": "Inserción ofrecida por YouTube mediante oEmbed. Reproducción en el proveedor original, sin copia local.",
+        "embedStatus": "verified-official-player",
+        "embedCheckedAt": "2026-11-25",
+        "description": "Anuncio institucional de la cobertura especial de la Entrada del 1 de agosto de 2026.",
+        "posterLabel": "Fotografía de archivo · 2017",
+        "poster": {
+          "src960": "../assets/images/gran-poder/banda-gran-poder-2017-960.webp",
+          "src1920": "../assets/images/gran-poder/banda-gran-poder-2017-1920.webp",
+          "width": 1920,
+          "height": 1290,
+          "focalPoint": "50% 48%",
+          "alt": "Músicos de la Banda Señorial Intocables en el Gran Poder de 2017",
+          "credit": "Cahuana Ordoño Ruddy / Wikimedia Commons / CC BY-SA 4.0"
+        }
+      }
+    ],
+    "relatedInstitutionalResources": [
+      {
+        "id": "gamlp-documentary-2023",
+        "title": "Documental del Gran Poder muestra historia, la fe y devoción que moviliza a bailarines",
+        "institution": "Gobierno Autónomo Municipal de La Paz / AMUN",
+        "publishedAt": "2023-06-02",
+        "url": "https://lapaz.bo/documental-del-gran-poder-muestra-historia-la-fe-y-devocion-que-moviliza-a-bailarines/",
+        "playbackStatus": "article-only-no-verified-embed",
+        "note": "Se registra como referencia editorial. No se simula ni inserta un reproductor porque la página no ofrece un enlace de reproducción oficial verificable."
+      }
+    ],
+    "pending": {
+      "status": "awaiting-verifiable-embeds",
+      "message": "No se incorporarán más videos hasta verificar fuente institucional, identidad de la festividad y permiso de inserción."
+    }
+  },
+  "photography": {
+    "status": "verified-reused-selection",
+    "isCompleteRecord": false,
+    "items": [
+      {
+        "id": "morenada-gran-poder-2014",
+        "title": "Morenada, Gran Poder",
+        "author": "Carlillasa",
+        "year": 2014,
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Morenada,_Gran_Poder.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Carlillasa / Wikimedia Commons / CC BY-SA 4.0",
+        "media": {
+          "src960": "../assets/images/gran-poder/morenada-gran-poder-2014-960.webp",
+          "src1920": "../assets/images/gran-poder/morenada-gran-poder-2014-1920.webp",
+          "width": 1920,
+          "height": 1280,
+          "focalPoint": "54% 48%",
+          "alt": "Integrantes de una fraternidad de morenada bailando en la festividad del Gran Poder en La Paz"
+        }
+      },
+      {
+        "id": "caporales-gran-poder-2017",
+        "title": "Caporales en Gran Poder",
+        "author": "Cahuana Ordoño Ruddy",
+        "year": 2017,
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Danza_Caporales_2_en_Gran_Poder_La_Paz_2017.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Cahuana Ordoño Ruddy / Wikimedia Commons / CC BY-SA 4.0",
+        "media": {
+          "src960": "../assets/images/gran-poder/caporales-gran-poder-2017-960.webp",
+          "src1920": "../assets/images/gran-poder/caporales-gran-poder-2017-1920.webp",
+          "width": 1920,
+          "height": 1350,
+          "focalPoint": "52% 40%",
+          "alt": "Bailarines de caporales durante el Gran Poder de 2017 en La Paz"
+        }
+      },
+      {
+        "id": "mujeres-percusionistas-gran-poder-2023",
+        "title": "Mujeres percusionistas",
+        "author": "Carlillasa",
+        "year": 2023,
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mujeres_percusionistas_en_Gran_Poder.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Carlillasa / Wikimedia Commons / CC BY-SA 4.0",
+        "media": {
+          "src960": "../assets/images/gran-poder/mujeres-percusionistas-gran-poder-2023-960.webp",
+          "src1920": "../assets/images/gran-poder/mujeres-percusionistas-gran-poder-2023-1920.webp",
+          "width": 1920,
+          "height": 1290,
+          "focalPoint": "50% 48%",
+          "alt": "Mujeres percusionistas participan en la entrada del Gran Poder de 2023"
+        }
+      },
+      {
+        "id": "platilleros-gran-poder-2023",
+        "title": "Platilleros en Gran Poder",
+        "author": "Carlillasa",
+        "year": 2023,
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Platilleros_en_Gran_Poder.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Carlillasa / Wikimedia Commons / CC BY-SA 4.0",
+        "media": {
+          "src960": "../assets/images/gran-poder/platilleros-gran-poder-2023-960.webp",
+          "src1920": "../assets/images/gran-poder/platilleros-gran-poder-2023-1920.webp",
+          "width": 3024,
+          "height": 1944,
+          "focalPoint": "50% 42%",
+          "alt": "Platilleros durante la Festividad del Gran Poder de 2023"
+        }
+      },
+      {
+        "id": "diablada-eucaliptus-gran-poder-2015",
+        "title": "Diablada Eucaliptus",
+        "author": "Eucas",
+        "year": 2015,
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fraternidad_Diablada_Eucaliptus_La_Paz_del_Gran_Poder.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Eucas / Wikimedia Commons / CC BY-SA 4.0",
+        "media": {
+          "src960": "../assets/images/danzas/diablada-eucaliptus-gran-poder-2015-960.webp",
+          "src1920": "../assets/images/danzas/diablada-eucaliptus-gran-poder-2015-1920.webp",
+          "width": 1920,
+          "height": 1280,
+          "focalPoint": "50% 54%",
+          "alt": "Personajes de la Fraternidad Diablada Eucaliptus en la entrada del Gran Poder de 2015"
+        }
+      },
+      {
+        "id": "tinku-gran-poder-2024",
+        "title": "Vestimenta de bailarina de Tinku",
+        "author": "Manny Pardo",
+        "year": 2024,
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vestimenta_de_bailarina_de_Tinku_en_la_entrada_del_Gran_Poder.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Manny Pardo / Wikimedia Commons / CC BY-SA 4.0",
+        "media": {
+          "src960": "../assets/images/danzas/tinku-gran-poder-2024-960.webp",
+          "src1920": "../assets/images/danzas/tinku-gran-poder-2024-1920.webp",
+          "width": 1920,
+          "height": 2880,
+          "focalPoint": "50% 42%",
+          "alt": "Bailarina de Tinku con vestimenta bordada durante la festividad del Gran Poder de 2024"
+        }
+      },
+      {
+        "id": "cholas-gran-poder-2014",
+        "title": "Cholas en el Gran Poder",
+        "author": "Carlillasa",
+        "year": 2014,
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cholas_en_el_Gran_Poder.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Carlillasa / Wikimedia Commons / CC BY-SA 4.0",
+        "media": {
+          "src960": "../assets/images/gran-poder/cholas-gran-poder-2014-960.webp",
+          "src1920": "../assets/images/gran-poder/cholas-gran-poder-2014-1920.webp",
+          "width": 1920,
+          "height": 1280,
+          "focalPoint": "50% 47%",
+          "alt": "Mujeres con vestimenta de chola durante la festividad del Gran Poder en La Paz"
+        }
+      },
+      {
+        "id": "bailarinas-pujllay-2023",
+        "title": "Bailarinas de pujllay en la Entrada",
+        "author": "Carlillasa",
+        "dateCreated": "2023-06-03",
+        "year": 2023,
+        "caption": "Bailarinas de pujllay durante la Entrada del Gran Poder de 2023 en la avenida Max Paredes.",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bailarinas_de_pujllay.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Carlillasa / Wikimedia Commons / CC BY-SA 4.0 · versión WebP redimensionada",
+        "verificationStatus": "verified-license",
+        "permissionStatus": "reusable-with-attribution-sharealike",
+        "consentStatus": "not-documented",
+        "media": {
+          "src960": "../assets/images/gran-poder/bailarinas-pujllay-2023-960.webp",
+          "src1920": "../assets/images/gran-poder/bailarinas-pujllay-2023-1920.webp",
+          "width": 3592,
+          "height": 2600,
+          "src1920Width": 1920,
+          "focalPoint": "50% 50%",
+          "alt": "Bailarinas de pujllay durante la Entrada del Gran Poder de 2023 en la avenida Max Paredes"
+        }
+      },
+      {
+        "id": "capa-inca-gran-poder-2023",
+        "title": "Detalle de la capa de un inca",
+        "author": "Carlillasa",
+        "dateCreated": "2023-06-03",
+        "year": 2023,
+        "caption": "Detalle de la capa de un inca fotografiada durante el Gran Poder de 2023.",
+        "source": "Wikimedia Commons",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Detalle_de_la_capa_de_un_inca%2C_Gran_Poder.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Carlillasa / Wikimedia Commons / CC BY-SA 4.0 · versión WebP redimensionada",
+        "verificationStatus": "verified-license",
+        "permissionStatus": "reusable-with-attribution-sharealike",
+        "consentStatus": "not-documented",
+        "media": {
+          "src960": "../assets/images/vestimenta/capa-inca-gran-poder-2023-960.webp",
+          "src1920": "../assets/images/vestimenta/capa-inca-gran-poder-2023-1920.webp",
+          "width": 1776,
+          "height": 2669,
+          "src1920Width": 1776,
+          "focalPoint": "50% 50%",
+          "alt": "Detalle de la capa de un inca fotografiada durante el Gran Poder de 2023"
+        }
+      }
+    ]
+  },
+  "interviews": {
+    "status": "pending-authorized-material",
+    "items": [],
+    "requirements": [
+      "Consentimiento expreso para publicación y reproducción web",
+      "Identificación de la persona, rol y contexto de la declaración",
+      "Fuente original y fecha de registro",
+      "Transcripción y texto alternativo o subtítulos revisados"
+    ]
+  }
+}
