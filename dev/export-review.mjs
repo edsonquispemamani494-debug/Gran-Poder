@@ -110,6 +110,12 @@ for (const path of [...images]) {
   if (path.includes("imagen-senor-gran-poder-2010")) throw new Error(`Fotografía excluida referida: ${path}`);
   if (path.endsWith("-960.webp")) images.add(path.replace("-960.webp","-480.webp"));
 }
+const photoRegistry = JSON.parse(await readFile(join(root, "data/photo-credits.json"), "utf8"));
+for (const photo of photoRegistry.photos) {
+  if (photo.status === "verified-and-integrated" && photo.placements.includes("Mapa del recorrido")) {
+    for (const path of photo.localFiles) images.add(path);
+  }
+}
 for (const path of images) await copyToOutput(path);
 
 async function copyDirectory(path) {

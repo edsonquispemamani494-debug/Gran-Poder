@@ -6,23 +6,22 @@
     <meta name="robots" content="noindex, nofollow">
     <meta name="description" content="Explora la historia, las danzas, los oficios y la memoria de la Festividad del Señor Jesús del Gran Poder en La Paz.">
     <title>Gran Poder - Más allá de la entrada</title>
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Festividad del Señor Jesús del Gran Poder">
-    <meta property="og:locale" content="es_BO">
-    <meta property="og:title" content="Gran Poder - Más allá de la entrada">
-    <meta property="og:description" content="Explora la historia, las danzas, los oficios y la memoria de la Festividad del Señor Jesús del Gran Poder en La Paz.">
     <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
     <link rel="preload" as="image" type="image/webp" media="(max-width: 767px)" imagesrcset="assets/images/gran-poder/morenada-gran-poder-2014-480-inicio.webp 480w, assets/images/gran-poder/morenada-gran-poder-2014-768-inicio.webp 768w" imagesizes="100vw" fetchpriority="high">
     <link rel="preload" as="image" type="image/webp" media="(min-width: 768px)" imagesrcset="assets/images/gran-poder/morenada-gran-poder-2014-480.webp 480w, assets/images/gran-poder/morenada-gran-poder-2014-960.webp 960w, assets/images/gran-poder/morenada-gran-poder-2014-1920.webp 1920w" imagesizes="100vw" fetchpriority="high">
+    <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
     <link rel="stylesheet" href="css/fonts.css">
     <link rel="stylesheet" href="css/tokens.css">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/components.css">
     <link rel="stylesheet" href="css/pages/home.css">
-    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/responsive.css">     
     <link rel="stylesheet" href="css/finish.css">
     <link rel="stylesheet" href="css/editorial-hero.css">
     <link rel="stylesheet" href="css/pages/home-editorial.css">
+    <link rel="stylesheet" href="css/route-explorer.css">
+    <script src="assets/vendor/leaflet/leaflet.js" defer></script>
+    <script type="module" src="js/pages/home-route.js"></script>
     <script type="module" src="js/main.js"></script>
     <script type="module" src="js/pages/home.js"></script>
   </head>
@@ -31,12 +30,9 @@
 
     <header class="site-header home-header" data-site-header>
       <div class="site-header__inner container">
-        <a class="brand brand--temporary" href="#top">
-          <span class="brand__mark" aria-hidden="true">GP</span>
+        <a class="brand" href="#top">
           <span class="brand__text">
             <strong>Gran Poder</strong>
-            <small class="brand__location">La Paz - Bolivia</small>
-            <span class="brand__status">Identidad temporal</span>
           </span>
         </a>
 
@@ -250,20 +246,21 @@
               </div>
               <span class="status-chip">Archivo 2026</span>
             </div>
-            <figure class="home-route-preview">
-              <svg viewBox="0 0 380 130" aria-hidden="true" focusable="false">
-                <path class="home-route-preview__segment" d="M35 28 47 28 62 29 77 30 84 32 96 34 110 32 125 29 138 30 156 32"/>
-                <g><circle cx="35" cy="28" r="12"/><text x="35" y="28">1</text></g>
-                <g><circle cx="156" cy="32" r="12"/><text x="156" y="32">2</text></g>
-                <g><circle cx="205" cy="96" r="12"/><text x="205" y="96">3</text></g>
-                <g><circle cx="345" cy="102" r="12"/><text x="345" y="102">4</text></g>
-              </svg>
+            <figure class="home-route-preview" data-home-route="2026">
+              <div class="route-explorer__map home-route-preview__map" data-home-map role="region" aria-label="Mapa de puntos del recorrido de 2026" tabindex="0" hidden></div>
               <figcaption>
                 <strong>Referencias del recorrido 2026</strong>
-                <ol><li>Cementerio General</li><li>Garita de Lima</li><li>Santuario del Gran Poder</li><li>Av. Simón Bolívar</li></ol>
-                <small>La línea punteada indica el tramo orientativo documentado.</small>
+                <small>La línea continua marca el tramo cotejado. Los tramos punteados indican conexiones orientativas.</small>
+                <details class="route-explorer__directory">
+                  <summary>Ver los 19 puntos</summary>
+                  <ol class="route-explorer__points"><li>Inicio · Cementerio General</li><li>Garita de Lima</li><li>Max Paredes</li><li>Buenos Aires</li><li>Pedro de la Gasca</li><li>Los Andes</li><li>Antonio Gallardo</li><li>Santuario del Gran Poder</li><li>Plaza Gran Poder</li><li>Sagárnaga</li><li>Illampu</li><li>Plaza Eguino</li><li>Pando</li><li>Montes</li><li>Pérez Velasco</li><li>Mariscal Santa Cruz</li><li>Camacho</li><li>Simón Bolívar</li><li>Final · calle Argandoña</li></ol>
+                </details>
               </figcaption>
-              <a class="button button--secondary" href="pages/recorrido.html#recorrido">Abrir mapa interactivo <span aria-hidden="true">→</span></a>
+              <div class="home-route-preview__actions">
+                <button type="button" class="button button--primary" data-follow-route aria-haspopup="dialog" hidden>Seguir recorrido</button>
+                <a class="button button--secondary" href="pages/recorrido.html#recorrido">Abrir mapa interactivo <span aria-hidden="true">→</span></a>
+                <button type="button" class="button button--outline" data-home-map-reset hidden>Recentrar</button>
+              </div>
             </figure>
             <a class="home-category home-category--carmin home-category--route" href="pages/recorrido.html">
               <span class="home-category__media" style="--media-position: 50% 42%;"><picture><source srcset="assets/images/gran-poder/platilleros-gran-poder-2023-480.webp 480w, assets/images/gran-poder/platilleros-gran-poder-2023-960.webp 960w, assets/images/gran-poder/platilleros-gran-poder-2023-1920.webp 1920w" sizes="220px" type="image/webp"><img src="assets/images/gran-poder/platilleros-gran-poder-2023-960.webp" width="1920" height="1975" alt="Músicos platilleros avanzan por la avenida Max Paredes durante el Gran Poder de 2023" loading="lazy" decoding="async"></picture><span class="photo-credit">Carlillasa · CC BY-SA 4.0</span></span>
@@ -304,8 +301,7 @@
     <footer class="site-footer home-footer" id="footer">
       <div class="site-footer__inner container">
         <div class="footer-brand">
-          <span class="brand__mark" aria-hidden="true">GP</span>
-          <div><strong>Gran Poder</strong><small>Identidad temporal - La Paz, Bolivia</small></div>
+          <div><strong>Gran Poder</strong></div>
         </div>
         <div class="footer-group home-footer__group">
           <h2>El Gran Poder</h2>

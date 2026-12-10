@@ -14,9 +14,12 @@ const closeViewer = document.querySelector("[data-viewer-close]");
 const previousViewer = document.querySelector("[data-viewer-prev]");
 const nextViewer = document.querySelector("[data-viewer-next]");
 const loadMore = document.querySelector("[data-memory-more]");
+const comparison = document.querySelector("[data-memory-comparison]");
 
 let photos = [];
 let filteredPhotos = [];
+let comparisonPhotos = [];
+let viewerPhotos = [];
 let selectedYear = "all";
 let query = "";
 let viewerIndex = 0;
@@ -79,15 +82,32 @@ const resetFilters = ({ focusSearch = false } = {}) => {
   if (focusSearch) searchInput?.focus();
 };
 
-const renderViewer = () => {
-  const photo = filteredPhotos[viewerIndex];
-  if (!photo || !dialogContent) return;
-  dialogContent.innerHTML = `<div class="memory-viewer__layout"><figure class="memory-viewer__media">${createPicture(photo, "(min-width:768px) 58vw, 100vw", "eager")}<figcaption>${escapeHtml(photo.credit)}</figcaption></figure><div class="memory-viewer__content"><p class="eyebrow">Registro ${viewerIndex + 1} de ${filteredPhotos.length} · ${photo.year}</p><h2 id="memory-viewer-title">${escapeHtml(photo.title)}</h2><p class="memory-viewer__caption">${escapeHtml(photo.caption)}</p><dl class="memory-viewer__facts"><div><dt>Autoría</dt><dd>${escapeHtml(photo.author)}</dd></div><div><dt>Fecha documentada</dt><dd>${escapeHtml(photo.dateCreated)}</dd></div><div><dt>Fuente</dt><dd>${escapeHtml(photo.source)}</dd></div><div><dt>Licencia</dt><dd>${escapeHtml(photo.license)}</dd></div><div><dt>Estado</dt><dd>Autoría y licencia verificadas; consentimiento de personas retratadas no documentado</dd></div></dl><div class="memory-viewer__links"><a class="button button--secondary" href="${escapeHtml(photo.sourceUrl)}" target="_blank" rel="noreferrer">Fuente original <span aria-hidden="true">↗</span></a><a class="button button--outline" href="${escapeHtml(photo.licenseUrl)}" target="_blank" rel="noreferrer">Consultar licencia <span aria-hidden="true">↗</span></a></div></div></div>`;
-  previousViewer.disabled = filteredPhotos.length < 2;
-  nextViewer.disabled = filteredPhotos.length < 2;
+const renderComparison = (photoIds) => {
+  if (!comparison) return;
+  comparisonPhotos = photoIds.map((id) => photos.find((photo) => photo.id === id)).filter(Boolean);
+  comparison.innerHTML = comparisonPhotos.map((photo, index) => `
+    <figure class="memory-comparison__figure">
+      <button type="button" data-comparison-viewer="${index}" aria-label="Ampliar ${escapeHtml(photo.title)} de ${photo.year}">
+        ${createPicture(photo, "(min-width:768px) 48vw, 92vw")}
+      </button>
+      <figcaption>
+        <strong>${photo.year} · ${escapeHtml(photo.title)}</strong>
+        <span>${escapeHtml(photo.author)} · ${escapeHtml(photo.license)}</span>
+      </figcaption>
+    </figure>`).join("");
+  comparison.setAttribute("aria-busy", "false");
 };
 
-const openViewer = (index, trigger) => {
+const renderViewer = () => {
+  const photo = viewerPhotos[viewerIndex];
+  if (!photo || !dialogContent) return;
+  dialogContent.innerHTML = `<div class="memory-viewer__layout"><figure class="memory-viewer__media">${createPicture(photo, "(min-width:768px) 58vw, 100vw", "eager")}<figcaption>${escapeHtml(photo.credit)}</figcaption></figure><div class="memory-viewer__content"><p class="eyebrow">Registro ${viewerIndex + 1} de ${viewerPhotos.length} · ${photo.year}</p><h2 id="memory-viewer-title">${escapeHtml(photo.title)}</h2><p class="memory-viewer__caption">${escapeHtml(photo.caption)}</p><dl class="memory-viewer__facts"><div><dt>Autoría</dt><dd>${escapeHtml(photo.author)}</dd></div><div><dt>Fecha documentada</dt><dd>${escapeHtml(photo.dateCreated)}</dd></div><div><dt>Fuente</dt><dd>${escapeHtml(photo.source)}</dd></div><div><dt>Licencia</dt><dd>${escapeHtml(photo.license)}</dd></div><div><dt>Estado</dt><dd>Autoría y licencia verificadas; consentimiento de personas retratadas no documentado</dd></div></dl><div class="memory-viewer__links"><a class="button button--secondary" href="${escapeHtml(photo.sourceUrl)}" target="_blank" rel="noreferrer">Fuente original <span aria-hidden="true">↗</span></a><a class="button button--outline" href="${escapeHtml(photo.licenseUrl)}" target="_blank" rel="noreferrer">Consultar licencia <span aria-hidden="true">↗</span></a></div></div></div>`;
+  previousViewer.disabled = viewerPhotos.length < 2;
+  nextViewer.disabled = viewerPhotos.length < 2;
+};
+
+const openViewer = (index, trigger, collection = filteredPhotos) => {
+  viewerPhotos = collection;
   viewerIndex = index;
   returnFocus = trigger;
   renderViewer();
@@ -97,8 +117,8 @@ const openViewer = (index, trigger) => {
 };
 
 const moveViewer = (direction) => {
-  if (filteredPhotos.length < 2) return;
-  viewerIndex = (viewerIndex + direction + filteredPhotos.length) % filteredPhotos.length;
+  if (viewerPhotos.length < 2) return;
+  viewerIndex = (viewerIndex + direction + viewerPhotos.length) % viewerPhotos.length;
   renderViewer();
 };
 
@@ -128,12 +148,14 @@ async function loadArchive() {
     visibleCount = Math.max(visibleCount, photoIndex + 1);
     renderFilters();
     renderArchive();
+    renderComparison(data.comparisons?.items?.[0]?.photoIds ?? []);
     if (photoIndex >= 0) grid.querySelector(`[data-open-viewer="${photoIndex}"]`)?.scrollIntoView({block:"center"});
   } catch (error) {
     grid.setAttribute("aria-busy", "false");
     grid.hidden = true;
     emptyState.hidden = false;
     resultsStatus.textContent = "No fue posible cargar el archivo fotográfico.";
+    comparison?.setAttribute("aria-busy", "false");
     console.error("No se pudo cargar Memoria", error);
   }
 }
@@ -165,6 +187,10 @@ loadMore?.addEventListener("click", () => {
 clearFilters?.addEventListener("click", () => resetFilters({ focusSearch: true }));
 emptyReset?.addEventListener("click", () => resetFilters({ focusSearch: true }));
 grid?.addEventListener("click", (event) => { const trigger = event.target.closest("[data-open-viewer]"); if (trigger) openViewer(Number(trigger.dataset.openViewer), trigger); });
+comparison?.addEventListener("click", (event) => {
+  const trigger = event.target.closest("[data-comparison-viewer]");
+  if (trigger) openViewer(Number(trigger.dataset.comparisonViewer), trigger, comparisonPhotos);
+});
 previousViewer?.addEventListener("click", () => moveViewer(-1));
 nextViewer?.addEventListener("click", () => moveViewer(1));
 closeViewer?.addEventListener("click", () => dialog.close());

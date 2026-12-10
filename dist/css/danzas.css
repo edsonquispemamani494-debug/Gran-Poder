@@ -2078,6 +2078,13 @@ code {
 
 /* css/finish.css */
 /* Acabado editorial compartido. Los colores y tipos proceden de tokens.css. */
+:root {
+  --weave-image: url("../assets/icons/teidos.png");
+  --weave-aspect: 350 / 345;
+  --weave-size: 438.857% 296.812%;
+  --weave-position: 4.047% 8.837%;
+}
+
 .site-header[data-site-header] {
   background: #2c104e;
   box-shadow: inset 0 -1px rgb(248 237 223 / 22%);
@@ -2089,12 +2096,31 @@ code {
 }
 
 .site-header[data-site-header]::after {
-  inset: 0 0 0 auto;
-  width: 13rem;
-  height: 100%;
-  background: url("../assets/icons/tejido.svg") right center / 9rem auto no-repeat;
-  opacity: .2;
+  inset: 0 .55rem 0 auto;
+  width: 3.5rem;
+  height: auto;
+  margin-block: auto;
+  aspect-ratio: var(--weave-aspect);
+  background: var(--weave-image) var(--weave-position) / var(--weave-size) no-repeat;
+  opacity: .32;
   pointer-events: none;
+}
+
+main .weave-section { position: relative; }
+
+.weave-section__motif {
+  position: absolute;
+  inset: .65rem .75rem auto auto;
+  width: clamp(2.75rem, 6vw, 5.75rem);
+  aspect-ratio: var(--weave-aspect);
+  background: var(--weave-image) var(--weave-position) / var(--weave-size) no-repeat;
+  opacity: .24;
+  pointer-events: none;
+}
+
+.site-footer > .weave-section__motif {
+  inset-block-start: .9rem;
+  opacity: .4;
 }
 
 .site-header :is(.brand__text strong, .brand__text small, .nav-list a) { color: #fff; }
@@ -2102,6 +2128,13 @@ code {
 .site-header .nav-list a:hover { background: rgb(255 255 255 / 12%); color: #fff; }
 .site-header .nav-list a::after { background: var(--color-magenta-andino); }
 .site-header .header-actions .icon-button { border-color: rgb(255 255 255 / 65%); color: #fff; }
+
+/* Conserva el alto de la fila de marca del pie. */
+.footer-brand { min-block-size: 3rem; }
+
+@media (max-width: 430px) {
+  .footer-brand { min-block-size: 2.65rem; }
+}
 
 .site-footer::before {
   height: .3rem;

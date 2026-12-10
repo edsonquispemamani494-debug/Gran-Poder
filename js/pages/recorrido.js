@@ -1,5 +1,6 @@
 import { initMobileMenu } from "../navigation.js";
 import { dateOnlyEdition } from "../edition-date.js";
+import { addLocalRoads, addRouteControls, createRouteExplorer, loadRoutePhotoCredits } from "../route-explorer.js";
 
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const mapElement = document.querySelector("#route-map");
@@ -16,11 +17,11 @@ const agendaCount = document.querySelector("[data-agenda-count]");
 const agendaResults = document.querySelector("[data-agenda-results]");
 let documentaryData = null;
 let map = null;
-let historicalLayer = null;
+let explorer = null;
+let photos = [];
 let tileLayer = null;
 let tileLoaded = false;
 let tileErrors = 0;
-let pointMarkers = [];
 let localRoads = null;
 
 const escapeHtml = (value = "") => String(value).replace(/[&<>'"]/g, (character) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "'": "&#39;", '"': "&quot;" }[character]));
@@ -43,52 +44,7 @@ const drawHistory = () => {
     ? `${route.edition} · ${points.length} puntos para explorar`
     : `${route?.edition ?? ""} · itinerario textual disponible`;
   historyList?.querySelectorAll("details").forEach(details => { details.open = details.dataset.edition === routeEdition?.value; });
-  routePoints.hidden = points.length === 0;
-  if (routePoints.dataset.edition !== routeEdition.value) {
-    routePoints.dataset.edition = routeEdition.value;
-    routePoints.replaceChildren(...points.map(({ label }, index) => {
-      const item = document.createElement("li");
-      const button = document.createElement("button");
-      button.type = "button";
-      button.dataset.mapPoint = index;
-      button.append(Object.assign(document.createElement("span"), { textContent: index + 1 }), label);
-      button.firstChild.setAttribute("aria-hidden", "true");
-      item.append(button);
-      return item;
-    }));
-  }
-  if (!map || !historicalLayer) return;
-  historicalLayer.clearLayers();
-  const segments = (route?.mappedSegments ?? []).filter(segment => segment.status === "orientative-verified-segment");
-  const colors = getComputedStyle(mapElement);
-  const lineColor = colors.getPropertyValue("--color-violeta-intenso").trim();
-  for (const segment of segments) {
-    window.L.polyline(segment.coordinates, { color: "#fff", weight: 9, interactive: false }).addTo(historicalLayer);
-    window.L.polyline(segment.coordinates, { color: lineColor, weight: 5, dashArray: "8 6", interactive: false }).addTo(historicalLayer);
-  }
-  pointMarkers = points.map((point, index) => {
-    const popup = document.createElement("div");
-    const title = Object.assign(document.createElement("strong"), { textContent: point.label });
-    const link = document.createElement("a");
-    link.href = point.source;
-    link.textContent = "Referencia en OpenStreetMap";
-    popup.append(title, document.createElement("br"), point.note, document.createElement("br"), link);
-    const icon = window.L.divIcon({
-      className: "route-map-pin", html: String(index + 1), iconSize: [36, 36], iconAnchor: [18, 18], popupAnchor: [0, -20]
-    });
-    const marker = window.L.marker(point.coordinates, { icon, title: point.label })
-      .bindPopup(popup, { maxWidth: 240, autoPanPadding: [12, 12] }).addTo(historicalLayer);
-    marker.getElement().setAttribute("aria-label", point.label);
-    return marker;
-  });
-  mapElement.dataset.markerLayers = String(points.length);
-  mapElement.dataset.routeLayers = String(segments.length);
-  if (points.length >= 2) map.fitBounds(points.map(point=>point.coordinates), {padding:[36,36],maxZoom:15,animate:false});
-  else if (points.length === 1) map.setView(points[0].coordinates,15,{animate:false});
-  else {
-    const {latitude,longitude,zoom} = documentaryData.map.viewport;
-    map.setView([latitude,longitude],zoom,{animate:false});
-  }
+  explorer?.show(route, documentaryData.map.viewport);
 };
 
 const renderAgenda = () => {
@@ -190,19 +146,7 @@ const showFallbackMap = () => {
 
 const loadLocalRoads = async () => {
   try {
-    const response = await fetch(new URL("../../data/calles-la-paz.geojson", import.meta.url));
-    if (!response.ok || tileLoaded) return;
-    const data = await response.json();
-    if (tileLoaded) return;
-    map.createPane("localRoads").style.zIndex = "220";
-    localRoads = window.L.geoJSON(data, {
-      pane: "localRoads", interactive: false,
-      style: ({ properties }) => ({
-        color: properties.major ? "#8d8197" : "#b9adb8",
-        weight: properties.major ? 2.5 : 1.25,
-        opacity: .9
-      })
-    }).addTo(map);
+    localRoads = await addLocalRoads(map, () => !tileLoaded);
     showFallbackMap();
   } catch {
     // Los puntos y el itinerario textual funcionan aunque falte la base local.
@@ -216,11 +160,11 @@ const initMap = () => {
   }
   const { latitude, longitude, zoom } = documentaryData.map.viewport;
   map = window.L.map(mapElement, {
-    center: [latitude, longitude], zoom, minZoom: 10, maxZoom: 18, zoomControl: true,
+    center: [latitude, longitude], zoom, minZoom: 10, maxZoom: 18, zoomControl: false,
     keyboard: true, scrollWheelZoom: false, fadeAnimation: !reducedMotion.matches, zoomAnimation: !reducedMotion.matches
   });
-  map.attributionControl.addAttribution(`<a href="${documentaryData.map.attributionUrl}" target="_blank" rel="noreferrer">${documentaryData.map.attribution}</a>`);
-  historicalLayer = window.L.layerGroup().addTo(map);
+  addRouteControls(map, documentaryData.map);
+  explorer = createRouteExplorer(map, routePoints, photos, document.querySelector("[data-follow-route]"));
   tileLayer = window.L.tileLayer(documentaryData.map.tileUrl, {
     maxZoom: 19
   });
@@ -288,7 +232,8 @@ const initTopicNavigation = () => {
 
 async function loadData() {
   try {
-    const response = await fetch("../data/recorrido-agenda.json");
+    const [response, credits] = await Promise.all([fetch("../data/recorrido-agenda.json"), loadRoutePhotoCredits()]);
+    photos = credits;
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     documentaryData = await response.json();
     renderHistory();
@@ -326,32 +271,13 @@ initTopicNavigation();
 applyMotion();
 loadData();
 
-routePoints?.addEventListener("click", (event) => {
-  const button = event.target.closest("[data-map-point]");
-  if (!button || !documentaryData) return;
-  if (!map) initMap();
-  const marker = pointMarkers[Number(button.dataset.mapPoint)];
-  if (!marker) return;
-  map.setView(marker.getLatLng(), Math.max(map.getZoom(), 15), { animate: false });
-  mapElement.scrollIntoView({ block: "nearest" });
-  marker.openPopup();
-  const popup = marker.getPopup().getElement();
-  if (popup) {
-    popup.tabIndex = -1;
-    popup.focus({ preventScroll: true });
-    marker.once("popupclose", () => {
-      if (document.activeElement === document.body) button.focus({ preventScroll: true });
-    });
-  }
-});
-
 document.querySelector("[data-reset-map]")?.addEventListener("click", () => {
   if (!documentaryData) return;
   if (!map) initMap();
   if (!map) return;
   map.invalidateSize({ animate: false });
-  drawHistory();
-  mapElement?.focus();
+  explorer.fit(documentaryData.map.viewport);
+  mapElement.focus({ preventScroll: true });
 });
 document.querySelector("[data-focus-agenda]")?.addEventListener("click", () => {
   document.querySelector("#agenda")?.scrollIntoView({ behavior: reducedMotion.matches ? "auto" : "smooth" });

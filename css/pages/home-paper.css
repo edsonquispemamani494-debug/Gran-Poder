@@ -69,8 +69,8 @@
 .home-paper .home-hero .home-hero__inner::before {
   inset: auto auto 0 0;
   width: 7rem;
-  aspect-ratio: 1.6;
-  background: url("../../assets/icons/tejido.svg") left bottom / contain no-repeat;
+  aspect-ratio: var(--weave-aspect);
+  background: var(--weave-image) var(--weave-position) / var(--weave-size) no-repeat;
   filter: grayscale(1) sepia(1) hue-rotate(180deg) saturate(2);
   opacity: .55;
   pointer-events: none;

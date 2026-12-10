@@ -305,10 +305,59 @@
     ]
   },
   "interviews": {
-    "status": "pending-authorized-material",
-    "items": [],
+    "status": "curated-published-interviews",
+    "items": [
+      {
+        "id": "david-aruquipa-calvario",
+        "person": "David Aruquipa",
+        "role": "Investigador y gestor cultural",
+        "title": "El Gran Poder como espacio de resistencia",
+        "publisher": "Calvario Podcast · canal Lunangel",
+        "publishedAt": "2026",
+        "type": "Videopódcast",
+        "summary": "En esta conversación, Aruquipa aborda la historia de la festividad y la figura de la China Morena como parte de su memoria cultural.",
+        "sourceUrl": "https://www.youtube.com/watch?v=xkaYbDRuW3A",
+        "youtubeId": "xkaYbDRuW3A",
+        "embedStatus": "verified-official-player",
+        "embedCheckedAt": "2026-12-01"
+      },
+      {
+        "id": "franco-de-la-cuenca-red-uno",
+        "person": "Franco de la Cuenca",
+        "role": "Bailarín de Incas Raymis, bloque Inti",
+        "title": "Bailar Incas en la Entrada",
+        "publisher": "Red Uno · El Mañanero",
+        "publishedAt": "2022-10-14",
+        "type": "Entrevista en video",
+        "summary": "De la Cuenca relata su primera participación en la Entrada y cómo se difundió en redes su baile con el bloque Inti.",
+        "sourceUrl": "https://www.reduno.com.bo/programa/video-franco-de-la-cuenca-bailo-incas-en-el-mananero--20221014221052"
+      },
+      {
+        "id": "hermanos-cardozo-mediabol",
+        "person": "Rodrigo y Miguel Cardozo",
+        "role": "Pasantes de Los Catedráticos en 2024",
+        "title": "Asumir el compromiso de una fraternidad",
+        "publisher": "Mediabol · Festbol",
+        "publishedAt": "2024-01-26",
+        "type": "Entrevista escrita",
+        "summary": "Los hermanos, oriundos de Tupiza, explican qué significa asumir el cargo de pasantes y cómo se encuentran distintas tradiciones en su fraternidad.",
+        "sourceUrl": "https://mediabol.pro/festbol/2024-01-26/morenada-los-catedraticos-integra-los-chichas-y-omasuyus"
+      },
+      {
+        "id": "ivan-vargas-el-pais",
+        "person": "Iván Vargas",
+        "role": "Artesano de matracas",
+        "title": "El oficio detrás del sonido de la morenada",
+        "publisher": "El País · América Futura",
+        "publishedAt": "2026-08-21",
+        "type": "Reportaje con entrevista",
+        "summary": "Vargas habla de los encargos de las fraternidades y de su trabajo con las matracas que marcan el compás de la morenada.",
+        "sourceUrl": "https://elpais.com/america-futura/2026-08-21/ivan-vargas-el-artesano-que-fabrica-el-sonido-de-la-fiesta-mas-grande-de-la-paz.html"
+      }
+    ],
+    "reuse": "Las publicaciones se consultan en su fuente original. El video verificable se inserta mediante el reproductor ofrecido por su canal.",
     "requirements": [
-      "Consentimiento expreso para publicación y reproducción web",
+      "Consentimiento expreso para grabaciones propias y republicación directa",
       "Identificación de la persona, rol y contexto de la declaración",
       "Fuente original y fecha de registro",
       "Transcripción y texto alternativo o subtítulos revisados"

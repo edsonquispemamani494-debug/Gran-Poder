@@ -36,7 +36,7 @@ El botón de búsqueda del header abre un diálogo accesible en las ocho vistas.
 
 ## Recorrido y Agenda
 
-Abrir `http://localhost:4173/pages/recorrido.html`. El mapa usa Leaflet local y teselas de OpenStreetMap. La edición de 2026 muestra referencias y un tramo orientativo con fuentes, junto con el itinerario textual.
+Abrir `http://localhost:4173/pages/recorrido.html`. El mapa de 2026 muestra 19 puntos consultables y un trazado reconstruido sobre calles de OpenStreetMap. La leyenda distingue el tramo cotejado de las conexiones orientativas. La misma base local sirve al mapa de Inicio.
 
 ## Memoria
 

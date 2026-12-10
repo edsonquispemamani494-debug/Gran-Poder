@@ -394,8 +394,15 @@
     ]
   },
   "comparisons": {
-    "status": "pending-verified-pairs",
-    "items": [],
+    "status": "documented-thematic-comparison",
+    "items": [
+      {
+        "id": "caporales-2017-2023",
+        "subject": "Caporales en la Entrada del Gran Poder",
+        "photoIds": ["caporales-gran-poder-2017", "trajes-caporal-gran-poder-2023"],
+        "historicReference": { "year": 1980, "title": "Danza de los Caporales", "source": "Archivo Stege", "url": "https://archivo.flaviadas.org/index.php/la-danza-de-los-caporales" }
+      }
+    ],
     "requirements": [
       "Mismo lugar, práctica o elemento",
       "Fecha verificable en ambas fotografías",

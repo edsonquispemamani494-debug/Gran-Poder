@@ -25,9 +25,8 @@
 
     <header class="site-header route-header" data-site-header>
       <div class="site-header__inner container">
-        <a class="brand brand--temporary" href="../index.html">
-          <span class="brand__mark" aria-hidden="true">GP</span>
-          <span class="brand__text"><strong>Gran Poder</strong><small class="brand__location">La Paz - Bolivia</small><span class="brand__status">Identidad temporal</span></span>
+        <a class="brand" href="../index.html">
+          <span class="brand__text"><strong>Gran Poder</strong></span>
         </a>
         <nav class="desktop-nav" aria-label="Navegación principal">
           <ul class="nav-list">
@@ -90,7 +89,7 @@
           <header class="route-section-heading" data-motion="reveal"><div><p class="eyebrow">Consulta cartográfica</p><h2 id="route-title">Recorridos por edición</h2></div><p>Elige una edición para consultar su itinerario, referencias y fuentes.</p></header>
           <div class="route-map-layout">
             <div class="route-map-shell" data-motion="reveal">
-              <div class="route-map" id="route-map" role="region" aria-label="Mapa interactivo de referencias históricas en La Paz" aria-describedby="map-description map-network-status" tabindex="0"></div>
+              <div class="route-map route-explorer__map" id="route-map" role="region" aria-label="Mapa interactivo de referencias históricas en La Paz" aria-describedby="map-description map-network-status" tabindex="0"></div>
               <p class="route-map__badge" id="map-network-status" role="status" aria-live="polite"><span aria-hidden="true">●</span> Conectando mapa base…</p>
               <div class="route-map__offline" hidden data-map-offline><strong>Mapa base sin conexión</strong><span>La alternativa textual permanece disponible debajo.</span></div>
             </div>
@@ -100,8 +99,12 @@
               <label for="route-edition">Edición del recorrido</label>
               <select id="route-edition" class="archive-control" data-route-edition></select>
               <p data-route-selection role="status">Cargando referencias…</p>
-              <ol class="route-map-points" data-map-points aria-label="Puntos del mapa" hidden></ol>
+              <details class="route-explorer__directory" hidden>
+                <summary>Ver los puntos</summary>
+                <ol class="route-explorer__points" data-map-points aria-label="Puntos del mapa"></ol>
+              </details>
               <p class="route-map-notice" data-map-notice>El recorrido de la próxima Entrada está por confirmar.</p>
+              <button class="button button--primary" type="button" data-follow-route aria-haspopup="dialog" hidden>Seguir recorrido</button>
               <button class="button button--secondary" type="button" data-reset-map>Recentrar mapa</button>
             </section>
           </div>
@@ -110,7 +113,7 @@
             <div><p class="eyebrow">Alternativa textual</p><h3 id="map-description">Itinerarios y fuentes</h3><p>El archivo reúne las calles documentadas por edición. Los puntos espaciales identifican lugares de referencia.</p></div>
             <div class="route-history" data-history-list aria-live="polite"><p>Cargando antecedentes documentales…</p></div>
           </div>
-          <div class="route-legend" role="group" aria-label="Leyenda del mapa"><span><i class="route-legend__base" aria-hidden="true"></i> Calles de OpenStreetMap</span><span><i class="route-legend__pin" aria-hidden="true"></i> Puntos históricos</span><span><i class="archive-legend-line" aria-hidden="true"></i> Tramo orientativo</span></div>
+          <div class="route-legend" role="group" aria-label="Leyenda del mapa"><span><i class="route-legend__base" aria-hidden="true"></i> Calles de OpenStreetMap</span><span><i class="route-legend__pin" aria-hidden="true"></i> Puntos históricos</span><span><i class="route-legend__verified" aria-hidden="true"></i> Tramo cotejado</span><span><i class="archive-legend-line" aria-hidden="true"></i> Trazado orientativo</span></div>
         </div>
       </section>
 
@@ -144,7 +147,7 @@
 
     <footer class="site-footer route-footer" id="footer">
       <div class="site-footer__inner container">
-        <div class="footer-brand"><span class="brand__mark" aria-hidden="true">GP</span><div><strong>Gran Poder</strong><small>Identidad temporal - La Paz, Bolivia</small></div></div>
+        <div class="footer-brand"><div><strong>Gran Poder</strong></div></div>
         <div class="footer-group"><h2>El Gran Poder</h2><ul><li><a href="gran-poder.html#historia">Historia</a></li><li><a href="gran-poder.html#fe-devocion">Fe y devoción</a></li><li><a href="gran-poder.html#patrimonio">Patrimonio cultural</a></li></ul></div>
         <div class="footer-group"><h2>La Festividad</h2><ul><li><a href="danzas.html">Danzas</a></li><li><a href="fraternidades.html">Fraternidades</a></li><li><a href="vestimenta.html">Vestimenta y Bordado</a></li><li><a href="#recorrido">Recorrido</a></li><li><a href="#agenda">Agenda</a></li><li><a href="memoria.html">Memoria</a></li><li><a href="multimedia.html">Multimedia</a></li></ul></div>
         <div class="footer-group"><h2>Información</h2><ul><li><a href="../data/recorrido-agenda.json">Datos y fuentes</a></li><li><a href="../data/photo-credits.json">Créditos fotográficos</a></li><li><span>Publicación bloqueada</span></li></ul></div>

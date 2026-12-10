@@ -1,3 +1,5 @@
+import { initWeaveMotifs } from "./weave-motifs.js";
+
 const focusableSelector = [
   "a[href]",
   "button:not([disabled])",
@@ -143,6 +145,7 @@ function initGlobalSearch() {
 }
 
 export function initMobileMenu() {
+  initWeaveMotifs();
   initStickyHeader();
   initGlobalSearch();
   const menu = document.querySelector("[data-mobile-menu]");

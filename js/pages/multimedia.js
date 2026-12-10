@@ -4,6 +4,7 @@ const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 const videoPlayer = document.querySelector("[data-video-player]");
 const videoList = document.querySelector("[data-video-list]");
 const videoDocumentation = document.querySelector("[data-video-documentation]");
+const interviewList = document.querySelector("[data-interview-list]");
 const galleryRail = document.querySelector("[data-gallery-rail]");
 const galleryStatus = document.querySelector("[data-gallery-status]");
 const galleryPrevious = document.querySelector("[data-gallery-prev]");
@@ -74,7 +75,7 @@ function renderVideo() {
   if (!video || !videoPlayer) return;
   videoPlayer.innerHTML = `
     <div class="video-player__poster" style="--media-position:${escapeHtml(video.poster.focalPoint)}">
-      ${picture(video.poster, "(min-width:1200px) 62vw, 100vw", "eager")}
+      ${picture(video.poster, "(min-width:768px) 54vw, 100vw", "lazy")}
       <div class="video-player__shade" aria-hidden="true"></div>
       <button class="video-player__load" type="button" data-load-video>
         <span class="video-player__play" aria-hidden="true">▶</span>
@@ -95,9 +96,42 @@ function loadOfficialPlayer() {
   videoPlayer.querySelector("iframe")?.focus();
 }
 
+function renderInterviews(entries) {
+  if (!interviewList) return;
+  if (entries.length) {
+    interviewList.innerHTML = entries.map((entry) => {
+      const canEmbed = entry.embedStatus === "verified-official-player" && /^[A-Za-z0-9_-]{11}$/.test(entry.youtubeId);
+      return `
+        <article class="interview-record">
+          <p class="eyebrow">${escapeHtml(entry.type)} · ${escapeHtml(entry.publishedAt.slice(0, 4))}</p>
+          <h3>${escapeHtml(entry.title)}</h3>
+          <p class="interview-record__identity"><strong>${escapeHtml(entry.person)}</strong> · ${escapeHtml(entry.role)}</p>
+          <p>${escapeHtml(entry.summary)}</p>
+          ${canEmbed ? `<div class="interview-record__player" data-interview-player><button class="button button--secondary" type="button" data-interview-video="${entry.youtubeId}"><span aria-hidden="true">▶</span> Reproducir entrevista</button></div>` : ""}
+          <a href="${escapeHtml(entry.sourceUrl)}" target="_blank" rel="noreferrer">Abrir en ${escapeHtml(entry.publisher)} <span aria-hidden="true">↗</span></a>
+        </article>`;
+    }).join("");
+  }
+  interviewList.setAttribute("aria-busy", "false");
+}
+
 function renderGallery() {
   if (!galleryRail) return;
-  galleryRail.innerHTML = photos.map((photo, index) => `<article class="multimedia-photo" style="--media-position:${escapeHtml(photo.media.focalPoint)}" data-motion="reveal"><button type="button" data-open-viewer="${index}" aria-label="Ampliar ${escapeHtml(photo.title)}">${picture(photo.media, "(min-width:1200px) 27vw, (min-width:768px) 44vw, 82vw")}<span class="multimedia-photo__veil" aria-hidden="true"></span><span class="multimedia-photo__body"><span class="multimedia-photo__year">${photo.year}</span><strong>${escapeHtml(photo.title)}</strong><small>${escapeHtml(photo.author)} · ${escapeHtml(photo.license)}</small></span><span class="multimedia-photo__open" aria-hidden="true">＋</span></button></article>`).join("");
+  galleryRail.innerHTML = photos.map((photo, index) => `
+    <article class="multimedia-photo" style="--media-position:${escapeHtml(photo.media.focalPoint)}" data-motion="reveal">
+      <button type="button" data-open-viewer="${index}" aria-label="Ampliar ${escapeHtml(photo.title)}">
+        <span class="multimedia-photo__media">
+          ${picture(photo.media, "(min-width:1024px) 25vw, (min-width:768px) 33vw, 50vw")}
+          <span class="multimedia-photo__veil" aria-hidden="true"></span>
+          <span class="multimedia-photo__open" aria-hidden="true">＋</span>
+        </span>
+        <span class="multimedia-photo__body">
+          <span class="multimedia-photo__year">${photo.year}</span>
+          <strong>${escapeHtml(photo.title)}</strong>
+          <small>${escapeHtml(photo.author)} · ${escapeHtml(photo.license)}</small>
+        </span>
+      </button>
+    </article>`).join("");
   galleryRail.setAttribute("aria-busy", "false");
   galleryStatus.textContent = `${photos.length} fotografías verificadas en la galería destacada`;
   applyMotion();
@@ -106,7 +140,8 @@ function renderGallery() {
 function galleryStep(direction) {
   if (!galleryRail) return;
   const card = galleryRail.querySelector(".multimedia-photo");
-  const distance = card ? card.getBoundingClientRect().width + 24 : galleryRail.clientWidth * 0.8;
+  const gap = Number.parseFloat(getComputedStyle(galleryRail).columnGap) || 0;
+  const distance = card ? card.getBoundingClientRect().width + gap : galleryRail.clientWidth * 0.8;
   galleryRail.scrollBy({ left: distance * direction, behavior: reducedMotion.matches ? "auto" : "smooth" });
 }
 
@@ -146,12 +181,14 @@ async function loadMultimedia() {
     selectedVideo = Math.max(0, videos.findIndex(video => video.id === requested));
     renderVideo();
     renderGallery();
+    renderInterviews(data.interviews?.items ?? []);
     const photoIndex = photos.findIndex(photo => photo.id === new URLSearchParams(location.search).get("foto"));
     if (photoIndex >= 0) galleryRail.querySelector(`[data-open-viewer="${photoIndex}"]`)?.scrollIntoView({block:"nearest", inline:"center"});
   } catch (error) {
     if (videoPlayer) videoPlayer.innerHTML = '<div class="multimedia-load-error"><strong>No fue posible cargar el recurso audiovisual.</strong><p>Consulta el registro documental para comprobar su disponibilidad.</p></div>';
     if (galleryRail) galleryRail.setAttribute("aria-busy", "false");
     if (galleryStatus) galleryStatus.textContent = "No fue posible cargar la galería fotográfica.";
+    interviewList?.setAttribute("aria-busy", "false");
     console.error("No se pudo cargar Multimedia", error);
   }
 }
@@ -164,7 +201,26 @@ applyMotion();
 loadMultimedia();
 
 videoPlayer?.addEventListener("click", (event) => { if (event.target.closest("[data-load-video]")) loadOfficialPlayer(); });
-videoList?.addEventListener("click", (event) => { const button = event.target.closest("[data-select-video]"); if (!button) return; selectedVideo = Number(button.dataset.selectVideo); renderVideo(); });
+interviewList?.addEventListener("click", (event) => {
+  const button = event.target.closest("[data-interview-video]");
+  if (!button) return;
+  const iframe = document.createElement("iframe");
+  iframe.src = `https://www.youtube-nocookie.com/embed/${button.dataset.interviewVideo}?autoplay=1`;
+  iframe.title = button.closest("article").querySelector("h3").textContent;
+  iframe.allow = "autoplay; encrypted-media; picture-in-picture";
+  iframe.allowFullscreen = true;
+  iframe.referrerPolicy = "strict-origin-when-cross-origin";
+  button.closest("[data-interview-player]").replaceChildren(iframe);
+  iframe.focus();
+});
+videoList?.addEventListener("click", (event) => {
+  const button = event.target.closest("[data-select-video]");
+  if (!button) return;
+  selectedVideo = Number(button.dataset.selectVideo);
+  renderVideo();
+  document.querySelector("#videos").scrollIntoView({ behavior: reducedMotion.matches ? "auto" : "smooth" });
+  videoPlayer.querySelector("[data-load-video]")?.focus({ preventScroll: true });
+});
 galleryPrevious?.addEventListener("click", () => galleryStep(-1));
 galleryNext?.addEventListener("click", () => galleryStep(1));
 galleryRail?.addEventListener("keydown", (event) => { if (event.key === "ArrowLeft" || event.key === "ArrowRight") { event.preventDefault(); galleryStep(event.key === "ArrowLeft" ? -1 : 1); } });

@@ -21,9 +21,8 @@
 
     <header class="site-header multimedia-header" data-site-header>
       <div class="site-header__inner container">
-        <a class="brand brand--temporary" href="../index.html">
-          <span class="brand__mark" aria-hidden="true">GP</span>
-          <span class="brand__text"><strong>Gran Poder</strong><small class="brand__location">La Paz - Bolivia</small><span class="brand__status">Identidad temporal</span></span>
+        <a class="brand" href="../index.html">
+          <span class="brand__text"><strong>Gran Poder</strong></span>
         </a>
         <nav class="desktop-nav" aria-label="Navegación principal">
           <ul class="nav-list">
@@ -62,38 +61,69 @@
         </div>
       </section>
 
-      <nav class="multimedia-topics container" aria-label="Secciones de Multimedia" data-topic-nav>
-        <a class="is-active" href="#videos" data-topic-link>Videos</a><a href="#fotografias" data-topic-link>Fotografías</a><a href="#entrevistas" data-topic-link>Entrevistas</a>
-      </nav>
-
-      <section class="multimedia-videos" id="videos" aria-labelledby="videos-title">
-        <div class="container">
-          <header class="multimedia-heading" data-motion="reveal"><div><p class="eyebrow">Documento audiovisual</p><h2 id="videos-title">La festividad en movimiento</h2></div><p>Documentales, registros y anuncios de sus canales institucionales. Cada reproductor se carga cuando lo solicitas.</p></header>
-          <div class="video-stage" data-video-stage aria-live="polite">
-            <div class="video-player" data-video-player></div>
-            <section class="video-playlist" aria-labelledby="playlist-title">
-              <div class="video-playlist__heading"><p class="eyebrow">Selección verificada</p><h3 id="playlist-title">Videos institucionales</h3></div>
-              <div data-video-list></div>
-              <div class="video-playlist__pending"><span aria-hidden="true">＋</span><div><strong>Referencia municipal adicional</strong><p>El GAMLP publicó en 2023 una reseña de su documental sobre historia, fe y devoción. Se registra como fuente, sin simular un reproductor no disponible.</p><a href="https://lapaz.bo/documental-del-gran-poder-muestra-historia-la-fe-y-devocion-que-moviliza-a-bailarines/" target="_blank" rel="noreferrer">Consultar reseña institucional <span aria-hidden="true">↗</span></a></div></div>
-            </section>
-          </div>
-          <div class="video-documentation" data-video-documentation></div>
+      <nav class="multimedia-topics container" id="archivo-multimedia" aria-label="Categorías del archivo" data-topic-nav>
+        <p class="eyebrow">Archivo / Categorías</p>
+        <div class="multimedia-topics__links">
+          <a class="is-active" href="#archivo-multimedia" data-topic-link>Todos</a>
+          <a href="#videos" data-topic-link>Videos</a>
+          <a href="#entrevistas" data-topic-link>Audios y entrevistas</a>
+          <a href="#fotografias" data-topic-link>Fotografías</a>
+          <a href="#documentos" data-topic-link>Documentos</a>
         </div>
-      </section>
+      </nav>
 
       <section class="multimedia-gallery" id="fotografias" aria-labelledby="gallery-title">
         <div class="container">
-          <header class="multimedia-heading multimedia-heading--gallery" data-motion="reveal"><div><p class="eyebrow">Galería destacada</p><h2 id="gallery-title">Ritmo, color y encuentro</h2></div><div><p>Fotografías con autoría y licencia verificadas. La selección es parcial y no representa un catálogo completo de la festividad.</p><div class="gallery-controls"><button class="icon-button" type="button" aria-label="Desplazar galería hacia la izquierda" data-gallery-prev>←</button><button class="icon-button" type="button" aria-label="Desplazar galería hacia la derecha" data-gallery-next>→</button></div></div></header>
+          <header class="multimedia-heading multimedia-heading--gallery" data-motion="reveal"><div><p class="eyebrow">Galería destacada</p><h2 id="gallery-title">Ritmo, color y encuentro</h2></div><div><p>Fotografías con autoría y licencia verificadas. La selección es parcial y no representa un catálogo completo de la festividad.</p><div class="gallery-controls"><a href="memoria.html#archivo" class="multimedia-gallery__archive">Ver archivo fotográfico <span aria-hidden="true">→</span></a><button class="icon-button" type="button" aria-label="Desplazar galería hacia la izquierda" data-gallery-prev>←</button><button class="icon-button" type="button" aria-label="Desplazar galería hacia la derecha" data-gallery-next>→</button></div></div></header>
           <div class="multimedia-rail" data-gallery-rail role="region" aria-busy="true" tabindex="0" aria-label="Galería fotográfica; use las flechas para desplazarse"></div>
           <p class="multimedia-gallery__status" role="status" aria-live="polite" data-gallery-status>Cargando fotografías…</p>
         </div>
       </section>
 
-      <section class="multimedia-interviews" id="entrevistas" aria-labelledby="interviews-title">
-        <div class="container multimedia-interviews__layout" data-motion="reveal">
-          <div><p class="eyebrow">Voces y experiencias</p><h2 id="interviews-title">Entrevistas documentales</h2><p>Las voces de participantes, bordadores, pasantes y espectadores requieren autorización expresa, contexto y revisión editorial.</p></div>
-          <div class="interviews-empty"><span class="interviews-empty__icon" aria-hidden="true">◌</span><div><h3>Material autorizado pendiente</h3><p>No se simulan entrevistas ni reproductores. Esta sección se activará cuando existan registros con consentimiento, fuente y condiciones de reproducción verificadas.</p><a class="button button--outline" href="../data/multimedia.json">Consultar estado documental <span aria-hidden="true">→</span></a></div></div>
+      <section class="multimedia-videos" id="videos" aria-labelledby="videos-title">
+        <div class="container">
+          <header class="multimedia-heading" data-motion="reveal"><div><p class="eyebrow">Video destacado</p><h2 id="videos-title">La festividad en movimiento</h2></div><p>Documentales, registros y anuncios de sus canales institucionales. Cada reproductor se carga cuando lo solicitas.</p></header>
+          <div class="video-stage" data-video-stage>
+            <div class="video-player" data-video-player></div>
+            <div class="video-documentation" data-video-documentation aria-live="polite"></div>
+          </div>
         </div>
+      </section>
+
+      <div class="multimedia-index-blocks container">
+        <section class="multimedia-index-panel" id="documentos" aria-labelledby="documentos-title">
+          <h2 id="documentos-title">Publicaciones y documentos</h2>
+          <ul class="multimedia-index-links">
+            <li><a href="https://ich.unesco.org/doc/src/38112.pdf" target="_blank" rel="noreferrer"><strong>Expediente de inscripción del Gran Poder</strong><small>UNESCO · PDF ↗</small></a></li>
+            <li><a href="https://ich.unesco.org/doc/src/41790.pdf" target="_blank" rel="noreferrer"><strong>Inventarios nacionales</strong><small>Expediente UNESCO · PDF ↗</small></a></li>
+            <li><a href="../data/multimedia.json"><strong>Registro documental de Multimedia</strong><small>Datos y fuentes · JSON ↗</small></a></li>
+          </ul>
+        </section>
+        <section class="multimedia-index-panel" id="recursos" aria-labelledby="recursos-title">
+          <h2 id="recursos-title">Recursos multimedia</h2>
+          <div class="video-playlist" role="group" aria-labelledby="playlist-title">
+            <div class="video-playlist__heading"><p class="eyebrow">Selección verificada</p><h3 id="playlist-title">Videos institucionales</h3></div>
+            <div data-video-list></div>
+            <div class="video-playlist__pending"><span aria-hidden="true">＋</span><div><strong>Referencia municipal adicional</strong><p>El GAMLP publicó en 2023 una reseña de su documental sobre historia, fe y devoción. Se registra como fuente, sin simular un reproductor no disponible.</p><a href="https://lapaz.bo/documental-del-gran-poder-muestra-historia-la-fe-y-devocion-que-moviliza-a-bailarines/" target="_blank" rel="noreferrer">Consultar reseña institucional <span aria-hidden="true">↗</span></a></div></div>
+          </div>
+          <section class="multimedia-interviews" id="entrevistas" aria-labelledby="interviews-title">
+            <div class="multimedia-interviews__layout" data-motion="reveal">
+              <div><p class="eyebrow">Voces y experiencias</p><h2 id="interviews-title">Entrevistas documentales</h2><p>Quienes investigan, bailan, organizan y trabajan en la festividad cuentan cómo la viven.</p></div>
+              <div class="multimedia-interviews__entries" data-interview-list aria-busy="true">
+                <p><a href="../data/multimedia.json">Consultar entrevistas y sus fuentes <span aria-hidden="true">→</span></a></p>
+              </div>
+            </div>
+          </section>
+        </section>
+      </div>
+
+      <section class="multimedia-interest container" id="enlaces" aria-labelledby="enlaces-title">
+        <h2 id="enlaces-title">Enlaces de interés</h2>
+        <ul class="multimedia-index-links">
+          <li><a href="memoria.html#archivo"><strong>Archivo fotográfico</strong><small>Memoria ↗</small></a></li>
+          <li><a href="gran-poder.html#patrimonio"><strong>Patrimonio cultural</strong><small>El Gran Poder ↗</small></a></li>
+          <li><a href="../data/photo-credits.json"><strong>Créditos fotográficos</strong><small>Autoría y licencias ↗</small></a></li>
+        </ul>
       </section>
     </main>
 
@@ -108,7 +138,7 @@
 
     <footer class="site-footer multimedia-footer" id="footer">
       <div class="site-footer__inner container">
-        <div class="footer-brand"><span class="brand__mark" aria-hidden="true">GP</span><div><strong>Gran Poder</strong><small>Identidad temporal - La Paz, Bolivia</small></div></div>
+        <div class="footer-brand"><div><strong>Gran Poder</strong></div></div>
         <div class="footer-group"><h2>El Gran Poder</h2><ul><li><a href="gran-poder.html#historia">Historia</a></li><li><a href="gran-poder.html#fe-devocion">Fe y devoción</a></li><li><a href="gran-poder.html#patrimonio">Patrimonio cultural</a></li></ul></div>
         <div class="footer-group"><h2>La Festividad</h2><ul><li><a href="danzas.html">Danzas</a></li><li><a href="fraternidades.html">Fraternidades</a></li><li><a href="vestimenta.html">Vestimenta y Bordado</a></li><li><a href="recorrido.html">Recorrido y Agenda</a></li><li><a href="memoria.html">Memoria</a></li><li><a href="#videos">Multimedia</a></li></ul></div>
         <div class="footer-group"><h2>Información</h2><ul><li><a href="../data/multimedia.json">Datos y fuentes</a></li><li><a href="../data/photo-credits.json">Créditos fotográficos</a></li><li><span>Publicación bloqueada</span></li></ul></div>

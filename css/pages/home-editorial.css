@@ -100,8 +100,9 @@
 .next-edition__panel .eyebrow::before {
   content: "";
   flex: 0 0 1.25rem;
-  height: 1.25rem;
-  background: url("../../assets/icons/tejido.svg") left center / 2rem auto no-repeat;
+  height: auto;
+  aspect-ratio: var(--weave-aspect);
+  background: url("../../assets/icons/teidos.png") var(--weave-position) / var(--weave-size) no-repeat;
 }
 
 .next-edition__panel time { font-weight: 800; }
@@ -148,12 +149,27 @@
 
 .home-culture,
 .home-gallery {
+  position: relative;
+  isolation: isolate;
   padding-block: clamp(2.75rem, 6vw, 6rem);
   color: #fff;
 }
 
-.home-culture { background: #430963 url("../../assets/icons/tejido.svg") right top / 13rem auto no-repeat; }
-.home-gallery { background: var(--color-azul-noche) url("../../assets/icons/tejido.svg") left bottom / 12rem auto no-repeat; }
+.home-culture { background: #430963; }
+.home-gallery { background: var(--color-azul-noche); }
+.home-culture::before,
+.home-gallery::before {
+  position: absolute;
+  z-index: -1;
+  width: clamp(5.5rem, 12vw, 10rem);
+  aspect-ratio: var(--weave-aspect);
+  background: url("../../assets/icons/teidos.png") var(--weave-position) / var(--weave-size) no-repeat;
+  opacity: .35;
+  pointer-events: none;
+  content: "";
+}
+.home-culture::before { top: .55rem; right: .65rem; }
+.home-gallery::before { bottom: .55rem; left: .65rem; }
 .home-culture__layout,
 .home-gallery__layout {
   display: grid;
@@ -258,23 +274,17 @@
   background: var(--color-blanco-hueso);
   color: var(--color-azul-noche);
 }
-.home-route-preview svg {
-  display: block;
-  width: 100%;
+.home-route-preview ol:not(:has(button)) { margin: .4rem 0; padding-left: 1.25rem; }
+.home-route-preview figcaption > small { display: block; margin-top: .25rem; }
+.home-route-preview__map {
+  min-height: clamp(15rem, 35vw, 20rem);
   border: 1px solid var(--color-border);
-  border-radius: .4rem;
-  background: var(--color-surface-raised);
+  border-radius: .55rem;
 }
-.home-route-preview__segment {
-  fill: none;
-  stroke: var(--color-violeta-intenso);
-  stroke-width: 4;
-  stroke-dasharray: 7 5;
+.home-route-preview__actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+@media (min-width: 1250px), (min-width: 480px) and (max-width: 767px) {
+  .home-route-preview .route-explorer__points:has(button) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-.home-route-preview circle { fill: var(--color-azul-noche); }
-.home-route-preview text { fill: #fff; text-anchor: middle; dominant-baseline: central; font-size: 12px; font-weight: 800; }
-.home-route-preview ol { margin: .4rem 0; padding-left: 1.25rem; }
-.home-route-preview .button { justify-self: start; }
 .route-panel .home-category { margin-top: 1rem; aspect-ratio: 3 / 1; }
 .home-practical__stories { min-width: 0; display: grid; gap: 1rem; }
 .home-documentary {

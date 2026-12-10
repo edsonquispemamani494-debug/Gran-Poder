@@ -644,6 +644,75 @@
         "Danzas",
         "Fraternidades"
       ]
+    },
+    {
+      "id": "cementerio-general-la-paz-2018",
+      "title": "Vista del Cementerio General de La Paz",
+      "author": "Camila Villarroel Montaño",
+      "dateCreated": "2018-04-28",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vista_del_Cementerio_General_de_La_Paz.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "consultedAt": "2026-12-01",
+      "modifications": "Redimensionamiento y conversión a WebP",
+      "alt": "Vista del Cementerio General de La Paz en 2018.",
+      "caption": "Vista del Cementerio General de La Paz en 2018.",
+      "width": 960,
+      "height": 720,
+      "localFiles": [
+        "assets/images/recorrido/cementerio-general-la-paz-2018-960.webp"
+      ],
+      "placements": [
+        "Mapa del recorrido"
+      ]
+    },
+    {
+      "id": "plaza-garita-de-lima-2026",
+      "title": "Plaza Garita de Lima",
+      "author": "Yurizzama",
+      "dateCreated": "2026-10-08",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaza_Garita_de_Lima.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "consultedAt": "2026-12-01",
+      "modifications": "Redimensionamiento y conversión a WebP",
+      "alt": "Plaza Garita de Lima, La Paz, en octubre de 2026.",
+      "caption": "Plaza Garita de Lima, La Paz, en octubre de 2026.",
+      "width": 960,
+      "height": 722,
+      "localFiles": [
+        "assets/images/recorrido/plaza-garita-de-lima-2026-960.webp"
+      ],
+      "placements": [
+        "Mapa del recorrido"
+      ]
+    },
+    {
+      "id": "wenceslao-argandona-la-paz-2016",
+      "title": "Calle Wenceslao Argandoña La Paz",
+      "author": "Caleidoscopic",
+      "dateCreated": "2016-05-15",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calle_Wenceslao_Argando%C3%B1a_La_Paz.jpg",
+      "originalSource": "Trabajo propio",
+      "status": "verified-and-integrated",
+      "consultedAt": "2026-12-01",
+      "modifications": "Redimensionamiento y conversión a WebP",
+      "alt": "Calle Wenceslao Argandoña y patio de PumaKataris en 2016, en el sector cercano a la avenida Simón Bolívar.",
+      "caption": "Calle Wenceslao Argandoña y patio de PumaKataris en 2016, en el sector cercano a la avenida Simón Bolívar.",
+      "width": 960,
+      "height": 540,
+      "localFiles": [
+        "assets/images/recorrido/wenceslao-argandona-la-paz-2016-960.webp"
+      ],
+      "placements": [
+        "Mapa del recorrido"
+      ]
     }
   ],
   "responsiveRenditions": {
